@@ -1,7 +1,7 @@
 {
-  "merged": 34,
-  "review": 6,
-  "approved": 0,
+  "merged": 41,
+  "review": 14,
+  "approved": 1,
   "closed": 4,
   "projects": [
     {
@@ -13,11 +13,60 @@
         "Taken over by a maintainer: [#67725](https://github.com/symfony/symfony/pull/67725), Doctrine message id validation, rewritten by Nicolas Grekas from my [#67722](https://github.com/symfony/symfony/pull/67722)",
         "Taken over by a maintainer: [#67726](https://github.com/symfony/symfony/pull/67726), re-authentication kept for legacy tokens, rewritten by Nicolas Grekas from my [#67723](https://github.com/symfony/symfony/pull/67723)"
       ],
-      "merged": 16,
+      "merged": 23,
       "review": 0,
       "approved": 0,
       "closed": 0,
       "prs": [
+        {
+          "number": 68579,
+          "title": "[Workflow] Fix linkStyle indexes in MermaidDumper when arcs are merged",
+          "url": "https://github.com/symfony/symfony/pull/68579",
+          "state": "merged",
+          "created": "2026-11-30"
+        },
+        {
+          "number": 68578,
+          "title": "[Workflow] Fix GuardListener without a role hierarchy",
+          "url": "https://github.com/symfony/symfony/pull/68578",
+          "state": "merged",
+          "created": "2026-11-30"
+        },
+        {
+          "number": 68577,
+          "title": "[Workflow] Pass the context to getMarking() in TraceableWorkflow",
+          "url": "https://github.com/symfony/symfony/pull/68577",
+          "state": "merged",
+          "created": "2026-11-30"
+        },
+        {
+          "number": 68576,
+          "title": "[Lock] Fix CombinedStore refusing a TTL of one second",
+          "url": "https://github.com/symfony/symfony/pull/68576",
+          "state": "merged",
+          "created": "2026-11-30"
+        },
+        {
+          "number": 68575,
+          "title": "[Lock] Keep the fractional part of the TTL in DoctrineDbalStore",
+          "url": "https://github.com/symfony/symfony/pull/68575",
+          "state": "merged",
+          "created": "2026-11-30"
+        },
+        {
+          "number": 68574,
+          "title": "[Scheduler] Accept extra whitespace in hashed cron expressions",
+          "url": "https://github.com/symfony/symfony/pull/68574",
+          "state": "merged",
+          "created": "2026-11-30"
+        },
+        {
+          "number": 68573,
+          "title": "[Scheduler] Fix multi-unit frequencies drifting across DST changes",
+          "url": "https://github.com/symfony/symfony/pull/68573",
+          "state": "merged",
+          "created": "2026-11-30"
+        },
         {
           "number": 67723,
           "title": "[Security] Do not request a re-authentication that cannot prove a recent authentication",
@@ -162,16 +211,93 @@
       ]
     },
     {
+      "repo": "symfony/symfony-docs",
+      "name": "Symfony documentation",
+      "logo": "symfony",
+      "suffix": "",
+      "notes": [],
+      "merged": 0,
+      "review": 4,
+      "approved": 1,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 23533,
+          "title": "[Lock] Fix the MongoDbStore options precedence and write concern",
+          "url": "https://github.com/symfony/symfony-docs/pull/23533",
+          "state": "open",
+          "created": "2026-11-30",
+          "approved": false
+        },
+        {
+          "number": 23532,
+          "title": "[Clock] Assign the clock returned by withTimeZone()",
+          "url": "https://github.com/symfony/symfony-docs/pull/23532",
+          "state": "open",
+          "created": "2026-11-30",
+          "approved": false
+        },
+        {
+          "number": 23531,
+          "title": "[Scheduler] Fix some code examples",
+          "url": "https://github.com/symfony/symfony-docs/pull/23531",
+          "state": "open",
+          "created": "2026-11-30",
+          "approved": true
+        },
+        {
+          "number": 23530,
+          "title": "[Workflow] Fix configuration examples",
+          "url": "https://github.com/symfony/symfony-docs/pull/23530",
+          "state": "open",
+          "created": "2026-11-30",
+          "approved": false
+        }
+      ]
+    },
+    {
       "repo": "api-platform/core",
       "name": "API Platform",
       "logo": "apiplatform",
       "suffix": "",
       "notes": [],
       "merged": 9,
-      "review": 0,
+      "review": 4,
       "approved": 0,
       "closed": 0,
       "prs": [
+        {
+          "number": 8904,
+          "title": "fix(laravel): ignore a non-string JSON:API include parameter",
+          "url": "https://github.com/api-platform/core/pull/8904",
+          "state": "open",
+          "created": "2026-11-30",
+          "approved": false
+        },
+        {
+          "number": 8903,
+          "title": "fix(laravel): alias the joins of nested OrderFilter properties",
+          "url": "https://github.com/api-platform/core/pull/8903",
+          "state": "open",
+          "created": "2026-11-30",
+          "approved": false
+        },
+        {
+          "number": 8902,
+          "title": "fix(laravel): ignore non-string values in DateFilter",
+          "url": "https://github.com/api-platform/core/pull/8902",
+          "state": "open",
+          "created": "2026-11-30",
+          "approved": false
+        },
+        {
+          "number": 8901,
+          "title": "fix(laravel): return the related item of a BelongsTo link",
+          "url": "https://github.com/api-platform/core/pull/8901",
+          "state": "open",
+          "created": "2026-11-30",
+          "approved": false
+        },
         {
           "number": 8783,
           "title": "fix(laravel): filter on every value given to EqualsFilter",

@@ -32,15 +32,22 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 ![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
 
-34 merged, 6 under review (0 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
+41 merged, 14 under review (1 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 
 ### [Symfony](https://github.com/symfony/symfony)
 
 - Taken over by a maintainer: [#67725](https://github.com/symfony/symfony/pull/67725), Doctrine message id validation, rewritten by Nicolas Grekas from my [#67722](https://github.com/symfony/symfony/pull/67722)
 - Taken over by a maintainer: [#67726](https://github.com/symfony/symfony/pull/67726), re-authentication kept for legacy tokens, rewritten by Nicolas Grekas from my [#67723](https://github.com/symfony/symfony/pull/67723)
 
-Merged (16):
+Merged (23):
 
+- [#68579](https://github.com/symfony/symfony/pull/68579) **Workflow**: Fix linkStyle indexes in MermaidDumper when arcs are merged
+- [#68578](https://github.com/symfony/symfony/pull/68578) **Workflow**: Fix GuardListener without a role hierarchy
+- [#68577](https://github.com/symfony/symfony/pull/68577) **Workflow**: Pass the context to getMarking() in TraceableWorkflow
+- [#68576](https://github.com/symfony/symfony/pull/68576) **Lock**: Fix CombinedStore refusing a TTL of one second
+- [#68575](https://github.com/symfony/symfony/pull/68575) **Lock**: Keep the fractional part of the TTL in DoctrineDbalStore
+- [#68574](https://github.com/symfony/symfony/pull/68574) **Scheduler**: Accept extra whitespace in hashed cron expressions
+- [#68573](https://github.com/symfony/symfony/pull/68573) **Scheduler**: Fix multi-unit frequencies drifting across DST changes
 - [#67723](https://github.com/symfony/symfony/pull/67723) **Security**: Do not request a re-authentication that cannot prove a recent authentication
 - [#67722](https://github.com/symfony/symfony/pull/67722) **Messenger**: Ignore ids that are not integers when finding a message of the Doctrine transport
 - [#67712](https://github.com/symfony/symfony/pull/67712) **Messenger**: Stop keeping alive the messages that a listener prevents the worker from handling
@@ -65,6 +72,15 @@ Under review (2):
 - [#3076](https://github.com/symfony/ai/pull/3076) **Platform**: [Anthropic] Throw ContentFilterException when a response is refused before any text
 - [#3074](https://github.com/symfony/ai/pull/3074) **Platform**: [Anthropic] Add claude-fable-5-2 to the model catalog
 
+### [Symfony documentation](https://github.com/symfony/symfony-docs)
+
+Under review (4):
+
+- [#23531](https://github.com/symfony/symfony-docs/pull/23531) **Scheduler**: Fix some code examples *(approved, merge pending)*
+- [#23533](https://github.com/symfony/symfony-docs/pull/23533) **Lock**: Fix the MongoDbStore options precedence and write concern
+- [#23532](https://github.com/symfony/symfony-docs/pull/23532) **Clock**: Assign the clock returned by withTimeZone()
+- [#23530](https://github.com/symfony/symfony-docs/pull/23530) **Workflow**: Fix configuration examples
+
 ### [API Platform](https://github.com/api-platform/core)
 
 Merged (9):
@@ -78,6 +94,13 @@ Merged (9):
 - [#8777](https://github.com/api-platform/core/pull/8777) **doctrine**: left join collection associations in IriFilter inside OR groups
 - [#8776](https://github.com/api-platform/core/pull/8776) **doctrine**: reject too large pages with ODM partial pagination
 - [#8775](https://github.com/api-platform/core/pull/8775) **doctrine**: ignore nested array values in range and search filters
+
+Under review (4):
+
+- [#8904](https://github.com/api-platform/core/pull/8904) **laravel**: ignore a non-string JSON:API include parameter
+- [#8903](https://github.com/api-platform/core/pull/8903) **laravel**: alias the joins of nested OrderFilter properties
+- [#8902](https://github.com/api-platform/core/pull/8902) **laravel**: ignore non-string values in DateFilter
+- [#8901](https://github.com/api-platform/core/pull/8901) **laravel**: return the related item of a BelongsTo link
 
 ### [API Platform installer](https://github.com/api-platform/api-platform)
 

@@ -58,6 +58,13 @@ Merged (16):
 - [#67700](https://github.com/symfony/symfony/pull/67700) **Form**: Ignore collection entries with invalid names when allow_add is enabled
 - [#67699](https://github.com/symfony/symfony/pull/67699) **Form**: Validate the collection entries that keep_as_list doesn't need to renumber
 
+### [Symfony AI](https://github.com/symfony/ai)
+
+Under review (2):
+
+- [#3076](https://github.com/symfony/ai/pull/3076) **Platform**: [Anthropic] Throw ContentFilterException when a response is refused before any text
+- [#3074](https://github.com/symfony/ai/pull/3074) **Platform**: [Anthropic] Add claude-fable-5-2 to the model catalog
+
 ### [API Platform](https://github.com/api-platform/core)
 
 Merged (9):
@@ -119,13 +126,6 @@ Closed without merge (1):
 Merged (1):
 
 - [#18](https://github.com/ccmbenchmark/ting_api_platform/pull/18) add enum filter
-
-### [ai](https://github.com/symfony/ai)
-
-Under review (2):
-
-- [#3076](https://github.com/symfony/ai/pull/3076) **Platform**: [Anthropic] Throw ContentFilterException when a response is refused before any text
-- [#3074](https://github.com/symfony/ai/pull/3074) **Platform**: [Anthropic] Add claude-fable-5-2 to the model catalog
 <!-- CONTRIBUTIONS:END -->
 
 ## 🌍 [Personal Portfolio](https://github.com/BenMacha/benmacha.github.io)

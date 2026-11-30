@@ -62,7 +62,7 @@
   "contributions": {
     "exclude_owners": ["BenMacha", "pepprio", "Pignelle"],
     "exclude_repos": ["JetBrains/swot", "novalend/invoice-parser"],
-    "order": ["symfony/symfony", "api-platform/core", "api-platform/api-platform", "caddyserver/caddy", "ccmbenchmark/ting"],
+    "order": ["symfony/symfony", "symfony/ai", "symfony/symfony-docs", "api-platform/core", "api-platform/api-platform", "caddyserver/caddy", "ccmbenchmark/ting"],
     "overrides": {
       "symfony/symfony": {
         "name": "Symfony",
@@ -72,6 +72,8 @@
           "Taken over by a maintainer: [#67726](https://github.com/symfony/symfony/pull/67726), re-authentication kept for legacy tokens, rewritten by Nicolas Grekas from my [#67723](https://github.com/symfony/symfony/pull/67723)"
         ]
       },
+      "symfony/ai": { "name": "Symfony AI", "logo": "symfony" },
+      "symfony/symfony-docs": { "name": "Symfony documentation", "logo": "symfony" },
       "api-platform/core": { "name": "API Platform", "logo": "apiplatform" },
       "api-platform/api-platform": { "name": "API Platform installer", "logo": "apiplatform" },
       "caddyserver/caddy": { "name": "Caddy", "logo": "caddy" },

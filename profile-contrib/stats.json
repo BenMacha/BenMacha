@@ -1,6 +1,6 @@
 {
   "merged": 34,
-  "review": 4,
+  "review": 6,
   "approved": 0,
   "closed": 4,
   "projects": [
@@ -386,6 +386,35 @@
           "url": "https://github.com/ccmbenchmark/ting_api_platform/pull/18",
           "state": "merged",
           "created": "2024-09-16"
+        }
+      ]
+    },
+    {
+      "repo": "symfony/ai",
+      "name": "ai",
+      "logo": "repo",
+      "suffix": "",
+      "notes": [],
+      "merged": 0,
+      "review": 2,
+      "approved": 0,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 3076,
+          "title": "[Platform][Anthropic] Throw ContentFilterException when a response is refused before any text",
+          "url": "https://github.com/symfony/ai/pull/3076",
+          "state": "open",
+          "created": "2026-11-30",
+          "approved": false
+        },
+        {
+          "number": 3074,
+          "title": "[Platform][Anthropic] Add claude-fable-5-2 to the model catalog",
+          "url": "https://github.com/symfony/ai/pull/3074",
+          "state": "open",
+          "created": "2026-11-30",
+          "approved": false
         }
       ]
     }

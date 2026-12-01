@@ -44,6 +44,11 @@ jobs:
           node scripts/pr_cabinet_machine.mjs profile-contrib/stats.json
           node scripts/github_stats_machine.mjs profile-contrib/github-stats.json
           node scripts/cover_machine.mjs profile-contrib/stats.json profile-contrib/profile.json profile-contrib/cover.svg
+      # The cover as PNG, to download for LinkedIn: resvg goes in a temporary folder, the repository keeps no dependency
+      - name: Cover as PNG
+        run: |
+          npm install --prefix "$RUNNER_TEMP/resvg" --no-save --no-audit --no-fund @resvg/resvg-js@2.6.2
+          node scripts/cover_png.mjs "$RUNNER_TEMP/resvg"
       - name: Commit & Push
         run: |
           git config user.name github-actions

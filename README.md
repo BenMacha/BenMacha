@@ -33,7 +33,7 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 <!-- CONTRIBUTIONS:START -->
 ![Open source pull request line: pull requests reviewed, merged or under review](profile-contrib/pr-machine.svg)
 
-![Open source card index: one drawer per contributed project, one card per pull request, sap green tab merged, amber tab under review](profile-contrib/pr-cabinet.svg)
+![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
 
 44 merged, 11 under review (1 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 

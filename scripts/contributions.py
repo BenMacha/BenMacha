@@ -309,7 +309,7 @@ def packages_section(profile, items):
 # ---------------------------------------------------------------- organizations and stack
 
 
-# What each kind of lot on the street of orgs.svg looks like, for the alt text.
+# What each kind of lot around the plaza of orgs.svg looks like, for the alt text.
 LOTS = {
     "restaurant": "a restaurant",
     "agency": "a real estate agency",
@@ -329,7 +329,7 @@ def orgs_section(profile):
 
     alt = "; ".join(lot(o) for o in orgs)
     links = " — ".join(" · ".join(f"[{l['label'] if i else o['name']}]({l['url']})" for i, l in enumerate(o.get("links", []))) for o in orgs if o.get("links"))
-    return f"![Organizations and projects, a street of {len(orgs)} lots: {alt}](profile-contrib/orgs.svg)\n\n{links}\n"
+    return f"![Organizations and projects, {len(orgs)} lots around a round plaza with a ring road: {alt}](profile-contrib/orgs.svg)\n\n{links}\n"
 
 
 def stack_section(profile):

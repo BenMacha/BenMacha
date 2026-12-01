@@ -18,8 +18,9 @@ const output = process.argv[2] || "profile-contrib/stack.svg";
 // ---------------------------------------------------------------- the stack, from profile-contrib/profile.json
 // shelves top first; logo: a key of scripts/logos.mjs, or "initials:XY" when Simple Icons has no mark for it.
 const profile = JSON.parse(readFileSync(process.env.PROFILE_JSON || "profile-contrib/profile.json", "utf8"));
-// one colour per side of the work (toneOf); a group may set its own "tone"
-const SHELVES = profile.stack.shelves.map((groups) => groups.map((g) => ({ ...g, tone: g.tone ?? toneOf(g.label) })));
+// sections alternate red and green (toneOf); a group may set its own "tone"
+let section = 0;
+const SHELVES = profile.stack.shelves.map((groups) => groups.map((g) => ({ ...g, tone: g.tone ?? toneOf(g.label, section++) })));
 const LIT = profile.stack.lit || "";
 const ALL = SHELVES.flat().flatMap((g) => g.items.map(([name]) => name));
 const GROUPS = SHELVES.flat().length;
@@ -34,7 +35,7 @@ const AY = 74;
 const art = place(rack.svg, 22, AY, AW);
 const s = AW / rack.width;
 // the lit lamp is named in the margin over the rack, no leader: the same glowing dot, then the words
-const C = rack.litPoint ? `<circle class="dot pol" cx="${W - 24 - 8}" cy="62" r="3.2"/><circle cx="${W - 24 - 8}" cy="62" r="6.5" fill="none" stroke="var(--pol)" stroke-width="1"/><text class="tx ink2" x="${W - 24 - 20}" y="66" font-size="11.5" text-anchor="end">lit lamp: ${esc(LIT)}, used every day</text>` : "";
+const C = rack.litPoint ? `<circle class="dot sap" cx="${W - 24 - 8}" cy="62" r="3.2"/><circle cx="${W - 24 - 8}" cy="62" r="6.5" fill="none" stroke="var(--sap)" stroke-width="1"/><text class="tx ink2" x="${W - 24 - 20}" y="66" font-size="11.5" text-anchor="end">lit lamp: ${esc(LIT)}, used every day</text>` : "";
 const H = Math.round(AY + art.h + 56);
 
 const svg = page({

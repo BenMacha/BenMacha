@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Draws the open source contributions as a page of the technical book: a card index with one drawer
-// per contributed project and one index card per pull request (sap tab merged, pollen tab under
+// per contributed project and one index card per pull request (green tab merged, red tab under
 // review), the latest pull request written on the front card of each drawer.
 //
 // Usage: node scripts/pr_cabinet_machine.mjs profile-contrib/stats.json [out.svg]
@@ -34,7 +34,7 @@ const OPEN = all.reduce((s, p) => s + p.review, 0);
 
 const W = 840;
 const AW = W - 44;
-const label = `An isometric card index: one pulled-out drawer per contributed project and one index card per pull request, sap green tab when merged, amber tab while under review; the front card of each drawer shows the latest pull request. ${projects
+const label = `An isometric card index: one pulled-out drawer per contributed project and one index card per pull request, green tab when merged, red tab while under review; the front card of each drawer shows the latest pull request. ${projects
   .map((p) => {
     const last = [...p.prs].sort((a, b) => b.number - a.number)[0];
     return `${p.name}: ${p.merged} merged, ${p.review} under review, latest #${last.number} ${last.title}`;
@@ -54,8 +54,8 @@ if (scene.points.review) C.push(pin(3, pt(scene.points.review), "pol", 7.5, stem
 if (scene.points.front) C.push(pin(4, pt(scene.points.front), "ber"));
 C.push(keyLine([
   { n: 1, label: "drawer: one project", tone: "leaf" },
-  { n: 2, label: "sap tab: merged", tone: "sap" },
-  { n: 3, label: "amber tab: under review", tone: "pol" },
+  { n: 2, label: "green tab: merged", tone: "sap" },
+  { n: 3, label: "red tab: under review", tone: "pol" },
   { n: 4, label: "front card: latest pull request", tone: "ber" },
 ], 24, 66, { gap: 20 }).svg);
 const H = Math.round(AY + art.h + 54);

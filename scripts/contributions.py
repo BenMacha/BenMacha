@@ -199,7 +199,7 @@ def contributions_section(stats):
     out = [
         "![Open source pull request line: pull requests reviewed, merged or under review](profile-contrib/pr-machine.svg)",
         "",
-        "![Open source card index: one drawer per contributed project, one card per pull request, sap green tab merged, amber tab under review](profile-contrib/pr-cabinet.svg)",
+        "![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)",
         "",
         f"{stats.get('merged', 0)} merged, {stats.get('review', 0)} under review ({stats.get('approved', 0)} approved) and {stats.get('closed', 0)} closed without merge, updated hourly. "
         "Rejected pull requests stay listed: the reviews they got are part of the work.",

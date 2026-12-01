@@ -1,9 +1,8 @@
 // The look of the profile figures: the "technical book" of benmacha.tn. Isometric line drawings
-// with flat light fills inked in leaf green, four accents with one meaning each, numbered keys,
-// a running head on top and a "Fig. N — …" caption under a thin rule, on an opaque rounded card.
+// with flat light fills, neutral greys and ink outlines, the green and red accents (green merged
+// or done, red under review and names), numbered pins and keys, a running head on top and a
+// "Fig. N — …" caption under a thin rule, on an opaque rounded card.
 //
-// Palette (benmacha.tn): leaf #0c3b34 (ink, outlines), sap #2a9d8f / sap-deep #17766b (done,
-// merged, the subject), pollen #edb73b (waiting, in progress), berry #c23b5e (names, alerts).
 // GitHub shows README images through <img>: the card is opaque and the palette follows
 // prefers-color-scheme, the night one by default and the day one under (prefers-color-scheme: light).
 //
@@ -27,25 +26,24 @@ const fontOf = (file) => (ttf[file] ||= readFileSync(here(`./fonts/${file}`)));
 
 // Night (default) and day tokens: card, inks, the drawing (outline, faces of a neutral solid),
 // and per accent: its stroke (--X), its text ink (--X-ink) and the faces of a solid in it.
-const NIGHT = `--panel:#0e1d1a;--frame:#21403a;--ink:#e9f4f1;--ink2:#b3cbc5;--muted:#7d9892;--rule:#1d3631;--line:#cfe6e0;
---top:#183430;--side:#132b27;--side2:#0f2421;--slab:#14302b;--hole:#091714;
---sap:#3fc2b2;--sap-ink:#5ed0c1;--sap-t:#134540;--sap-s:#0f3a35;--sap-s2:#0b2f2b;
---pol:#edb73b;--pol-ink:#f2c55c;--pol-t:#3d3217;--pol-s:#332a14;--pol-s2:#292110;
---ber:#e2587d;--ber-ink:#ee7896;--ber-t:#3e1a28;--ber-s:#341621;--ber-s2:#2a111b;
---leaf:#7fb8ad;--leaf-t:#1f4a43;--leaf-s:#1a3f39;--leaf-s2:#153530`;
-const DAY = `--panel:#fdfefe;--frame:#d3e4df;--ink:#0c2b26;--ink2:#35554f;--muted:#64807a;--rule:#dbe9e5;--line:#0c3b34;
---top:#ffffff;--side:#eef6f3;--side2:#dcebe6;--slab:#f3f8f6;--hole:#cfe1db;
---sap:#17766b;--sap-ink:#17766b;--sap-t:#e2f3f0;--sap-s:#c9e8e3;--sap-s2:#afdbd4;
---pol:#b98314;--pol-ink:#946500;--pol-t:#fdf2d6;--pol-s:#f8e3ae;--pol-s2:#f1d386;
---ber:#c23b5e;--ber-ink:#b02f52;--ber-t:#fae5eb;--ber-s:#f3ccd7;--ber-s2:#e9b0c1;
---leaf:#0c3b34;--leaf-t:#2a5d55;--leaf-s:#1f4d46;--leaf-s2:#173f39`;
-const FIXED = `--f-head:Nunito,"Segoe UI",system-ui,sans-serif;--f-text:Mulish,"Segoe UI",system-ui,sans-serif;
+// The palette of the book (night and day): neutral greys, ink outlines, Pepprio red and green.
+const NIGHT = `--panel:#141922;--ink:#eef1f5;--ink2:#b6bdc8;--muted:#8a93a3;--rule:#252c38;--line:#c9d1dd;--slab:#161c26;
+--top:#1c2330;--side:#121822;--side2:#0f141c;--hole:#0b0f15;--red-ink:#ff5d52;--green-ink:#7bc313;
+--g-top:#1f2c14;--g-side:#19240f;--g-side2:#141d0c;--r-top:#2c1718;--r-side:#241315;--r-side2:#1d0f11`;
+const DAY = `--panel:#fff;--ink:#14171c;--ink2:#3d434d;--muted:#5f6672;--rule:#dcdcd6;--line:#14171c;--slab:#ecece6;
+--top:#fff;--side:#f1f1ec;--side2:#e4e4dc;--hole:#d6d6ce;--red-ink:#c4261e;--green-ink:#3d7a00;
+--g-top:#eef7df;--g-side:#e1efca;--g-side2:#d3e6b4;--r-top:#fdeceb;--r-side:#f9dcda;--r-side2:#f2c9c6`;
+// The tones the scenes name, mapped onto it: "sap" is the green (merged, done), "ber" and "pol"
+// the red (under review, names), "leaf" and "ink" the neutral ink.
+const TONES = `--sap:var(--green);--sap-ink:var(--green-ink);--sap-t:var(--g-top);--sap-s:var(--g-side);--sap-s2:var(--g-side2);
+--ber:var(--red);--ber-ink:var(--red-ink);--ber-t:var(--r-top);--ber-s:var(--r-side);--ber-s2:var(--r-side2);
+--pol:var(--red);--pol-ink:var(--red-ink);--pol-t:var(--r-top);--pol-s:var(--r-side);--pol-s2:var(--r-side2);
+--leaf:var(--ink);--leaf-t:var(--top);--leaf-s:var(--side);--leaf-s2:var(--side2);--ink-t:var(--top);--frame:var(--rule)`;
+const FIXED = `--red:#ec3b33;--green:#7bc313;--f-head:Nunito,"Segoe UI",system-ui,sans-serif;--f-text:Mulish,"Segoe UI",system-ui,sans-serif;
 --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace`;
 
 // Every rule; the ones whose classes a figure does not use are left out of its file.
-// names of the first palette, still used by the GitHub stats figure
-const ALIASES = `--green:var(--sap);--red:var(--ber);--g-top:var(--sap-t);--r-top:var(--ber-t)`;
-const RULES = `.bk{${FIXED};${ALIASES};${NIGHT}}
+const RULES = `.bk{${FIXED};${TONES};${NIGHT}}
 @media (prefers-color-scheme:light){.bk{${DAY}}}
 .frame{fill:var(--panel);stroke:var(--frame)}
 .rule{stroke:var(--rule)}
@@ -70,7 +68,7 @@ const RULES = `.bk{${FIXED};${ALIASES};${NIGHT}}
 .pt{fill:none;stroke:var(--line);stroke-linecap:round}.pt.mu{stroke:var(--muted)}.pt.sap{stroke:var(--sap)}.pt.pol{stroke:var(--pol)}.pt.ber{stroke:var(--ber)}
 .co{fill:var(--panel);stroke:var(--muted);stroke-width:.9}
 .lead{fill:none;stroke:var(--muted);stroke-width:.9}
-.pin{stroke:var(--panel);stroke-width:1.6}.pin.sap,.pin.g{fill:var(--sap)}.pin.pol{fill:var(--pol)}.pin.ber,.pin.r{fill:var(--ber)}.pin.leaf{fill:var(--leaf)}
+.pin{stroke:var(--panel);stroke-width:1.6}.pin.sap,.pin.g{fill:var(--sap)}.pin.pol{fill:var(--pol)}.pin.ber,.pin.r{fill:var(--ber)}.pin.leaf{fill:var(--leaf)}.ln.ink{stroke:var(--ink)}.pt.ink{stroke:var(--ink)}
 .flow{stroke-dasharray:4 4}
 @keyframes flow{to{stroke-dashoffset:-16}}
 @media (prefers-reduced-motion:no-preference){.flow{animation:flow 1.6s linear infinite}}`;
@@ -163,11 +161,11 @@ export function place(svg, x, y, w) {
 // The book page: rounded card, running head (author and volume left, chapter and title right),
 // a rule with a short sap mark, the body, a rule and the caption "Fig. N — …" (plus a note).
 export function page({ width, height, fig, chapter, title, caption, note = "", body, label, heading, css = "" }) {
-  const head = `<text x="24" y="31"><tspan class="h ink" font-size="14.5">Ben Macha </tspan><tspan class="h sap" font-size="14.5">Ali</tspan><tspan class="mono muted" font-size="11" dx="9">vol. ${new Date().getUTCFullYear()}</tspan></text>`
-    + `<text x="${width - 24}" y="31" text-anchor="end"><tspan class="mono pol" font-size="11">${esc(chapter)}</tspan><tspan class="mono muted" font-size="11"> · </tspan><tspan class="h ink2" font-size="12.5">${esc(title)}</tspan></text>`
-    + `<path class="rule" d="M24 44H${width - 24}"/><path d="M24 44h28" stroke="var(--sap)" stroke-width="2"/>`;
+  const head = `<text x="24" y="31"><tspan class="h ink" font-size="14.5">Ben Macha </tspan><tspan class="h rd" font-size="14.5">Ali</tspan><tspan class="mono muted" font-size="11" dx="9">vol. ${new Date().getUTCFullYear()}</tspan></text>`
+    + `<text x="${width - 24}" y="31" text-anchor="end"><tspan class="mono muted" font-size="11">${esc(chapter)}</tspan><tspan class="mono muted" font-size="11"> · </tspan><tspan class="h ink2" font-size="12.5">${esc(title)}</tspan></text>`
+    + `<path class="rule" d="M24 44H${width - 24}"/>`;
   const foot = `<path class="rule" d="M24 ${height - 40}H${width - 24}"/>`
-    + `<text class="mono muted" x="24" y="${height - 17}" font-size="11.5"><tspan class="sap">Fig. ${fig}</tspan> — ${esc(caption)}</text>`
+    + `<text class="mono muted" x="24" y="${height - 17}" font-size="11.5"><tspan class="ink2">Fig. ${fig}</tspan> — ${esc(caption)}</text>`
     + (note ? `<text class="mono muted" x="${width - 24}" y="${height - 17}" font-size="11" text-anchor="end">${esc(note)}</text>` : "");
   let local = css;
   const drawn = body.replace(/<style>([\s\S]*?)<\/style>/g, (_m, c) => ((local += c), ""));

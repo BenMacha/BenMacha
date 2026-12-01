@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Draws the open source pull requests as a page of the technical book: a pull request line where
 // parcels (pull requests) leave an intake hopper, pass under a review station with a stamp and a
-// dial, and end in the sap "merged" tray or wait in the pollen "under review" tray. Numbered pins
+// dial, and end in the green "merged" tray or wait in the red "under review" tray. Numbered pins
 // on the parts and a key line name them. The ledger on the left gives the totals and one row per project.
 //
 // Usage: node scripts/pr_machine.mjs profile-contrib/stats.json [out.svg]
@@ -32,7 +32,7 @@ const SHARE = MERGED + OPEN ? Math.round((MERGED / (MERGED + OPEN)) * 100) : 0;
 
 const W = 840;
 const SIDE = 250;
-const label = `An isometric pull request line on a base plate. Parcels standing for pull requests leave an intake hopper, ride a conveyor under a review station with a stamp and a dial, and end in a sap green tray when merged or wait in an amber tray while under review. ${MERGED} merged, ${OPEN} under review, ${SHARE} % merged.${projects.length ? " By project: " + projects.map((p) => `${p.name} ${p.merged} merged, ${p.open} under review`).join("; ") + "." : ""}`;
+const label = `An isometric pull request line on a base plate. Parcels standing for pull requests leave an intake hopper, ride a conveyor under a review station with a stamp and a dial, and end in a green tray when merged or wait in a red tray while under review. ${MERGED} merged, ${OPEN} under review, ${SHARE} % merged.${projects.length ? " By project: " + projects.map((p) => `${p.name} ${p.merged} merged, ${p.open} under review`).join("; ") + "." : ""}`;
 
 const AX = SIDE + 20;
 const AW = W - AX - 22;

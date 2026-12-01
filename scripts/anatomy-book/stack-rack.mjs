@@ -1,8 +1,8 @@
 // The tech stack as an equipment rack: a cabinet on a plinth with four shelves of modules, one per
-// technology, each with its logo and name on a front plate and a status lamp. Every module wears
-// its section's colour (tone), a tape along its plate; a coloured label strip on the rail under the
+// technology, each with its logo and name on a front plate and a status lamp. Every module carries
+// a tape in its section's colour (tone) along its plate; a coloured label strip on the rail under the
 // shelf carries the section pin, name and count; a divider separates two sections sharing a shelf,
-// and the lamp of the tool used every day glows pollen.
+// and the lamp of the tool used every day glows green.
 //
 // stackRack({ shelves, lit, logoMark, width }) → { svg, width, height, litPoint }
 //   shelves: [[{ label, tone, items: [[name, logo]] }]] (top shelf first; tone "sap" | "pol" | "ber" | "")
@@ -11,9 +11,8 @@ import * as k from "./iso-kit.mjs";
 import { esc, fitWidth, fix, kit } from "./draw.mjs";
 import { pin } from "./theme.mjs";
 
-// One colour per side of the work: server (backend, database) sap, client (frontend) pollen,
-// operations (devops) berry, the workbench tools (IDE) neutral.
-export const toneOf = (label) => (/back|data|api|server/i.test(label) ? "sap" : /front|mobile|ui/i.test(label) ? "pol" : /ops|cloud|infra/i.test(label) ? "ber" : "");
+// The sections alternate red and green, as the section rules of the first rack did.
+export const toneOf = (_label, i = 0) => (i % 2 ? "sap" : "ber");
 
 export function stackRack({ shelves, lit = "", logoMark, width = 796 }) {
   const CW = 62;
@@ -72,12 +71,12 @@ export function stackRack({ shelves, lit = "", logoMark, width = 796 }) {
         const m = k.sideMatrix([x + CW / 2, front], base + CH, P, "left");
         const lamp = at([x + CW - 8, front, base + CH - 8]);
         const on = name === lit;
-        // the module in its section's colour; a colour tape along the top of the plate
+        // a neutral module; a tape in its section's colour along the top of the plate
         const tape = poly([[x + 4, front, base + CH - 4], [x + CW - 4, front, base + CH - 4], [x + CW - 4, front, base + CH - 6.5], [x + 4, front, base + CH - 6.5]]);
-        parts.push(box(plan, base, CH, tone ? `m-${tone}` : "", `<path class="pnl" d="${plate}"/>${tone ? `<path class="tape ${tone}" d="${tape}"/>` : ""}<path class="ln mu" d="${plate}"/>`));
+        parts.push(box(plan, base, CH, "", `<path class="pnl" d="${plate}"/>${tone ? `<path class="tape ${tone}" d="${tape}"/>` : ""}<path class="ln mu" d="${plate}"/>`));
         parts.push(`<g transform="${m}">${logoMark(logo, -7, 8, 14, "logo")}<text class="tx ink" x="0" y="${CH - 8}" text-anchor="middle" font-size="${fix(Math.min(8.2, 92 / name.length))}">${esc(name)}</text></g>`);
         if (on) {
-          parts.push(`<circle class="glow" cx="${fix(lamp[0])}" cy="${fix(lamp[1] + 1)}" r="5"/><circle class="dot pol lamp" cx="${fix(lamp[0])}" cy="${fix(lamp[1] + 1)}" r="2.2"/>`);
+          parts.push(`<circle class="glow" cx="${fix(lamp[0])}" cy="${fix(lamp[1] + 1)}" r="5"/><circle class="dot sap lamp" cx="${fix(lamp[0])}" cy="${fix(lamp[1] + 1)}" r="2.2"/>`);
           litPoint = [lamp[0], lamp[1] + 1];
         } else parts.push(`<circle class="co" cx="${fix(lamp[0])}" cy="${fix(lamp[1] + 1)}" r="1.5"/>`);
         x += PITCH;
@@ -112,6 +111,6 @@ export function stackRack({ shelves, lit = "", logoMark, width = 796 }) {
   for (let z = 8; z < TOP - 8; z += 6) holes.push([IW + SIDE, -6, z]);
   out.push(box({ x: IW, y: -DEPTH, w: SIDE, d: DEPTH }, 0, TOP - 4, "", dots(holes, 0.7)));
 
-  const css = `.tape.sap{fill:var(--sap)}.tape.pol{fill:var(--pol)}.tape.ber{fill:var(--ber)}.glow{fill:var(--pol);opacity:.28}@keyframes lamp{0%,100%{opacity:1}50%{opacity:.4}}@media (prefers-reduced-motion:no-preference){.lamp,.glow{animation:lamp 2.4s ease-in-out infinite}}`;
+  const css = `.tape.sap{fill:var(--sap)}.tape.pol{fill:var(--pol)}.tape.ink{fill:var(--ink)}.tape.ber{fill:var(--ber)}.glow{fill:var(--sap);opacity:.28}@keyframes lamp{0%,100%{opacity:1}50%{opacity:.4}}@media (prefers-reduced-motion:no-preference){.lamp,.glow{animation:lamp 2.4s ease-in-out infinite}}`;
   return { svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}"><style>${css}</style>${out.join("")}</svg>`, width, height, litPoint };
 }

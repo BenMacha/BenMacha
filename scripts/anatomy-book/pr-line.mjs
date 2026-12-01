@@ -1,7 +1,7 @@
 // The pull request line: an intake hopper drops parcels (pull requests) onto an indexing conveyor
 // that carries them under a review station (a gantry with a stamp and a dial reading the share
-// merged). Merged pull requests end as sap parcels in the tray at the end of the line; the ones
-// still under review queue as pollen parcels in the pollen tray in front. Counters on both trays give the true
+// merged). Merged pull requests end as green parcels in the tray at the end of the line; the ones
+// still under review queue as red parcels in the red tray in front. Counters on both trays give the true
 // totals (each tray draws at most 12 parcels).
 //
 // prLine({ merged, open, width }) → { svg, width, height, points }

@@ -1,7 +1,6 @@
 // The open source contributions as a card index: a cabinet on a plinth with one drawer per
 // contributed project, pulled out. Each pull request is an index card standing in its drawer,
-// oldest at the back, with a tab on top: sap when merged, pollen while under review. The cabinet is
-// leaf green with brass screws. The front card
+// oldest at the back, with a tab on top: green when merged, red while under review. The front card
 // of each drawer carries the latest pull request (number, scope and title). The drawer front holds
 // a label with the project's logo, name and counts, and a pull.
 //
@@ -91,8 +90,8 @@ export function cardIndex({ projects, logoMark, width = 796 }) {
     const openings = list.map((_, i) => `<path class="hole" d="${rectY(Y, i * DW + 5, Z + TRAY_Z - 2, IW + 4, WALL + 6)}"/>`).join("");
     const screws = [];
     for (let i = 0; i <= cols; i++) screws.push([i * DW - 1, Y, H - 6]);
-    out.push(box(CAB, 0, H, "m-leaf", openings + dots(screws, 1.1, "pol") + line(seg([CAB.x, Y, H - 12], [CAB.x + CAB.w, Y, H - 12]), "sap")));
-    out.push(box({ x: CAB.x - 3, y: CAB.y - 3, w: CAB.w + 6, d: CAB.d + 5 }, H, 4, "m-leaf"));
+    out.push(box(CAB, 0, H, "", openings + dots(screws, 1.1) + line(seg([CAB.x, Y, H - 12], [CAB.x + CAB.w, Y, H - 12]), "ru")));
+    out.push(box({ x: CAB.x - 3, y: CAB.y - 3, w: CAB.w + 6, d: CAB.d + 5 }, H, 4));
 
     list.forEach((p, i) => {
       const x0 = i * DW + 7;

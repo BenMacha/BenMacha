@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Draws the Packagist and npm packages as a page of the technical book: one slatted crate per package on a
 // shelf, holding parcels in proportion to its installs, with a counter under it giving the
-// registry total. Label plates take the registry colour (Packagist amber, npm berry); a package
+// registry total. Label plates take the registry colour (Packagist ink, npm red); a package
 // not downloaded yet stands sealed. The ledger on the left numbers the crates.
 //
 // Usage: node scripts/packages_machine.mjs [downloads.json] [out.svg]
@@ -23,10 +23,10 @@ try {
 }
 // {"packages": [{name, downloads, what, description}]} from scripts/contributions.py; an older {"vendor/name": downloads} still works
 const list = Array.isArray(data.packages) ? data.packages : Object.entries(data).filter(([, v]) => Number.isFinite(v)).map(([name, downloads]) => ({ name, downloads }));
-// registry: "npm", or Packagist by default; each has its colour (Packagist amber, npm berry)
+// registry: "npm", or Packagist by default; each has its colour (Packagist ink, npm red)
 const PACKAGES = list.map((p) => {
   const npm = String(p.registry || "").toLowerCase() === "npm";
-  return { name: String(p.name), what: String(p.what || p.description || "").slice(0, 34), downloads: Math.max(0, Math.floor(Number(p.downloads) || 0)), registry: npm ? "npm" : "Packagist", tone: npm ? "ber" : "pol" };
+  return { name: String(p.name), what: String(p.what || p.description || "").slice(0, 34), downloads: Math.max(0, Math.floor(Number(p.downloads) || 0)), registry: npm ? "npm" : "Packagist", tone: npm ? "ber" : "ink" };
 });
 const short = (name) => name.split("/").pop();
 const downloads = (name) => PACKAGES.find((p) => p.name === name)?.downloads ?? 0;

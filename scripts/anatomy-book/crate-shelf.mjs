@@ -2,7 +2,7 @@
 // on the front and parcels inside in proportion to its installs (the biggest gets 8). A counter
 // under each crate, on the shelf edge, gives the true Packagist total.
 //
-// The label plate is in the colour of the registry (tone: "pol" Packagist, "ber" npm). A package
+// The label plate is in the colour of the registry (tone: "ink" Packagist, "ber" npm). A package
 // nobody has downloaded yet stands as a sealed crate: lid on, a strip of tape in the registry colour.
 //
 // crateShelf({ packages: [{ name, downloads, tone }], width }) → { svg, width, height, points }
@@ -52,7 +52,7 @@ export function crateShelf({ packages, width = 560 }) {
       out.push(box({ x: C.x - 1, y: C.y - 1, w: C.w + 2, d: C.d + 2 }, CR.h, 2.4, "", line(seg([C.x + 4, C.y + 3, CR.h + 2.4], [C.x + 4, fy - 2, CR.h + 2.4]) + seg([C.x + C.w - 4, C.y + 3, CR.h + 2.4], [C.x + C.w - 4, fy - 2, CR.h + 2.4]), "ru")));
       const tz = CR.h + 2.4;
       const tape = poly([[cx - 4, C.y - 1, tz], [cx + 4, C.y - 1, tz], [cx + 4, fy + 1, tz], [cx + 4, fy + 1, CR.h - 6], [cx - 4, fy + 1, CR.h - 6], [cx - 4, fy + 1, tz]]);
-      out.push(`<g class="bx m-${p.tone || "pol"}"><path class="tp" d="${tape}"/><path class="ed" d="${tape}${seg([cx - 4, fy + 1, tz], [cx + 4, fy + 1, tz])}"/></g>`);
+      out.push(`<g class="bx m-${p.tone || "ink"}"><path class="tp" d="${tape}"/><path class="ed" d="${tape}${seg([cx - 4, fy + 1, tz], [cx + 4, fy + 1, tz])}"/></g>`);
     }
     // parcels: up to 8, two layers of four, the top layer standing above the rim
     const count = p.downloads > 0 ? Math.max(1, Math.round((8 * p.downloads) / most)) : 0;
@@ -71,7 +71,7 @@ export function crateShelf({ packages, width = 560 }) {
     }
     // label plate on the crate front
     const short = p.name.split("/").pop();
-    out.push(box({ x: C.x + 5, y: fy, w: C.w - 10, d: 1.4 }, 4, 10, `m-${p.tone || "pol"}`));
+    out.push(box({ x: C.x + 5, y: fy, w: C.w - 10, d: 1.4 }, 4, 10, `m-${p.tone || "ink"}`));
     out.push(faceText("y", fy + 1.4, cx, 7.4, short, { size: Math.min(5.4, 74 / short.length), cls: "mono ink" }));
     // counter on the shelf edge: a bezel with one window per digit
     const digits = String(p.downloads).padStart(4, "0").slice(-6);

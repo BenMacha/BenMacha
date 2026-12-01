@@ -309,11 +309,27 @@ def packages_section(profile, items):
 # ---------------------------------------------------------------- organizations and stack
 
 
+# What each kind of lot on the street of orgs.svg looks like, for the alt text.
+LOTS = {
+    "restaurant": "a restaurant",
+    "agency": "a real estate agency",
+    "workshop": "a workshop",
+    "studio": "a studio with a chart in its window",
+    "apartments": "an apartment building with one window per open source pull request",
+    "garden": "a garden with one plant per technology of the stack",
+}
+
+
 def orgs_section(profile):
     orgs = profile.get("organizations", [])
-    alt = ", ".join(f"{o['name']} ({o['what'].lower()}, {', '.join(l['label'] for l in o.get('links', []))})" for o in orgs)
-    links = " — ".join(" · ".join(f"[{l['label'] if i else o['name']}]({l['url']})" for i, l in enumerate(o.get("links", []))) for o in orgs)
-    return f"![Organizations and projects: {alt}](profile-contrib/orgs.svg)\n\n{links}\n"
+
+    def lot(o):
+        links = ", ".join(l["label"] for l in o.get("links", []))
+        return f"{o['name']}, {LOTS.get(o.get('building'), 'a building')} ({o['what'].lower()}{', ' + links if links else ''})"
+
+    alt = "; ".join(lot(o) for o in orgs)
+    links = " — ".join(" · ".join(f"[{l['label'] if i else o['name']}]({l['url']})" for i, l in enumerate(o.get("links", []))) for o in orgs if o.get("links"))
+    return f"![Organizations and projects, a street of {len(orgs)} lots: {alt}](profile-contrib/orgs.svg)\n\n{links}\n"
 
 
 def stack_section(profile):

@@ -11,6 +11,10 @@ import * as k from "./iso-kit.mjs";
 import { esc, fitWidth, fix, kit } from "./draw.mjs";
 import { pin } from "./theme.mjs";
 
+// One colour per side of the work: server (backend, database) sap, client (frontend) pollen,
+// operations (devops) berry, the workbench tools (IDE) neutral.
+export const toneOf = (label) => (/back|data|api|server/i.test(label) ? "sap" : /front|mobile|ui/i.test(label) ? "pol" : /ops|cloud|infra/i.test(label) ? "ber" : "");
+
 export function stackRack({ shelves, lit = "", logoMark, width = 796 }) {
   const CW = 62;
   const CH = 38;

@@ -9,7 +9,7 @@
 
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname } from "node:path";
-import { stackRack } from "./anatomy-book/stack-rack.mjs";
+import { stackRack, toneOf } from "./anatomy-book/stack-rack.mjs";
 import { compact, esc, page, place } from "./anatomy-book/theme.mjs";
 import { logoMark } from "./logos.mjs";
 
@@ -18,9 +18,7 @@ const output = process.argv[2] || "profile-contrib/stack.svg";
 // ---------------------------------------------------------------- the stack, from profile-contrib/profile.json
 // shelves top first; logo: a key of scripts/logos.mjs, or "initials:XY" when Simple Icons has no mark for it.
 const profile = JSON.parse(readFileSync(process.env.PROFILE_JSON || "profile-contrib/profile.json", "utf8"));
-// one colour per side of the work: server (backend, database) sap, client (frontend) pollen,
-// operations (devops) berry, the workbench tools (IDE) neutral; a group may set its own "tone".
-const toneOf = (label) => (/back|data|api|server/i.test(label) ? "sap" : /front|mobile|ui/i.test(label) ? "pol" : /ops|cloud|infra/i.test(label) ? "ber" : "");
+// one colour per side of the work (toneOf); a group may set its own "tone"
 const SHELVES = profile.stack.shelves.map((groups) => groups.map((g) => ({ ...g, tone: g.tone ?? toneOf(g.label) })));
 const LIT = profile.stack.lit || "";
 const ALL = SHELVES.flat().flatMap((g) => g.items.map(([name]) => name));

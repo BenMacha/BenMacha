@@ -68,7 +68,7 @@ export function orgRow({ lots = [], logoMark = () => "", width = 560 } = {}) {
 
   const rim = k.circleRing(0, 0, R, 16);
   const { P, height } = fitWidth([...rim.map(([x, y]) => [x, y, 0]), ...rim.map(([x, y]) => [x, y, -9]), [backAt[0] - 30, backAt[1] - 20, towerH + 24]], width, { pad: 6, azimuth: AZ });
-  const { at, poly, seg, box, cyl, line, faceText, dots } = kit(P);
+  const { at, poly, seg, box, cyl, line, faceText, topText, dots } = kit(P);
   const dot = ([x, y, z], r = 1, cls = "dot") => {
     const [sx, sy] = at([x, y, z]);
     return `<circle class="${cls}" cx="${fix(sx)}" cy="${fix(sy)}" r="${r}"/>`;
@@ -366,6 +366,7 @@ export function orgRow({ lots = [], logoMark = () => "", width = 560 } = {}) {
 
   // ---------------------------------------------------------------- the lots around it
   const draw = { restaurant, agency, workshop, studio, apartments, garden };
+  const GROUND_TEXT = { sap: "gr", ber: "rd", pol: "pol", ink: "ink" };
   const o = at([0, 0, 0]);
   const items = [];
   const buildings = lots.map((lot, i) => {
@@ -377,6 +378,13 @@ export function orgRow({ lots = [], logoMark = () => "", width = 560 } = {}) {
     const shift = at([tx, ty - cy, 0]);
     const [dx, dy] = [shift[0] - o[0], shift[1] - o[1]];
     items.push({ depth: k.depthOf([tx, ty, 0], P), svg: `<g transform="translate(${fix(dx)} ${fix(dy)})">${out.join("")}</g>` });
+    // the lot's name painted on the ground in front of its door, in its colour, sorted with the
+    // buildings so a lot standing in front of it can still hide it
+    const name = String(lot.name ?? "");
+    if (name) {
+      const gy = ty - cy + b.front + (lot.kind === "garden" ? 20 : 34);
+      items.push({ depth: k.depthOf([tx - 12, gy, 0], P), svg: topText(tx - 12, gy, 0.2, name, { size: 12, cls: `h ${GROUND_TEXT[lot.tone] || "ink"}`, anchor: "middle" }) });
+    }
     out = saved;
     return { ...b, top: [b.top[0] + dx, b.top[1] + dy] };
   });

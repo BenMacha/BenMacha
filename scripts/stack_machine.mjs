@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Draws the tech stack as a page of the technical book: an equipment rack with four shelves of
 // modules, one per technology, each with its logo and name on a front plate. A numbered tag on the
-// rail names each section; the lamp of Symfony, used every day, is lit green.
+// rail names each section; the lamp of Symfony, used every day, glows and is named over the rack.
 //
 // Usage: node scripts/stack_machine.mjs [out.svg]   (default profile-contrib/stack.svg)
 // The shelves come from profile-contrib/profile.json ("stack").
@@ -10,7 +10,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname } from "node:path";
 import { stackRack } from "./anatomy-book/stack-rack.mjs";
-import { callout, compact, page, place } from "./anatomy-book/theme.mjs";
+import { compact, esc, page, place } from "./anatomy-book/theme.mjs";
 import { logoMark } from "./logos.mjs";
 
 const output = process.argv[2] || "profile-contrib/stack.svg";
@@ -18,7 +18,10 @@ const output = process.argv[2] || "profile-contrib/stack.svg";
 // ---------------------------------------------------------------- the stack, from profile-contrib/profile.json
 // shelves top first; logo: a key of scripts/logos.mjs, or "initials:XY" when Simple Icons has no mark for it.
 const profile = JSON.parse(readFileSync(process.env.PROFILE_JSON || "profile-contrib/profile.json", "utf8"));
-const SHELVES = profile.stack.shelves;
+// one colour per side of the work: server (backend, database) sap, client (frontend) pollen,
+// operations (devops) berry, the workbench tools (IDE) neutral; a group may set its own "tone".
+const toneOf = (label) => (/back|data|api|server/i.test(label) ? "sap" : /front|mobile|ui/i.test(label) ? "pol" : /ops|cloud|infra/i.test(label) ? "ber" : "");
+const SHELVES = profile.stack.shelves.map((groups) => groups.map((g) => ({ ...g, tone: g.tone ?? toneOf(g.label) })));
 const LIT = profile.stack.lit || "";
 const ALL = SHELVES.flat().flatMap((g) => g.items.map(([name]) => name));
 const GROUPS = SHELVES.flat().length;
@@ -32,7 +35,8 @@ const rack = stackRack({ shelves: SHELVES, lit: LIT, logoMark, width: AW });
 const AY = 74;
 const art = place(rack.svg, 22, AY, AW);
 const s = AW / rack.width;
-const C = rack.litPoint ? callout("", [22 + rack.litPoint[0] * s, AY + rack.litPoint[1] * s], [W - 160, 62], `${LIT}, used every day`) : "";
+// the lit lamp is named in the margin over the rack, no leader: the same glowing dot, then the words
+const C = rack.litPoint ? `<circle class="dot pol" cx="${W - 24 - 8}" cy="62" r="3.2"/><circle cx="${W - 24 - 8}" cy="62" r="6.5" fill="none" stroke="var(--pol)" stroke-width="1"/><text class="tx ink2" x="${W - 24 - 20}" y="66" font-size="11.5" text-anchor="end">lit lamp: ${esc(LIT)}, used every day</text>` : "";
 const H = Math.round(AY + art.h + 56);
 
 const svg = page({

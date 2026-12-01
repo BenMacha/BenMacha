@@ -3,12 +3,15 @@ copied without changes (apart from its two-line header) under the MIT License (s
 provides the isometric camera, the solids and the SVG string helpers used by the figures in this
 folder.
 
-theme.mjs (the book page, palettes and callouts), draw.mjs (the line-drawing parts) and the scene
+theme.mjs (the book page, palettes, pins and keys), draw.mjs (the line-drawing parts), font-subset.mjs
+(cuts the embedded fonts down to the characters a figure prints) and the scene
 modules pr-line.mjs, card-index.mjs, stack-rack.mjs, org-row.mjs, crate-shelf.mjs and contrib-grid.mjs are specific
 to this profile; they follow the "technical book" design of benmacha.tn.
 
-The fonts in fonts/ are latin subsets, as served by Google Fonts, embedded in each generated SVG,
-all licensed under the SIL Open Font License 1.1:
+The fonts in fonts/ are subsets (Basic Latin and a few punctuation marks, kerning kept, hinting
+removed) of the latin files served by Google Fonts, made with fontTools; each generated SVG embeds
+only the faces it uses, cut down again to the characters it prints. All are licensed under the SIL
+Open Font License 1.1:
 - Nunito ExtraBold, by The Nunito Project Authors (fonts/OFL-Nunito.txt)
 - Mulish Regular and Bold, by The Mulish Project Authors (fonts/OFL-Mulish.txt)
 - JetBrains Mono Regular, by The JetBrains Mono Project Authors (fonts/OFL-JetBrainsMono.txt)

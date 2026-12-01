@@ -7,6 +7,7 @@
 import * as k from "./iso-kit.mjs";
 
 export const fix = (v) => Math.round(v * 100) / 100;
+const tenth = (v) => Math.round(v * 10) / 10;
 export const esc = (text) => String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 export function kit(P) {
@@ -50,7 +51,10 @@ export function kit(P) {
   const ringOn = (face, at0, u, z, r, steps = 24) =>
     k.pathOf(k.circleRing(u, z, r, steps).map(([a, b]) => at(face === "y" ? [a, at0, b] : face === "x" ? [at0, -a, b] : [a, b, at0])), true);
 
-  return { at, poly, seg, depth, solid, box, cyl, line, faceRect, faceText, topText, ringOn };
+  // Many small round dots (screws, rivets, pegs) as one path of zero-length strokes with round caps.
+  const dots = (points, r = 1, cls = "") => (points.length ? `<path class="pt${cls ? " " + cls : ""}" stroke-width="${fix(r * 2)}" d="${points.map((p) => at(p)).map(([x, y]) => `M${tenth(x)} ${tenth(y)}h0`).join("")}"/>` : "");
+
+  return { at, poly, seg, depth, solid, box, cyl, line, faceRect, faceText, topText, ringOn, dots };
 }
 
 // Fits the points to a width and returns the projection with the height they need.

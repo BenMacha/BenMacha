@@ -199,14 +199,12 @@ const label = `Ali Ben Macha. Currently IT and generative AI project manager at 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}">
 <style>${faces}text{font-family:P,Poppins,"Segoe UI",system-ui,sans-serif}</style>
 <defs>
-<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.2" fill="#d6dbe1"/></pattern>
 <radialGradient id="warm" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fbd5d3" stop-opacity=".9"/><stop offset="1" stop-color="#fbd5d3" stop-opacity="0"/></radialGradient>
 <radialGradient id="fresh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#e3f4d4" stop-opacity=".9"/><stop offset="1" stop-color="#e3f4d4" stop-opacity="0"/></radialGradient>
 <linearGradient id="band" x1="0" x2="1"><stop offset="0" stop-color="#ec3b33"/><stop offset=".35" stop-color="#f28c28"/><stop offset=".6" stop-color="#f5c518"/><stop offset="1" stop-color="#3fae49"/></linearGradient>
 <filter id="lift" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity=".08"/></filter>
 </defs>
 <rect width="${W}" height="${H}" fill="#fff"/>
-<rect width="${W}" height="${H}" fill="url(#dots)"/>
 <ellipse cx="1330" cy="40" rx="420" ry="230" fill="url(#warm)"/>
 <ellipse cx="700" cy="380" rx="380" ry="170" fill="url(#fresh)"/>
 ${parts.join("\n")}

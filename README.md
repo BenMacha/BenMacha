@@ -32,7 +32,7 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 ![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
 
-41 merged, 14 under review (1 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
+44 merged, 11 under review (1 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 
 ### [Symfony](https://github.com/symfony/symfony)
 
@@ -83,8 +83,11 @@ Under review (4):
 
 ### [API Platform](https://github.com/api-platform/core)
 
-Merged (9):
+Merged (12):
 
+- [#8904](https://github.com/api-platform/core/pull/8904) **laravel**: ignore a non-string JSON:API include parameter
+- [#8903](https://github.com/api-platform/core/pull/8903) **laravel**: alias the joins of nested OrderFilter properties
+- [#8902](https://github.com/api-platform/core/pull/8902) **laravel**: ignore non-string values in DateFilter
 - [#8783](https://github.com/api-platform/core/pull/8783) **laravel**: filter on every value given to EqualsFilter
 - [#8782](https://github.com/api-platform/core/pull/8782) **laravel**: purge the HTTP cache on GraphQL mutations
 - [#8781](https://github.com/api-platform/core/pull/8781) **laravel**: ignore non-string values in search filters
@@ -95,11 +98,8 @@ Merged (9):
 - [#8776](https://github.com/api-platform/core/pull/8776) **doctrine**: reject too large pages with ODM partial pagination
 - [#8775](https://github.com/api-platform/core/pull/8775) **doctrine**: ignore nested array values in range and search filters
 
-Under review (4):
+Under review (1):
 
-- [#8904](https://github.com/api-platform/core/pull/8904) **laravel**: ignore a non-string JSON:API include parameter
-- [#8903](https://github.com/api-platform/core/pull/8903) **laravel**: alias the joins of nested OrderFilter properties
-- [#8902](https://github.com/api-platform/core/pull/8902) **laravel**: ignore non-string values in DateFilter
 - [#8901](https://github.com/api-platform/core/pull/8901) **laravel**: return the related item of a BelongsTo link
 
 ### [API Platform installer](https://github.com/api-platform/api-platform)

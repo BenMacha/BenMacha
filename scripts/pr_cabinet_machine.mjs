@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Draws the open source contributions as a page of the technical book: a card index with one drawer
-// per contributed project and one index card per pull request (green tab merged, red tab under
+// per contributed project and one index card per pull request (sap tab merged, pollen tab under
 // review), the latest pull request written on the front card of each drawer.
 //
 // Usage: node scripts/pr_cabinet_machine.mjs profile-contrib/stats.json [out.svg]
@@ -10,7 +10,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname } from "node:path";
 import { cardIndex } from "./anatomy-book/card-index.mjs";
-import { callout, compact, page, place } from "./anatomy-book/theme.mjs";
+import { compact, keyLine, page, pin, place } from "./anatomy-book/theme.mjs";
 import { logoMark } from "./logos.mjs";
 
 const input = process.argv[2] || "profile-contrib/stats.json";
@@ -34,7 +34,7 @@ const OPEN = all.reduce((s, p) => s + p.review, 0);
 
 const W = 840;
 const AW = W - 44;
-const label = `An isometric card index: one pulled-out drawer per contributed project and one index card per pull request, green tab when merged, red tab while under review; the front card of each drawer shows the latest pull request. ${projects
+const label = `An isometric card index: one pulled-out drawer per contributed project and one index card per pull request, sap green tab when merged, amber tab while under review; the front card of each drawer shows the latest pull request. ${projects
   .map((p) => {
     const last = [...p.prs].sort((a, b) => b.number - a.number)[0];
     return `${p.name}: ${p.merged} merged, ${p.review} under review, latest #${last.number} ${last.title}`;
@@ -45,11 +45,19 @@ const AY = 84;
 const art = place(scene.svg, 22, AY, AW);
 const s = AW / scene.width;
 const pt = ([x, y]) => [22 + x * s, AY + y * s];
+// numbered pins on the parts, named by the key line over the drawing
 const C = [];
-if (scene.points.drawer) C.push(callout(1, pt(scene.points.drawer), [40, 64], "drawer: one project"));
-if (scene.points.merged) C.push(callout(2, pt(scene.points.merged), [230, 64], "green tab: merged"));
-if (scene.points.review) C.push(callout(3, pt(scene.points.review), [420, 64], "red tab: under review"));
-if (scene.points.front) C.push(callout(4, pt(scene.points.front), [W - 200, 64], "front card: latest pull request"));
+const stems = scene.points.stems || {};
+if (scene.points.drawer) C.push(pin(1, pt(scene.points.drawer), "leaf"));
+if (scene.points.merged) C.push(pin(2, pt(scene.points.merged), "sap", 7.5, stems.merged ? 22 : 0));
+if (scene.points.review) C.push(pin(3, pt(scene.points.review), "pol", 7.5, stems.review ? 22 : 0));
+if (scene.points.front) C.push(pin(4, pt(scene.points.front), "ber"));
+C.push(keyLine([
+  { n: 1, label: "drawer: one project", tone: "leaf" },
+  { n: 2, label: "sap tab: merged", tone: "sap" },
+  { n: 3, label: "amber tab: under review", tone: "pol" },
+  { n: 4, label: "front card: latest pull request", tone: "ber" },
+], 24, 66, { gap: 20 }).svg);
 const H = Math.round(AY + art.h + 54);
 
 const svg = page({

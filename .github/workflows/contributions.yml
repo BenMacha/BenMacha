@@ -56,6 +56,11 @@ jobs:
           git add README.md profile-contrib
           # Commits only when the README, the data or a drawing changed.
           if git commit -m "Update open source contributions"; then
-            git pull --rebase
-            git push
+            # another push may land meanwhile: replay on top of it and keep the files just generated
+            # (-X theirs keeps the commit being replayed, ours); retry a few times
+            for attempt in 1 2 3; do
+              if git pull --rebase -X theirs && git push; then break; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((attempt * 10))
+            done
           fi

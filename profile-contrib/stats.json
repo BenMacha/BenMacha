@@ -23,161 +23,230 @@
           "title": "[Workflow] Fix linkStyle indexes in MermaidDumper when arcs are merged",
           "url": "https://github.com/symfony/symfony/pull/68579",
           "state": "merged",
-          "created": "2026-11-30"
+          "created": "2026-11-30",
+          "merged": "2026-11-30",
+          "milestone": "7.4",
+          "release": null
         },
         {
           "number": 68578,
           "title": "[Workflow] Fix GuardListener without a role hierarchy",
           "url": "https://github.com/symfony/symfony/pull/68578",
           "state": "merged",
-          "created": "2026-11-30"
+          "created": "2026-11-30",
+          "merged": "2026-11-30",
+          "milestone": "7.4",
+          "release": null
         },
         {
           "number": 68577,
           "title": "[Workflow] Pass the context to getMarking() in TraceableWorkflow",
           "url": "https://github.com/symfony/symfony/pull/68577",
           "state": "merged",
-          "created": "2026-11-30"
+          "created": "2026-11-30",
+          "merged": "2026-11-30",
+          "milestone": "7.4",
+          "release": null
         },
         {
           "number": 68576,
           "title": "[Lock] Fix CombinedStore refusing a TTL of one second",
           "url": "https://github.com/symfony/symfony/pull/68576",
           "state": "merged",
-          "created": "2026-11-30"
+          "created": "2026-11-30",
+          "merged": "2026-11-30",
+          "milestone": "7.4",
+          "release": null
         },
         {
           "number": 68575,
           "title": "[Lock] Keep the fractional part of the TTL in DoctrineDbalStore",
           "url": "https://github.com/symfony/symfony/pull/68575",
           "state": "merged",
-          "created": "2026-11-30"
+          "created": "2026-11-30",
+          "merged": "2026-11-30",
+          "milestone": "7.4",
+          "release": null
         },
         {
           "number": 68574,
           "title": "[Scheduler] Accept extra whitespace in hashed cron expressions",
           "url": "https://github.com/symfony/symfony/pull/68574",
           "state": "merged",
-          "created": "2026-11-30"
+          "created": "2026-11-30",
+          "merged": "2026-11-30",
+          "milestone": "7.4",
+          "release": null
         },
         {
           "number": 68573,
           "title": "[Scheduler] Fix multi-unit frequencies drifting across DST changes",
           "url": "https://github.com/symfony/symfony/pull/68573",
           "state": "merged",
-          "created": "2026-11-30"
+          "created": "2026-11-30",
+          "merged": "2026-11-30",
+          "milestone": "7.4",
+          "release": null
         },
         {
           "number": 67723,
           "title": "[Security] Do not request a re-authentication that cannot prove a recent authentication",
           "url": "https://github.com/symfony/symfony/pull/67723",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-01",
+          "milestone": "8.2",
+          "release": "v8.2.0"
         },
         {
           "number": 67722,
           "title": "[Messenger] Ignore ids that are not integers when finding a message of the Doctrine transport",
           "url": "https://github.com/symfony/symfony/pull/67722",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-01",
+          "milestone": "6.4",
+          "release": "v6.4.50"
         },
         {
           "number": 67712,
           "title": "[Messenger] Stop keeping alive the messages that a listener prevents the worker from handling",
           "url": "https://github.com/symfony/symfony/pull/67712",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-11-01",
+          "milestone": "7.4",
+          "release": "v7.4.23"
         },
         {
           "number": 67711,
           "title": "[Messenger] Do not resend the stamp headers of a received AMQP message",
           "url": "https://github.com/symfony/symfony/pull/67711",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-10-31",
+          "milestone": "6.4",
+          "release": "v6.4.50"
         },
         {
           "number": 67710,
           "title": "[Messenger] Do not expose the Redis DSN in the invalid host query parameter exception",
           "url": "https://github.com/symfony/symfony/pull/67710",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-10-31",
+          "milestone": "6.4",
+          "release": "v6.4.50"
         },
         {
           "number": 67709,
           "title": "[Messenger] Restore the schema assets filter when the Doctrine transport setup fails",
           "url": "https://github.com/symfony/symfony/pull/67709",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-10-31",
+          "milestone": "6.4",
+          "release": "v6.4.50"
         },
         {
           "number": 67708,
           "title": "[Security] Ignore target and failure paths that are neither paths nor absolute URLs",
           "url": "https://github.com/symfony/symfony/pull/67708",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-11-01",
+          "milestone": "6.4",
+          "release": "v6.4.50"
         },
         {
           "number": 67707,
           "title": "[Security] Reject login links with an out of range \"expires\" parameter",
           "url": "https://github.com/symfony/symfony/pull/67707",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-11-01",
+          "milestone": "6.4",
+          "release": "v6.4.50"
         },
         {
           "number": 67706,
           "title": "[Security] Reject remember-me cookies with an invalid expiration time",
           "url": "https://github.com/symfony/symfony/pull/67706",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-11-01",
+          "milestone": "6.4",
+          "release": "v6.4.50"
         },
         {
           "number": 67705,
           "title": "[RateLimiter] Validate the refill amount, the fixed window interval and the sliding window limit",
           "url": "https://github.com/symfony/symfony/pull/67705",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-11-01",
+          "milestone": "6.4",
+          "release": "v6.4.50"
         },
         {
           "number": 67704,
           "title": "[Cache] Fix the SQL of PdoTagAwareAdapter on MySQL, PostgreSQL, Oracle and SQL Server",
           "url": "https://github.com/symfony/symfony/pull/67704",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-10-31",
+          "milestone": "8.2",
+          "release": "v8.2.0"
         },
         {
           "number": 67703,
           "title": "[Cache] Honor the $save flag set by the callback in EarlyExpirationHandler",
           "url": "https://github.com/symfony/symfony/pull/67703",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-11-01",
+          "milestone": "6.4",
+          "release": "v6.4.50"
         },
         {
           "number": 67702,
           "title": "[Form] Fix submitting \"0\" to a non-compound root form",
           "url": "https://github.com/symfony/symfony/pull/67702",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-10-31",
+          "milestone": "6.4",
+          "release": "v6.4.50"
         },
         {
           "number": 67701,
           "title": "[Form] Fix the post_max_size check when it is set to a negative value",
           "url": "https://github.com/symfony/symfony/pull/67701",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-10-31",
+          "milestone": "6.4",
+          "release": "v6.4.50"
         },
         {
           "number": 67700,
           "title": "[Form] Ignore collection entries with invalid names when allow_add is enabled",
           "url": "https://github.com/symfony/symfony/pull/67700",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-11-01",
+          "milestone": "6.4",
+          "release": "v6.4.50"
         },
         {
           "number": 67699,
           "title": "[Form] Validate the collection entries that keep_as_list doesn't need to renumber",
           "url": "https://github.com/symfony/symfony/pull/67699",
           "state": "merged",
-          "created": "2026-10-31"
+          "created": "2026-10-31",
+          "merged": "2026-11-01",
+          "milestone": "7.4",
+          "release": "v7.4.23"
         }
       ]
     },
@@ -227,7 +296,8 @@
           "url": "https://github.com/symfony/symfony-docs/pull/23533",
           "state": "open",
           "created": "2026-11-30",
-          "approved": false
+          "approved": false,
+          "milestone": "7.4"
         },
         {
           "number": 23532,
@@ -235,7 +305,8 @@
           "url": "https://github.com/symfony/symfony-docs/pull/23532",
           "state": "open",
           "created": "2026-11-30",
-          "approved": false
+          "approved": false,
+          "milestone": "7.4"
         },
         {
           "number": 23531,
@@ -243,7 +314,8 @@
           "url": "https://github.com/symfony/symfony-docs/pull/23531",
           "state": "open",
           "created": "2026-11-30",
-          "approved": true
+          "approved": true,
+          "milestone": "7.4"
         },
         {
           "number": 23530,
@@ -251,7 +323,8 @@
           "url": "https://github.com/symfony/symfony-docs/pull/23530",
           "state": "open",
           "created": "2026-11-30",
-          "approved": false
+          "approved": false,
+          "milestone": "7.4"
         }
       ]
     },
@@ -271,21 +344,27 @@
           "title": "fix(laravel): ignore a non-string JSON:API include parameter",
           "url": "https://github.com/api-platform/core/pull/8904",
           "state": "merged",
-          "created": "2026-11-30"
+          "created": "2026-11-30",
+          "merged": "2026-12-01",
+          "release": null
         },
         {
           "number": 8903,
           "title": "fix(laravel): alias the joins of nested OrderFilter properties",
           "url": "https://github.com/api-platform/core/pull/8903",
           "state": "merged",
-          "created": "2026-11-30"
+          "created": "2026-11-30",
+          "merged": "2026-12-01",
+          "release": null
         },
         {
           "number": 8902,
           "title": "fix(laravel): ignore non-string values in DateFilter",
           "url": "https://github.com/api-platform/core/pull/8902",
           "state": "merged",
-          "created": "2026-11-30"
+          "created": "2026-11-30",
+          "merged": "2026-12-01",
+          "release": null
         },
         {
           "number": 8901,
@@ -300,63 +379,81 @@
           "title": "fix(laravel): filter on every value given to EqualsFilter",
           "url": "https://github.com/api-platform/core/pull/8783",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-03",
+          "release": "v5.0.6"
         },
         {
           "number": 8782,
           "title": "fix(laravel): purge the HTTP cache on GraphQL mutations",
           "url": "https://github.com/api-platform/core/pull/8782",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-03",
+          "release": "v5.0.6"
         },
         {
           "number": 8781,
           "title": "fix(laravel): ignore non-string values in search filters",
           "url": "https://github.com/api-platform/core/pull/8781",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-03",
+          "release": "v5.0.6"
         },
         {
           "number": 8780,
           "title": "fix(serializer): unwrap the collection key type, not the collection type",
           "url": "https://github.com/api-platform/core/pull/8780",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-03",
+          "release": "v5.0.6"
         },
         {
           "number": 8779,
           "title": "fix(state): reject invalid GraphQL pagination cursors",
           "url": "https://github.com/api-platform/core/pull/8779",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-03",
+          "release": "v5.0.6"
         },
         {
           "number": 8778,
           "title": "fix(serializer): reject a non-string id in JSON-LD and JSON:API relations",
           "url": "https://github.com/api-platform/core/pull/8778",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-03",
+          "release": "v5.0.6"
         },
         {
           "number": 8777,
           "title": "fix(doctrine): left join collection associations in IriFilter inside OR groups",
           "url": "https://github.com/api-platform/core/pull/8777",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-04",
+          "release": "v5.0.6"
         },
         {
           "number": 8776,
           "title": "fix(doctrine): reject too large pages with ODM partial pagination",
           "url": "https://github.com/api-platform/core/pull/8776",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-03",
+          "release": "v5.0.6"
         },
         {
           "number": 8775,
           "title": "fix(doctrine): ignore nested array values in range and search filters",
           "url": "https://github.com/api-platform/core/pull/8775",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-03",
+          "release": "v5.0.6"
         }
       ]
     },
@@ -376,14 +473,18 @@
           "title": "feat(installer): validate --symfony-docker-ref",
           "url": "https://github.com/api-platform/api-platform/pull/3024",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-06",
+          "release": "v10.0.6"
         },
         {
           "number": 3023,
           "title": "fix: print the release version",
           "url": "https://github.com/api-platform/api-platform/pull/3023",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-24",
+          "release": "v10.0.6"
         }
       ]
     },
@@ -403,7 +504,10 @@
           "title": "caddyhttp: lower-case path patterns with placeholders at request time",
           "url": "https://github.com/caddyserver/caddy/pull/8343",
           "state": "merged",
-          "created": "2026-11-03"
+          "created": "2026-11-03",
+          "merged": "2026-11-04",
+          "milestone": "v2.11.9",
+          "release": null
         },
         {
           "number": 8342,
@@ -426,7 +530,10 @@
           "title": "fileserver: handle empty files in size try policies",
           "url": "https://github.com/caddyserver/caddy/pull/8322",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-03",
+          "milestone": "v2.11.8",
+          "release": null
         },
         {
           "number": 8321,
@@ -441,7 +548,10 @@
           "title": "reverseproxy: skip unavailable upstream with a single weighted_round_robin weight",
           "url": "https://github.com/caddyserver/caddy/pull/8320",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-03",
+          "milestone": "v2.11.8",
+          "release": null
         },
         {
           "number": 8319,
@@ -456,21 +566,30 @@
           "title": "reverseproxy: close upstream body when handle_response status is invalid",
           "url": "https://github.com/caddyserver/caddy/pull/8318",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-03",
+          "milestone": "v2.11.8",
+          "release": null
         },
         {
           "number": 8317,
           "title": "admin: authorize remote requests matching any permission entry",
           "url": "https://github.com/caddyserver/caddy/pull/8317",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-03",
+          "milestone": "v2.11.8",
+          "release": null
         },
         {
           "number": 8316,
           "title": "caddyfile: reject negative import argument indices",
           "url": "https://github.com/caddyserver/caddy/pull/8316",
           "state": "merged",
-          "created": "2026-11-01"
+          "created": "2026-11-01",
+          "merged": "2026-11-03",
+          "milestone": "v2.11.8",
+          "release": null
         }
       ]
     },
@@ -537,7 +656,9 @@
           "title": "add enum filter",
           "url": "https://github.com/ccmbenchmark/ting_api_platform/pull/18",
           "state": "merged",
-          "created": "2024-09-16"
+          "created": "2024-09-16",
+          "merged": "2024-09-16",
+          "release": null
         }
       ]
     }

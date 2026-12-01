@@ -71,8 +71,43 @@ def search(query):
         page += 1
 
 
-def contributions(profile):
+def releases_of(repo, cache={}):
+    """Published releases of a repository, oldest first: [(tag, date)]. Empty when it has none."""
+    if repo not in cache:
+        try:
+            data = get_json(f"https://api.github.com/repos/{repo}/releases?per_page=100", github=True)
+            cache[repo] = sorted(((r["tag_name"], r["published_at"][:10]) for r in data if r.get("published_at") and not r.get("draft") and not r.get("prerelease")), key=lambda r: r[1])
+        except Exception as error:
+            print(f"{repo}: releases not read ({error})", file=sys.stderr)
+            cache[repo] = []
+    return cache[repo]
+
+
+def shipped_in(repo, number, merged, milestone=None):
+    """First release that contains a merged pull request: the oldest release after the merge whose tag holds the merge commit."""
+    try:
+        sha = get_json(f"https://api.github.com/repos/{repo}/pulls/{number}", github=True).get("merge_commit_sha")
+    except Exception:
+        return None
+    if not sha:
+        return None
+    stable = [r for r in releases_of(repo) if r[1] >= merged and not re.search(r"(alpha|beta|rc)", r[0], re.I)]
+    # a fix merged into a maintained branch ships in that branch first (7.4.x before 8.0)
+    branch = [r for r in stable if milestone and re.sub(r"^v", "", r[0]).startswith(f"{milestone}.")]
+    for tag, date in (branch or stable)[:8]:
+        try:
+            status = get_json(f"https://api.github.com/repos/{repo}/compare/{urllib.parse.quote(tag)}...{sha}", github=True)["status"]
+        except Exception:
+            continue
+        if status in ("behind", "identical"):
+            return tag
+    return None
+
+
+def contributions(profile, previous=None):
     """The contributed projects, from the GitHub search. Raises on API errors."""
+    # releases already found stay: a merged pull request does not move to another release
+    known = {(p["repo"], x["number"]): x.get("release") for p in (previous or {}).get("projects", []) for x in p.get("prs", []) if x.get("release")}
     login = profile.get("login", "BenMacha")
     config = profile.get("contributions", {})
     overrides = config.get("overrides", {})
@@ -93,6 +128,12 @@ def contributions(profile):
             pr["approved"] = bool(decisive) and decisive[-1] == "APPROVED"
         if state == "closed":
             pr["closed"] = (item.get("closed_at") or "")[:10]
+        if state == "merged":
+            pr["merged"] = item["pull_request"]["merged_at"][:10]
+        if item.get("milestone"):
+            pr["milestone"] = item["milestone"]["title"]
+        if state == "merged":
+            pr["release"] = known.get((repo, item["number"])) or shipped_in(repo, item["number"], pr["merged"], pr.get("milestone"))
         repos.setdefault(repo, []).append(pr)
     order = {name.lower(): i for i, name in enumerate(config.get("order", []))}
     projects = []
@@ -144,7 +185,14 @@ def line(pr):
     scope, text = label(pr["title"])
     prefix = f"**{scope}**: " if scope else ""
     tag = " *(approved, merge pending)*" if pr.get("approved") else ""
-    return f"- [#{pr['number']}]({pr['url']}) {prefix}{text}{tag}"
+    if pr["state"] == "merged":
+        version = f", in [{pr['release']}](https://github.com/{pr['url'].split('/')[3]}/{pr['url'].split('/')[4]}/releases/tag/{pr['release']})" if pr.get("release") else (f", for {pr['milestone']}" if pr.get("milestone") else "")
+        when = f" · merged {pr.get('merged', '')}{version}" if pr.get("merged") else ""
+    elif pr["state"] == "closed":
+        when = f" · closed {pr['closed']}" if pr.get("closed") else ""
+    else:
+        when = f" · opened {pr['created']}" + (f", for {pr['milestone']}" if pr.get("milestone") else "")
+    return f"- [#{pr['number']}]({pr['url']}) {prefix}{text}{tag}{when}"
 
 
 def contributions_section(stats):
@@ -290,7 +338,7 @@ def replace(readme, name, body):
 def main():
     profile = load(PROFILE, {})
     try:
-        stats = contributions(profile)
+        stats = contributions(profile, load(STATS, {}))
         save(STATS, stats)
     except Exception as error:  # network, HTTP or API error: keep the last data
         print(f"{STATS}: not updated ({error})", file=sys.stderr)

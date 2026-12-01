@@ -47,94 +47,94 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 Merged (23):
 
-- [#68579](https://github.com/symfony/symfony/pull/68579) **Workflow**: Fix linkStyle indexes in MermaidDumper when arcs are merged
-- [#68578](https://github.com/symfony/symfony/pull/68578) **Workflow**: Fix GuardListener without a role hierarchy
-- [#68577](https://github.com/symfony/symfony/pull/68577) **Workflow**: Pass the context to getMarking() in TraceableWorkflow
-- [#68576](https://github.com/symfony/symfony/pull/68576) **Lock**: Fix CombinedStore refusing a TTL of one second
-- [#68575](https://github.com/symfony/symfony/pull/68575) **Lock**: Keep the fractional part of the TTL in DoctrineDbalStore
-- [#68574](https://github.com/symfony/symfony/pull/68574) **Scheduler**: Accept extra whitespace in hashed cron expressions
-- [#68573](https://github.com/symfony/symfony/pull/68573) **Scheduler**: Fix multi-unit frequencies drifting across DST changes
-- [#67723](https://github.com/symfony/symfony/pull/67723) **Security**: Do not request a re-authentication that cannot prove a recent authentication
-- [#67722](https://github.com/symfony/symfony/pull/67722) **Messenger**: Ignore ids that are not integers when finding a message of the Doctrine transport
-- [#67712](https://github.com/symfony/symfony/pull/67712) **Messenger**: Stop keeping alive the messages that a listener prevents the worker from handling
-- [#67711](https://github.com/symfony/symfony/pull/67711) **Messenger**: Do not resend the stamp headers of a received AMQP message
-- [#67710](https://github.com/symfony/symfony/pull/67710) **Messenger**: Do not expose the Redis DSN in the invalid host query parameter exception
-- [#67709](https://github.com/symfony/symfony/pull/67709) **Messenger**: Restore the schema assets filter when the Doctrine transport setup fails
-- [#67708](https://github.com/symfony/symfony/pull/67708) **Security**: Ignore target and failure paths that are neither paths nor absolute URLs
-- [#67707](https://github.com/symfony/symfony/pull/67707) **Security**: Reject login links with an out of range "expires" parameter
-- [#67706](https://github.com/symfony/symfony/pull/67706) **Security**: Reject remember-me cookies with an invalid expiration time
-- [#67705](https://github.com/symfony/symfony/pull/67705) **RateLimiter**: Validate the refill amount, the fixed window interval and the sliding window limit
-- [#67704](https://github.com/symfony/symfony/pull/67704) **Cache**: Fix the SQL of PdoTagAwareAdapter on MySQL, PostgreSQL, Oracle and SQL Server
-- [#67703](https://github.com/symfony/symfony/pull/67703) **Cache**: Honor the $save flag set by the callback in EarlyExpirationHandler
-- [#67702](https://github.com/symfony/symfony/pull/67702) **Form**: Fix submitting "0" to a non-compound root form
-- [#67701](https://github.com/symfony/symfony/pull/67701) **Form**: Fix the post_max_size check when it is set to a negative value
-- [#67700](https://github.com/symfony/symfony/pull/67700) **Form**: Ignore collection entries with invalid names when allow_add is enabled
-- [#67699](https://github.com/symfony/symfony/pull/67699) **Form**: Validate the collection entries that keep_as_list doesn't need to renumber
+- [#68579](https://github.com/symfony/symfony/pull/68579) **Workflow**: Fix linkStyle indexes in MermaidDumper when arcs are merged · merged 2026-11-30, for 7.4
+- [#68578](https://github.com/symfony/symfony/pull/68578) **Workflow**: Fix GuardListener without a role hierarchy · merged 2026-11-30, for 7.4
+- [#68577](https://github.com/symfony/symfony/pull/68577) **Workflow**: Pass the context to getMarking() in TraceableWorkflow · merged 2026-11-30, for 7.4
+- [#68576](https://github.com/symfony/symfony/pull/68576) **Lock**: Fix CombinedStore refusing a TTL of one second · merged 2026-11-30, for 7.4
+- [#68575](https://github.com/symfony/symfony/pull/68575) **Lock**: Keep the fractional part of the TTL in DoctrineDbalStore · merged 2026-11-30, for 7.4
+- [#68574](https://github.com/symfony/symfony/pull/68574) **Scheduler**: Accept extra whitespace in hashed cron expressions · merged 2026-11-30, for 7.4
+- [#68573](https://github.com/symfony/symfony/pull/68573) **Scheduler**: Fix multi-unit frequencies drifting across DST changes · merged 2026-11-30, for 7.4
+- [#67723](https://github.com/symfony/symfony/pull/67723) **Security**: Do not request a re-authentication that cannot prove a recent authentication · merged 2026-11-01, in [v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0)
+- [#67722](https://github.com/symfony/symfony/pull/67722) **Messenger**: Ignore ids that are not integers when finding a message of the Doctrine transport · merged 2026-11-01, in [v6.4.50](https://github.com/symfony/symfony/releases/tag/v6.4.50)
+- [#67712](https://github.com/symfony/symfony/pull/67712) **Messenger**: Stop keeping alive the messages that a listener prevents the worker from handling · merged 2026-11-01, in [v7.4.23](https://github.com/symfony/symfony/releases/tag/v7.4.23)
+- [#67711](https://github.com/symfony/symfony/pull/67711) **Messenger**: Do not resend the stamp headers of a received AMQP message · merged 2026-10-31, in [v6.4.50](https://github.com/symfony/symfony/releases/tag/v6.4.50)
+- [#67710](https://github.com/symfony/symfony/pull/67710) **Messenger**: Do not expose the Redis DSN in the invalid host query parameter exception · merged 2026-10-31, in [v6.4.50](https://github.com/symfony/symfony/releases/tag/v6.4.50)
+- [#67709](https://github.com/symfony/symfony/pull/67709) **Messenger**: Restore the schema assets filter when the Doctrine transport setup fails · merged 2026-10-31, in [v6.4.50](https://github.com/symfony/symfony/releases/tag/v6.4.50)
+- [#67708](https://github.com/symfony/symfony/pull/67708) **Security**: Ignore target and failure paths that are neither paths nor absolute URLs · merged 2026-11-01, in [v6.4.50](https://github.com/symfony/symfony/releases/tag/v6.4.50)
+- [#67707](https://github.com/symfony/symfony/pull/67707) **Security**: Reject login links with an out of range "expires" parameter · merged 2026-11-01, in [v6.4.50](https://github.com/symfony/symfony/releases/tag/v6.4.50)
+- [#67706](https://github.com/symfony/symfony/pull/67706) **Security**: Reject remember-me cookies with an invalid expiration time · merged 2026-11-01, in [v6.4.50](https://github.com/symfony/symfony/releases/tag/v6.4.50)
+- [#67705](https://github.com/symfony/symfony/pull/67705) **RateLimiter**: Validate the refill amount, the fixed window interval and the sliding window limit · merged 2026-11-01, in [v6.4.50](https://github.com/symfony/symfony/releases/tag/v6.4.50)
+- [#67704](https://github.com/symfony/symfony/pull/67704) **Cache**: Fix the SQL of PdoTagAwareAdapter on MySQL, PostgreSQL, Oracle and SQL Server · merged 2026-10-31, in [v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0)
+- [#67703](https://github.com/symfony/symfony/pull/67703) **Cache**: Honor the $save flag set by the callback in EarlyExpirationHandler · merged 2026-11-01, in [v6.4.50](https://github.com/symfony/symfony/releases/tag/v6.4.50)
+- [#67702](https://github.com/symfony/symfony/pull/67702) **Form**: Fix submitting "0" to a non-compound root form · merged 2026-10-31, in [v6.4.50](https://github.com/symfony/symfony/releases/tag/v6.4.50)
+- [#67701](https://github.com/symfony/symfony/pull/67701) **Form**: Fix the post_max_size check when it is set to a negative value · merged 2026-10-31, in [v6.4.50](https://github.com/symfony/symfony/releases/tag/v6.4.50)
+- [#67700](https://github.com/symfony/symfony/pull/67700) **Form**: Ignore collection entries with invalid names when allow_add is enabled · merged 2026-11-01, in [v6.4.50](https://github.com/symfony/symfony/releases/tag/v6.4.50)
+- [#67699](https://github.com/symfony/symfony/pull/67699) **Form**: Validate the collection entries that keep_as_list doesn't need to renumber · merged 2026-11-01, in [v7.4.23](https://github.com/symfony/symfony/releases/tag/v7.4.23)
 
 ### [Symfony AI](https://github.com/symfony/ai)
 
 Under review (2):
 
-- [#3076](https://github.com/symfony/ai/pull/3076) **Platform**: [Anthropic] Throw ContentFilterException when a response is refused before any text
-- [#3074](https://github.com/symfony/ai/pull/3074) **Platform**: [Anthropic] Add claude-fable-5-2 to the model catalog
+- [#3076](https://github.com/symfony/ai/pull/3076) **Platform**: [Anthropic] Throw ContentFilterException when a response is refused before any text · opened 2026-11-30
+- [#3074](https://github.com/symfony/ai/pull/3074) **Platform**: [Anthropic] Add claude-fable-5-2 to the model catalog · opened 2026-11-30
 
 ### [Symfony documentation](https://github.com/symfony/symfony-docs)
 
 Under review (4):
 
-- [#23531](https://github.com/symfony/symfony-docs/pull/23531) **Scheduler**: Fix some code examples *(approved, merge pending)*
-- [#23533](https://github.com/symfony/symfony-docs/pull/23533) **Lock**: Fix the MongoDbStore options precedence and write concern
-- [#23532](https://github.com/symfony/symfony-docs/pull/23532) **Clock**: Assign the clock returned by withTimeZone()
-- [#23530](https://github.com/symfony/symfony-docs/pull/23530) **Workflow**: Fix configuration examples
+- [#23531](https://github.com/symfony/symfony-docs/pull/23531) **Scheduler**: Fix some code examples *(approved, merge pending)* · opened 2026-11-30, for 7.4
+- [#23533](https://github.com/symfony/symfony-docs/pull/23533) **Lock**: Fix the MongoDbStore options precedence and write concern · opened 2026-11-30, for 7.4
+- [#23532](https://github.com/symfony/symfony-docs/pull/23532) **Clock**: Assign the clock returned by withTimeZone() · opened 2026-11-30, for 7.4
+- [#23530](https://github.com/symfony/symfony-docs/pull/23530) **Workflow**: Fix configuration examples · opened 2026-11-30, for 7.4
 
 ### [API Platform](https://github.com/api-platform/core)
 
 Merged (12):
 
-- [#8904](https://github.com/api-platform/core/pull/8904) **laravel**: ignore a non-string JSON:API include parameter
-- [#8903](https://github.com/api-platform/core/pull/8903) **laravel**: alias the joins of nested OrderFilter properties
-- [#8902](https://github.com/api-platform/core/pull/8902) **laravel**: ignore non-string values in DateFilter
-- [#8783](https://github.com/api-platform/core/pull/8783) **laravel**: filter on every value given to EqualsFilter
-- [#8782](https://github.com/api-platform/core/pull/8782) **laravel**: purge the HTTP cache on GraphQL mutations
-- [#8781](https://github.com/api-platform/core/pull/8781) **laravel**: ignore non-string values in search filters
-- [#8780](https://github.com/api-platform/core/pull/8780) **serializer**: unwrap the collection key type, not the collection type
-- [#8779](https://github.com/api-platform/core/pull/8779) **state**: reject invalid GraphQL pagination cursors
-- [#8778](https://github.com/api-platform/core/pull/8778) **serializer**: reject a non-string id in JSON-LD and JSON:API relations
-- [#8777](https://github.com/api-platform/core/pull/8777) **doctrine**: left join collection associations in IriFilter inside OR groups
-- [#8776](https://github.com/api-platform/core/pull/8776) **doctrine**: reject too large pages with ODM partial pagination
-- [#8775](https://github.com/api-platform/core/pull/8775) **doctrine**: ignore nested array values in range and search filters
+- [#8904](https://github.com/api-platform/core/pull/8904) **laravel**: ignore a non-string JSON:API include parameter · merged 2026-12-01
+- [#8903](https://github.com/api-platform/core/pull/8903) **laravel**: alias the joins of nested OrderFilter properties · merged 2026-12-01
+- [#8902](https://github.com/api-platform/core/pull/8902) **laravel**: ignore non-string values in DateFilter · merged 2026-12-01
+- [#8783](https://github.com/api-platform/core/pull/8783) **laravel**: filter on every value given to EqualsFilter · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
+- [#8782](https://github.com/api-platform/core/pull/8782) **laravel**: purge the HTTP cache on GraphQL mutations · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
+- [#8781](https://github.com/api-platform/core/pull/8781) **laravel**: ignore non-string values in search filters · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
+- [#8780](https://github.com/api-platform/core/pull/8780) **serializer**: unwrap the collection key type, not the collection type · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
+- [#8779](https://github.com/api-platform/core/pull/8779) **state**: reject invalid GraphQL pagination cursors · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
+- [#8778](https://github.com/api-platform/core/pull/8778) **serializer**: reject a non-string id in JSON-LD and JSON:API relations · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
+- [#8777](https://github.com/api-platform/core/pull/8777) **doctrine**: left join collection associations in IriFilter inside OR groups · merged 2026-11-04, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
+- [#8776](https://github.com/api-platform/core/pull/8776) **doctrine**: reject too large pages with ODM partial pagination · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
+- [#8775](https://github.com/api-platform/core/pull/8775) **doctrine**: ignore nested array values in range and search filters · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
 
 Under review (1):
 
-- [#8901](https://github.com/api-platform/core/pull/8901) **laravel**: return the related item of a BelongsTo link
+- [#8901](https://github.com/api-platform/core/pull/8901) **laravel**: return the related item of a BelongsTo link · opened 2026-11-30
 
 ### [API Platform installer](https://github.com/api-platform/api-platform)
 
 Merged (2):
 
-- [#3024](https://github.com/api-platform/api-platform/pull/3024) **installer**: validate --symfony-docker-ref
-- [#3023](https://github.com/api-platform/api-platform/pull/3023) print the release version
+- [#3024](https://github.com/api-platform/api-platform/pull/3024) **installer**: validate --symfony-docker-ref · merged 2026-11-06, in [v10.0.6](https://github.com/api-platform/api-platform/releases/tag/v10.0.6)
+- [#3023](https://github.com/api-platform/api-platform/pull/3023) print the release version · merged 2026-11-24, in [v10.0.6](https://github.com/api-platform/api-platform/releases/tag/v10.0.6)
 
 ### [Caddy](https://github.com/caddyserver/caddy)
 
 Merged (6):
 
-- [#8343](https://github.com/caddyserver/caddy/pull/8343) **caddyhttp**: lower-case path patterns with placeholders at request time
-- [#8322](https://github.com/caddyserver/caddy/pull/8322) **fileserver**: handle empty files in size try policies
-- [#8320](https://github.com/caddyserver/caddy/pull/8320) **reverseproxy**: skip unavailable upstream with a single weighted_round_robin weight
-- [#8318](https://github.com/caddyserver/caddy/pull/8318) **reverseproxy**: close upstream body when handle_response status is invalid
-- [#8317](https://github.com/caddyserver/caddy/pull/8317) **admin**: authorize remote requests matching any permission entry
-- [#8316](https://github.com/caddyserver/caddy/pull/8316) **caddyfile**: reject negative import argument indices
+- [#8343](https://github.com/caddyserver/caddy/pull/8343) **caddyhttp**: lower-case path patterns with placeholders at request time · merged 2026-11-04, for v2.11.9
+- [#8322](https://github.com/caddyserver/caddy/pull/8322) **fileserver**: handle empty files in size try policies · merged 2026-11-03, for v2.11.8
+- [#8320](https://github.com/caddyserver/caddy/pull/8320) **reverseproxy**: skip unavailable upstream with a single weighted_round_robin weight · merged 2026-11-03, for v2.11.8
+- [#8318](https://github.com/caddyserver/caddy/pull/8318) **reverseproxy**: close upstream body when handle_response status is invalid · merged 2026-11-03, for v2.11.8
+- [#8317](https://github.com/caddyserver/caddy/pull/8317) **admin**: authorize remote requests matching any permission entry · merged 2026-11-03, for v2.11.8
+- [#8316](https://github.com/caddyserver/caddy/pull/8316) **caddyfile**: reject negative import argument indices · merged 2026-11-03, for v2.11.8
 
 Under review (1):
 
-- [#8342](https://github.com/caddyserver/caddy/pull/8342) **fastcgi**: fail the request when a param name cannot fit in a record
+- [#8342](https://github.com/caddyserver/caddy/pull/8342) **fastcgi**: fail the request when a param name cannot fit in a record · opened 2026-11-03
 
 Closed without merge (3):
 
-- [#8323](https://github.com/caddyserver/caddy/pull/8323) **logging**: close the redialed conn when writing to it fails
-- [#8321](https://github.com/caddyserver/caddy/pull/8321) **fastcgi**: skip params whose name cannot fit in a record
-- [#8319](https://github.com/caddyserver/caddy/pull/8319) **caddyhttp**: keep placeholder names intact in path matcher
+- [#8323](https://github.com/caddyserver/caddy/pull/8323) **logging**: close the redialed conn when writing to it fails · closed 2026-11-03
+- [#8321](https://github.com/caddyserver/caddy/pull/8321) **fastcgi**: skip params whose name cannot fit in a record · closed 2026-11-03
+- [#8319](https://github.com/caddyserver/caddy/pull/8319) **caddyhttp**: keep placeholder names intact in path matcher · closed 2026-11-03
 
 ### [Ting](https://github.com/ccmbenchmark/ting) (CCM Benchmark ORM)
 
@@ -142,19 +142,19 @@ Closed without merge (3):
 
 Under review (3):
 
-- [#137](https://github.com/ccmbenchmark/ting/pull/137) **ci**: fix the lowest-deps job, add PHP 8.5, composer audit, Dependabot, issue template and security policy
-- [#136](https://github.com/ccmbenchmark/ting/pull/136) **security**: escape SQL identifiers, validate order keys, quote the Pgsql DSN and check timezones
-- [#123](https://github.com/ccmbenchmark/ting/pull/123) Fix #122: Missing Return Statement in PostgreSQL Driver
+- [#137](https://github.com/ccmbenchmark/ting/pull/137) **ci**: fix the lowest-deps job, add PHP 8.5, composer audit, Dependabot, issue template and security policy · opened 2026-10-31
+- [#136](https://github.com/ccmbenchmark/ting/pull/136) **security**: escape SQL identifiers, validate order keys, quote the Pgsql DSN and check timezones · opened 2026-10-31
+- [#123](https://github.com/ccmbenchmark/ting/pull/123) Fix #122: Missing Return Statement in PostgreSQL Driver · opened 2025-08-27
 
 Closed without merge (1):
 
-- [#121](https://github.com/ccmbenchmark/ting/pull/121) Fix #120: SQL Injection Vulnerability in PostgreSQL Driver
+- [#121](https://github.com/ccmbenchmark/ting/pull/121) Fix #120: SQL Injection Vulnerability in PostgreSQL Driver · closed 2026-10-31
 
 ### [Ting for API Platform](https://github.com/ccmbenchmark/ting_api_platform)
 
 Merged (1):
 
-- [#18](https://github.com/ccmbenchmark/ting_api_platform/pull/18) add enum filter
+- [#18](https://github.com/ccmbenchmark/ting_api_platform/pull/18) add enum filter · merged 2024-09-16
 <!-- CONTRIBUTIONS:END -->
 
 ## 🌍 [Personal Portfolio](https://github.com/BenMacha/benmacha.github.io)

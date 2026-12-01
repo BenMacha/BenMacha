@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Draws the open source pull requests as a page of the technical book: a pull request line where
 // parcels (pull requests) leave an intake hopper, pass under a review station with a stamp and a
-// dial, and end in the green "merged" tray or wait in the red-outlined "under review" tray. The
-// ledger on the left gives the totals and one row per project.
+// dial, and end in the sap "merged" tray or wait in the pollen "under review" tray. Numbered pins
+// on the parts and a key line name them. The ledger on the left gives the totals and one row per project.
 //
 // Usage: node scripts/pr_machine.mjs profile-contrib/stats.json [out.svg]
 // Stats shape: {"merged": 14, "review": 23, "projects": [{"name": "Symfony", "merged": 14, "review": 2, "logo": "symfony"}]}
@@ -11,7 +11,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname } from "node:path";
 import { prLine } from "./anatomy-book/pr-line.mjs";
-import { callout, compact, esc, page, place } from "./anatomy-book/theme.mjs";
+import { compact, esc, keyLine, page, pin, place } from "./anatomy-book/theme.mjs";
 import { logoMark } from "./logos.mjs";
 
 const input = process.argv[2];
@@ -32,7 +32,7 @@ const SHARE = MERGED + OPEN ? Math.round((MERGED / (MERGED + OPEN)) * 100) : 0;
 
 const W = 840;
 const SIDE = 250;
-const label = `An isometric pull request line on a base plate. Parcels standing for pull requests leave an intake hopper, ride a conveyor under a review station with a stamp and a dial, and end in a green tray when merged or wait in a red-outlined tray while under review. ${MERGED} merged, ${OPEN} under review, ${SHARE} % merged.${projects.length ? " By project: " + projects.map((p) => `${p.name} ${p.merged} merged, ${p.open} under review`).join("; ") + "." : ""}`;
+const label = `An isometric pull request line on a base plate. Parcels standing for pull requests leave an intake hopper, ride a conveyor under a review station with a stamp and a dial, and end in a sap green tray when merged or wait in an amber tray while under review. ${MERGED} merged, ${OPEN} under review, ${SHARE} % merged.${projects.length ? " By project: " + projects.map((p) => `${p.name} ${p.merged} merged, ${p.open} under review`).join("; ") + "." : ""}`;
 
 const AX = SIDE + 20;
 const AW = W - AX - 22;
@@ -41,32 +41,38 @@ const AY = 92;
 const art = place(scene.svg, AX, AY, AW);
 const s = AW / scene.width;
 const pt = ([x, y]) => [AX + x * s, AY + y * s];
+// numbered pins standing on the parts, named by the key line over the drawing
 const C = [
-  callout(1, pt(scene.points.hopper), [AX + 10, 66], "intake"),
-  callout(2, pt(scene.points.station), [AX + 150, 66], "review station"),
-  callout(3, pt(scene.points.merged), [W - 120, 66], "merged"),
+  pin(1, pt(scene.points.hopper), "leaf", 7.5, 22),
+  pin(2, pt(scene.points.station), "ber", 7.5, 18),
+  pin(3, pt(scene.points.merged), "sap"),
+  pin(4, pt(scene.points.review), "pol"),
+  keyLine([
+    { n: 1, label: "intake", tone: "leaf" },
+    { n: 2, label: "review station", tone: "ber" },
+    { n: 3, label: "merged", tone: "sap" },
+    { n: 4, label: "under review", tone: "pol" },
+  ], AX + 10, 70).svg,
 ];
-const reviewAt = pt(scene.points.review);
 const bottom = AY + art.h;
-C.push(callout(4, reviewAt, [AX + 10, bottom + 4], "under review"));
 
 // ---------------------------------------------------------------- ledger
 const L = [];
 const ty = 74;
-L.push(`<text class="mono muted" x="22" y="${ty}" font-size="11">merged</text><text class="h gr" x="22" y="${ty + 34}" font-size="34">${MERGED}</text>`);
-L.push(`<text class="mono muted" x="122" y="${ty}" font-size="11">under review</text><text class="h rd" x="122" y="${ty + 34}" font-size="34">${OPEN}</text>`);
+L.push(`<text class="mono muted" x="22" y="${ty}" font-size="11">merged</text><text class="h sap" x="22" y="${ty + 34}" font-size="34">${MERGED}</text>`);
+L.push(`<text class="mono muted" x="122" y="${ty}" font-size="11">under review</text><text class="h pol" x="122" y="${ty + 34}" font-size="34">${OPEN}</text>`);
 L.push(`<text class="tx ink2" x="22" y="${ty + 56}" font-size="12">${SHARE} % merged, across ${projects.length} projects</text>`);
 L.push(`<path class="rule" d="M22 ${ty + 72}H${SIDE}"/>`);
 const ROW = 27;
 const top = ty + 98;
-const H = Math.round(Math.max(bottom + 26, top + projects.length * ROW) + 50);
+const H = Math.round(Math.max(bottom + 6, top + projects.length * ROW) + 50);
 const shown = projects.slice(0, Math.max(1, Math.floor((H - 70 - top) / ROW) + 1));
 const clip = (name) => (name.length > 22 ? name.slice(0, 21) + "…" : name);
 shown.forEach((p, i) => {
   const y = top + i * ROW;
   L.push(logoMark(p.logo || "initials:" + p.name, 22, y - 12.5, 15, "logo"));
   L.push(`<text class="tx ink" x="46" y="${y}" font-size="12.5">${esc(clip(p.name))}</text>`);
-  L.push(`<text class="mono" x="${SIDE}" y="${y}" font-size="11" text-anchor="end"><tspan class="${p.merged ? "gr" : "muted"}">${p.merged}</tspan><tspan class="muted"> · </tspan><tspan class="${p.open ? "rd" : "muted"}">${p.open}</tspan></text>`);
+  L.push(`<text class="mono" x="${SIDE}" y="${y}" font-size="11" text-anchor="end"><tspan class="${p.merged ? "sap" : "muted"}">${p.merged}</tspan><tspan class="muted"> · </tspan><tspan class="${p.open ? "pol" : "muted"}">${p.open}</tspan></text>`);
   L.push(`<path class="rule" d="M46 ${y + 9}H${SIDE}"/>`);
 });
 if (!projects.length) L.push(`<text class="tx muted" x="22" y="${top}" font-size="12">No pull requests yet</text>`);

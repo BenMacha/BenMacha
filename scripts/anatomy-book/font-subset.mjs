@@ -2,7 +2,8 @@
 // The glyph ids stay as they are: the glyphs nobody uses are left empty, so cmap, hmtx and the
 // kerning keep pointing at the right places. Node built-ins only.
 //
-// subsetWoff(ttfBuffer, "text the figure prints") → Buffer (WOFF 1.0)
+// subsetWoff(ttfBuffer, "text the figure prints", { kern }) → Buffer (WOFF 1.0)
+//   kern: false drops the kerning (GPOS, GDEF), which does not shrink with the glyphs
 
 import { deflateSync } from "node:zlib";
 
@@ -62,7 +63,7 @@ function checksum(buf) {
   return sum;
 }
 
-export function subsetWoff(ttf, text) {
+export function subsetWoff(ttf, text, { kern = true } = {}) {
   const t = tablesOf(ttf);
   const numGlyphs = t.maxp.readUInt16BE(4);
   const longLoca = t.head.readInt16BE(50) === 1;
@@ -100,7 +101,8 @@ export function subsetWoff(ttf, text) {
   head.writeInt16BE(1, 50);
   head.writeUInt32BE(0, 8);
   const tables = { ...t, glyf: Buffer.concat(parts), loca: offsets, head };
-  if (!t.GPOS) delete tables.GDEF;
+  if (!kern) delete tables.GPOS;
+  if (!tables.GPOS) delete tables.GDEF;
   for (const tag of Object.keys(tables)) if (DROP.has(tag)) delete tables[tag];
 
   // WOFF 1.0: header, directory sorted by tag, each table deflated when that is smaller

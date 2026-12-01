@@ -55,7 +55,7 @@ PACKAGES.forEach((p, i) => {
   const y = top + i * ROW;
   const n = downloads(p.name);
   L.push(pin(i + 1, [31.5, y - 4.5], p.tone));
-  L.push(`<text class="b ink" x="46" y="${y}" font-size="13">${esc(short(p.name))}</text>`);
+  L.push(`<text class="h ink" x="46" y="${y}" font-size="13.5">${esc(short(p.name))}</text>`);
   L.push(`<text class="tx ink2" x="46" y="${y + 17}" font-size="11.5">${esc(p.what)}</text>`);
   L.push(`<text class="h ${n ? "sap" : "muted"}" x="${SIDE}" y="${y}" font-size="15" text-anchor="end">${fmt(n)}</text>`);
   L.push(`<text class="mono ${p.tone}" x="${SIDE}" y="${y + 17}" font-size="9.5" text-anchor="end">${p.registry === "npm" ? "npm" : "packagist"}</text>`);

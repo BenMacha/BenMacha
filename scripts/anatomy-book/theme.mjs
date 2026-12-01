@@ -139,7 +139,8 @@ export function styleFor(svg) {
   const fonts = Object.entries(chars)
     .map(([face, text]) => {
       const [family, weight, file] = FACES[face];
-      const woff = subsetWoff(fontOf(file), [...new Set(text + " ")].join("")).toString("base64");
+      // kerning only for the headings: at text sizes it does not show, and it weighs as much as the glyphs
+      const woff = subsetWoff(fontOf(file), [...new Set(text + " ")].join(""), { kern: face === "h" }).toString("base64");
       return `@font-face{font-family:"${family}";font-weight:${weight};src:url(data:font/woff;base64,${woff}) format("woff");font-display:block}`;
     })
     .join("");
@@ -163,7 +164,7 @@ export function place(svg, x, y, w) {
 // a rule with a short sap mark, the body, a rule and the caption "Fig. N — …" (plus a note).
 export function page({ width, height, fig, chapter, title, caption, note = "", body, label, heading, css = "" }) {
   const head = `<text x="24" y="31"><tspan class="h ink" font-size="14.5">Ben Macha </tspan><tspan class="h sap" font-size="14.5">Ali</tspan><tspan class="mono muted" font-size="11" dx="9">vol. ${new Date().getUTCFullYear()}</tspan></text>`
-    + `<text x="${width - 24}" y="31" text-anchor="end"><tspan class="mono pol" font-size="11">${esc(chapter)}</tspan><tspan class="mono muted" font-size="11"> · </tspan><tspan class="b ink2" font-size="12.5">${esc(title)}</tspan></text>`
+    + `<text x="${width - 24}" y="31" text-anchor="end"><tspan class="mono pol" font-size="11">${esc(chapter)}</tspan><tspan class="mono muted" font-size="11"> · </tspan><tspan class="h ink2" font-size="12.5">${esc(title)}</tspan></text>`
     + `<path class="rule" d="M24 44H${width - 24}"/><path d="M24 44h28" stroke="var(--sap)" stroke-width="2"/>`;
   const foot = `<path class="rule" d="M24 ${height - 40}H${width - 24}"/>`
     + `<text class="mono muted" x="24" y="${height - 17}" font-size="11.5"><tspan class="sap">Fig. ${fig}</tspan> — ${esc(caption)}</text>`

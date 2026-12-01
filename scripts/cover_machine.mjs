@@ -134,7 +134,10 @@ function project(y, file, name, tag, tagColor, line, link) {
   text(A + 62, y + 24, name, { size: 27, weight: 700 });
   text(A + 62 + measure(name, 27, 700) + 14, y + 22, tag, { size: 11.5, weight: 600, fill: tagColor, spacing: 1.6 });
   text(A + 62, y + 47, line, { size: 15, weight: 400, fill: "#374151" });
-  text(A + 62, y + 71, `${link} →`, { size: 15.5, weight: 600, fill: "#111827" });
+  text(A + 62, y + 71, link, { size: 15.5, weight: 600, fill: "#111827" });
+  // the arrow is drawn: Poppins has no "→", and a fallback font would differ from one renderer to another
+  const ax = A + 62 + measure(link, 15.5, 600) + 7;
+  parts.push(`<path d="M${ax} ${y + 66}h11m-4.5-4.5 4.5 4.5-4.5 4.5" fill="none" stroke="#111827" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>`);
 }
 project(170, "pepprio.svg", "Pepprio", "MON PROJET", RED, "Toutes vos commandes de livraison. Une seule tablette.", "pepprio.com");
 project(262, "nervure.svg", "nervure", "OPEN SOURCE", SAP, `Graphiques SVG animés, sans dépendance · ${charts} types · npm`, "nervure.benmacha.tn");

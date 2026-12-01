@@ -43,6 +43,7 @@ jobs:
           node scripts/pr_machine.mjs profile-contrib/stats.json
           node scripts/pr_cabinet_machine.mjs profile-contrib/stats.json
           node scripts/github_stats_machine.mjs profile-contrib/github-stats.json
+          node scripts/cover_machine.mjs profile-contrib/stats.json profile-contrib/profile.json profile-contrib/cover.svg
       - name: Commit & Push
         run: |
           git config user.name github-actions

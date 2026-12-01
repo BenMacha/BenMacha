@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="nervure">
+  <path d="M18 110C10 52 46 14 114 14C118 82 78 118 18 110Z" fill="#2a9d8f"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 110L46 82L58 90L80 56L92 62L108 22" stroke-width="7"/>
+    <g stroke-width="3.5" stroke-opacity=".55"><path d="M46 82L40 50"/><path d="M80 56L76 26"/><path d="M58 90L84 92"/><path d="M92 62L108 56"/></g>
+  </g>
+  <g fill="#fff"><circle cx="46" cy="82" r="6"/><circle cx="58" cy="90" r="6"/><circle cx="80" cy="56" r="6"/><circle cx="92" cy="62" r="6"/></g>
+</svg>

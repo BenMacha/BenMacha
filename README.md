@@ -1,7 +1,7 @@
-# 👋 Hello, I'm Ben Macha (BEN MECHA)! 🇵🇸 | ❤️ Open Source
-I'm a **Full Stack Developer** passionate about web and mobile development, specializing in **Symfony, React, and Vue.js**. I have strong experience in software architecture and technical leadership. 🚀
+# Hello, I'm Ben Macha (BEN MECHA) 🇵🇸 · Open Source
+I'm a **Full Stack Developer** passionate about web and mobile development, specializing in **Symfony, React, and Vue.js**. I have strong experience in software architecture and technical leadership.
 
-## 🏢 Organizations & Projects
+## <img src="profile-contrib/icons/organizations.svg" width="22" height="22" alt="" align="top"> Organizations & Projects
 
 <!-- ORGS:START -->
 ![Organizations and projects, a street of 6 lots: Pepprio, a restaurant (restaurant order management, github.com/pepprio, pepprio.com); Pignelle, a real estate agency (tools for real estate agencies, github.com/Pignelle, pignelle.com); BenMacha, a workshop (personal workshop, github.com/BenMacha, benmacha.tn); nervure, a studio with a chart in its window (open source chart library, github.com/BenMacha/nervure, nervure.benmacha.tn); Open source, an apartment building with one window per open source pull request (pull requests to other projects); Garden, a garden with one plant per technology of the stack (the tech stack, one bed per section)](profile-contrib/orgs.svg)
@@ -9,13 +9,16 @@ I'm a **Full Stack Developer** passionate about web and mobile development, spec
 [Pepprio](https://github.com/pepprio) · [pepprio.com](https://pepprio.com/) — [Pignelle](https://github.com/Pignelle) · [pignelle.com](https://pignelle.com) — [BenMacha](https://github.com/BenMacha) · [benmacha.tn](https://benmacha.tn/) — [nervure](https://github.com/BenMacha/nervure) · [nervure.benmacha.tn](https://nervure.benmacha.tn)
 <!-- ORGS:END -->
 
-## 🛠️ Tech Stack & Skills
+## <img src="profile-contrib/icons/stats.svg" width="22" height="22" alt="" align="top"> GitHub Stats
+![GitHub stats: the contribution calendar of the last 52 weeks as an isometric plate of blocks, counters and top languages](profile-contrib/github-stats.svg)
+
+## <img src="profile-contrib/icons/stack.svg" width="22" height="22" alt="" align="top"> Tech Stack & Skills
 
 <!-- STACK:START -->
 ![Tech stack. Backend: PHP, Symfony, Laravel, Node.js, Python, API Platform, PHPUnit, Codeception. Frontend: React, Next.js, Vue.js, Nuxt.js, JavaScript, Tailwind CSS, Ionic, Capacitor, Flutter, Cypress. DevOps & Tools: Docker, Traefik, Jenkins, Postfix, GitHub Actions, Linux, Nginx, Apache. Database: MySQL, Redis, MariaDB. IDE & Development: PhpStorm, VS Code, Git, GitHub.](profile-contrib/stack.svg)
 <!-- STACK:END -->
 
-## 📦 Packages
+## <img src="profile-contrib/icons/packages.svg" width="22" height="22" alt="" align="top"> Packages
 
 <!-- PACKAGES:START -->
 ![Packages on Packagist and npm: nervure, Animated SVG charts, maps, diagrams and dashboards for React, Next.js, Vue, Svelte, Angular, Symfony, Laravel and plain HTML. 87 chart types, live data, SVG, PNG and CSV export, no dependency; benmacha/diagram-bundle, Interactive Doctrine entity diagram for Symfony: JSON API + React studio usable from Twig, plain JS, React and Vue; benmacha/mousetracker, Self-hosted mouse, click and scroll tracker for Symfony: heatmaps, scroll maps and session replay. React dashboard usable from Twig, plain JS, React and Vue; benmacha/audit-bundle, A comprehensive Symfony bundle for auditing entity changes with rollback functionality, web interface, and REST API; benmacha/templatebundle, Symfony Template Bundle](profile-contrib/packages.svg)
@@ -25,18 +28,12 @@ I'm a **Full Stack Developer** passionate about web and mobile development, spec
 Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Connect, user management and audit logging for Symfony), [omnimail-mcp](https://github.com/BenMacha/omnimail-mcp) (open source multi-account mail MCP server: iCloud, Gmail, Outlook, Yahoo, Proton, Infomaniak, IMAP), and the [Uber Eats PHP SDK](https://github.com/BenMacha/ubereat-php), now maintained as `pepprio/uber-eats-sdk-php`.
 <!-- PACKAGES:END -->
 
-### 📊 [nervure](https://nervure.benmacha.tn), animated SVG charts
-
-[![nervure: candles, lines, a donut, a gauge and a map drawing themselves](https://raw.githubusercontent.com/BenMacha/nervure/main/docs/public/preview.svg)](https://nervure.benmacha.tn)
-
-87 chart types, world and country maps, dashboards by trade, SVG / PNG / CSV export, no dependency. For React, Vue, Svelte, Angular, Symfony UX, Laravel and plain HTML, with an MCP server for AI assistants. `npm install nervure` · [documentation](https://nervure.benmacha.tn) · [GitHub](https://github.com/BenMacha/nervure) · MIT
-
-## 🤝 Open Source Contributions
+## <img src="profile-contrib/icons/contributions.svg" width="22" height="22" alt="" align="top"> Open Source Contributions
 
 <!-- CONTRIBUTIONS:START -->
 ![Open source pull request line: pull requests reviewed, merged or under review](profile-contrib/pr-machine.svg)
 
-![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
+![Open source card index: one drawer per contributed project, one card per pull request, sap green tab merged, amber tab under review](profile-contrib/pr-cabinet.svg)
 
 44 merged, 11 under review (1 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 
@@ -157,15 +154,12 @@ Merged (1):
 - [#18](https://github.com/ccmbenchmark/ting_api_platform/pull/18) add enum filter · merged 2024-09-16
 <!-- CONTRIBUTIONS:END -->
 
-## 🌍 [Personal Portfolio](https://github.com/BenMacha/benmacha.github.io)
+## <img src="profile-contrib/icons/portfolio.svg" width="22" height="22" alt="" align="top"> [Personal Portfolio](https://github.com/BenMacha/benmacha.github.io)
 A professional multilingual portfolio built with **Vue.js 3, TypeScript, and Tailwind CSS** showcasing my work and experience.
 
-## 📈 GitHub Stats
-![GitHub stats: the contribution calendar of the last 52 weeks as an isometric plate of blocks, counters and top languages](profile-contrib/github-stats.svg)
+## <img src="profile-contrib/icons/contact.svg" width="22" height="22" alt="" align="top"> Contact
+- Website: [https://benmacha.tn](https://benmacha.tn)
+- LinkedIn: [BEN MECHA Ali](https://www.linkedin.com/in/benmacha/)
+- Email: [contact@benmacha.tn](mailto:contact@benmacha.tn)
 
-## 📝 Contact
-- 🌍 Website: [https://benmacha.tn](https://benmacha.tn)
-- 💼 LinkedIn: [BEN MECHA Ali](https://www.linkedin.com/in/benmacha/)
-- 📧 Email: [contact@benmacha.tn](mailto:contact@benmacha.tn)
-
-🚀 Let's build something amazing together!
+Let's build something together.

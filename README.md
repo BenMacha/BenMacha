@@ -18,12 +18,18 @@ I'm a **Full Stack Developer** passionate about web and mobile development, spec
 ## 📦 Packages
 
 <!-- PACKAGES:START -->
-![Packages on Packagist: benmacha/diagram-bundle, Interactive Doctrine entity diagram for Symfony: JSON API + React studio usable from Twig, plain JS, React and Vue; benmacha/mousetracker, Self-hosted mouse, click and scroll tracker for Symfony: heatmaps, scroll maps and session replay. React dashboard usable from Twig, plain JS, React and Vue; benmacha/audit-bundle, A comprehensive Symfony bundle for auditing entity changes with rollback functionality, web interface, and REST API; benmacha/templatebundle, Symfony Template Bundle](profile-contrib/packages.svg)
+![Packages on Packagist and npm: nervure, Animated SVG charts, maps, diagrams and dashboards for React, Next.js, Vue, Svelte, Angular, Symfony, Laravel and plain HTML. 87 chart types, live data, SVG, PNG and CSV export, no dependency; benmacha/diagram-bundle, Interactive Doctrine entity diagram for Symfony: JSON API + React studio usable from Twig, plain JS, React and Vue; benmacha/mousetracker, Self-hosted mouse, click and scroll tracker for Symfony: heatmaps, scroll maps and session replay. React dashboard usable from Twig, plain JS, React and Vue; benmacha/audit-bundle, A comprehensive Symfony bundle for auditing entity changes with rollback functionality, web interface, and REST API; benmacha/templatebundle, Symfony Template Bundle](profile-contrib/packages.svg)
 
-[diagram-bundle](https://github.com/BenMacha/diagram-bundle) · [mousetracker](https://github.com/BenMacha/mouseTracker) · [audit-bundle](https://github.com/BenMacha/audit-bundle) · [templatebundle](https://github.com/BenMacha/Templatebundle) · [all on Packagist](https://packagist.org/packages/benmacha/)
+[nervure](https://github.com/BenMacha/nervure) · [diagram-bundle](https://github.com/BenMacha/diagram-bundle) · [mousetracker](https://github.com/BenMacha/mouseTracker) · [audit-bundle](https://github.com/BenMacha/audit-bundle) · [templatebundle](https://github.com/BenMacha/Templatebundle) · [all on Packagist](https://packagist.org/packages/benmacha/) · [nervure on npm](https://www.npmjs.com/package/nervure)
 
 Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Connect, user management and audit logging for Symfony), [omnimail-mcp](https://github.com/BenMacha/omnimail-mcp) (open source multi-account mail MCP server: iCloud, Gmail, Outlook, Yahoo, Proton, Infomaniak, IMAP), and the [Uber Eats PHP SDK](https://github.com/BenMacha/ubereat-php), now maintained as `pepprio/uber-eats-sdk-php`.
 <!-- PACKAGES:END -->
+
+### 📊 [nervure](https://nervure.benmacha.tn), animated SVG charts
+
+[![nervure: candles, lines, a donut, a gauge and a map drawing themselves](https://raw.githubusercontent.com/BenMacha/nervure/main/docs/public/preview.svg)](https://nervure.benmacha.tn)
+
+87 chart types, world and country maps, dashboards by trade, SVG / PNG / CSV export, no dependency. For React, Vue, Svelte, Angular, Symfony UX, Laravel and plain HTML, with an MCP server for AI assistants. `npm install nervure` · [documentation](https://nervure.benmacha.tn) · [GitHub](https://github.com/BenMacha/nervure) · MIT
 
 ## 🤝 Open Source Contributions
 

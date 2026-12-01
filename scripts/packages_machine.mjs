@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-// Draws the Packagist packages as a page of the technical book: one slatted crate per package on a
+// Draws the Packagist and npm packages as a page of the technical book: one slatted crate per package on a
 // shelf, holding parcels in proportion to its installs, with a counter under it giving the
-// Packagist total. The ledger on the left numbers the crates.
+// registry total. The ledger on the left numbers the crates.
 //
 // Usage: node scripts/packages_machine.mjs [downloads.json] [out.svg]
 //   downloads.json: {"packages": [{"name": "benmacha/diagram-bundle", "downloads": 64, "what": "..."}]} written by scripts/contributions.py
@@ -29,7 +29,7 @@ const fmt = (n) => n.toLocaleString("en-US");
 
 const W = 840;
 const SIDE = 250;
-const label = `An isometric shelf holding ${PACKAGES.length} slatted crates, one per Packagist package, each with parcels in proportion to its installs and a counter on the shelf edge: ${PACKAGES.map((p) => `${p.name} ${fmt(downloads(p.name))} installs`).join(", ")}.`;
+const label = `An isometric shelf holding ${PACKAGES.length} slatted crates, one per package on Packagist or npm, each with parcels in proportion to its downloads and a counter on the shelf edge: ${PACKAGES.map((p) => `${p.name} ${fmt(downloads(p.name))} downloads`).join(", ")}.`;
 const AX = SIDE + 20;
 const AW = W - AX - 22;
 const scene = crateShelf({ packages: PACKAGES.map((p) => ({ name: p.name, downloads: downloads(p.name) })), width: AW });
@@ -57,10 +57,10 @@ const svg = page({
   height: H,
   fig: 3,
   chapter: "03",
-  title: "Packages on Packagist",
-  caption: `Package shelf: ${PACKAGES.length} packages, ${fmt(TOTAL)} installs in all.`,
-  note: "installs from Packagist",
-  heading: "Packages on Packagist",
+  title: "Packages on Packagist and npm",
+  caption: `Package shelf: ${PACKAGES.length} packages, ${fmt(TOTAL)} downloads in all.`,
+  note: "downloads from Packagist and npm",
+  heading: "Packages on Packagist and npm",
   label,
   body: L.join("") + art.svg + C.join(""),
 });

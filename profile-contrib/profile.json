@@ -6,8 +6,14 @@
       "what": "Restaurant order management",
       "building": "restaurant",
       "links": [
-        { "label": "github.com/pepprio", "url": "https://github.com/pepprio" },
-        { "label": "pepprio.com", "url": "https://pepprio.com/" }
+        {
+          "label": "github.com/pepprio",
+          "url": "https://github.com/pepprio"
+        },
+        {
+          "label": "pepprio.com",
+          "url": "https://pepprio.com/"
+        }
       ]
     },
     {
@@ -15,8 +21,14 @@
       "what": "Tools for real estate agencies",
       "building": "agency",
       "links": [
-        { "label": "github.com/Pignelle", "url": "https://github.com/Pignelle" },
-        { "label": "pignelle.com", "url": "https://pignelle.com" }
+        {
+          "label": "github.com/Pignelle",
+          "url": "https://github.com/Pignelle"
+        },
+        {
+          "label": "pignelle.com",
+          "url": "https://pignelle.com"
+        }
       ]
     },
     {
@@ -25,8 +37,14 @@
       "building": "workshop",
       "plate": "benmacha.tn",
       "links": [
-        { "label": "github.com/BenMacha", "url": "https://github.com/BenMacha" },
-        { "label": "benmacha.tn", "url": "https://benmacha.tn/" }
+        {
+          "label": "github.com/BenMacha",
+          "url": "https://github.com/BenMacha"
+        },
+        {
+          "label": "benmacha.tn",
+          "url": "https://benmacha.tn/"
+        }
       ]
     }
   ],
@@ -34,17 +52,169 @@
     "lit": "Symfony",
     "shelves": [
       [
-        { "label": "Backend", "items": [["PHP", "php"], ["Symfony", "symfony"], ["Laravel", "laravel"], ["Node.js", "nodedotjs"], ["Python", "python"], ["API Platform", "apiplatform"], ["PHPUnit", "initials:PU"], ["Codeception", "initials:CC"]] }
+        {
+          "label": "Backend",
+          "items": [
+            [
+              "PHP",
+              "php"
+            ],
+            [
+              "Symfony",
+              "symfony"
+            ],
+            [
+              "Laravel",
+              "laravel"
+            ],
+            [
+              "Node.js",
+              "nodedotjs"
+            ],
+            [
+              "Python",
+              "python"
+            ],
+            [
+              "API Platform",
+              "apiplatform"
+            ],
+            [
+              "PHPUnit",
+              "initials:PU"
+            ],
+            [
+              "Codeception",
+              "initials:CC"
+            ]
+          ]
+        }
       ],
       [
-        { "label": "Frontend", "items": [["React", "react"], ["Next.js", "nextdotjs"], ["Vue.js", "vuedotjs"], ["Nuxt.js", "nuxtdotjs"], ["JavaScript", "javascript"], ["Tailwind CSS", "tailwindcss"], ["Ionic", "ionic"], ["Capacitor", "capacitor"], ["Flutter", "flutter"], ["Cypress", "cypress"]] }
+        {
+          "label": "Frontend",
+          "items": [
+            [
+              "React",
+              "react"
+            ],
+            [
+              "Next.js",
+              "nextdotjs"
+            ],
+            [
+              "Vue.js",
+              "vuedotjs"
+            ],
+            [
+              "Nuxt.js",
+              "nuxtdotjs"
+            ],
+            [
+              "JavaScript",
+              "javascript"
+            ],
+            [
+              "Tailwind CSS",
+              "tailwindcss"
+            ],
+            [
+              "Ionic",
+              "ionic"
+            ],
+            [
+              "Capacitor",
+              "capacitor"
+            ],
+            [
+              "Flutter",
+              "flutter"
+            ],
+            [
+              "Cypress",
+              "cypress"
+            ]
+          ]
+        }
       ],
       [
-        { "label": "DevOps & Tools", "items": [["Docker", "docker"], ["Traefik", "traefikproxy"], ["Jenkins", "jenkins"], ["Postfix", "initials:PF"], ["GitHub Actions", "githubactions"], ["Linux", "linux"], ["Nginx", "nginx"], ["Apache", "apache"]] }
+        {
+          "label": "DevOps & Tools",
+          "items": [
+            [
+              "Docker",
+              "docker"
+            ],
+            [
+              "Traefik",
+              "traefikproxy"
+            ],
+            [
+              "Jenkins",
+              "jenkins"
+            ],
+            [
+              "Postfix",
+              "initials:PF"
+            ],
+            [
+              "GitHub Actions",
+              "githubactions"
+            ],
+            [
+              "Linux",
+              "linux"
+            ],
+            [
+              "Nginx",
+              "nginx"
+            ],
+            [
+              "Apache",
+              "apache"
+            ]
+          ]
+        }
       ],
       [
-        { "label": "Database", "items": [["MySQL", "mysql"], ["Redis", "redis"], ["MariaDB", "mariadb"]] },
-        { "label": "IDE & Development", "items": [["PhpStorm", "phpstorm"], ["VS Code", "initials:VS"], ["Git", "git"], ["GitHub", "github"]] }
+        {
+          "label": "Database",
+          "items": [
+            [
+              "MySQL",
+              "mysql"
+            ],
+            [
+              "Redis",
+              "redis"
+            ],
+            [
+              "MariaDB",
+              "mariadb"
+            ]
+          ]
+        },
+        {
+          "label": "IDE & Development",
+          "items": [
+            [
+              "PhpStorm",
+              "phpstorm"
+            ],
+            [
+              "VS Code",
+              "initials:VS"
+            ],
+            [
+              "Git",
+              "git"
+            ],
+            [
+              "GitHub",
+              "github"
+            ]
+          ]
+        }
       ]
     ]
   },
@@ -52,17 +222,46 @@
     "vendor": "benmacha",
     "exclude": [],
     "overrides": {
-      "benmacha/diagram-bundle": { "what": "Doctrine ERD studio" },
-      "benmacha/mousetracker": { "what": "Heatmaps, session replay" },
-      "benmacha/audit-bundle": { "what": "Entity audit, rollback" },
-      "benmacha/templatebundle": { "what": "CRUD generator" }
+      "nervure": {
+        "what": "Animated SVG charts"
+      },
+      "benmacha/diagram-bundle": {
+        "what": "Doctrine ERD studio"
+      },
+      "benmacha/mousetracker": {
+        "what": "Heatmaps, session replay"
+      },
+      "benmacha/audit-bundle": {
+        "what": "Entity audit, rollback"
+      },
+      "benmacha/templatebundle": {
+        "what": "CRUD generator"
+      }
     },
-    "also": "Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Connect, user management and audit logging for Symfony), [omnimail-mcp](https://github.com/BenMacha/omnimail-mcp) (open source multi-account mail MCP server: iCloud, Gmail, Outlook, Yahoo, Proton, Infomaniak, IMAP), and the [Uber Eats PHP SDK](https://github.com/BenMacha/ubereat-php), now maintained as `pepprio/uber-eats-sdk-php`."
+    "also": "Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Connect, user management and audit logging for Symfony), [omnimail-mcp](https://github.com/BenMacha/omnimail-mcp) (open source multi-account mail MCP server: iCloud, Gmail, Outlook, Yahoo, Proton, Infomaniak, IMAP), and the [Uber Eats PHP SDK](https://github.com/BenMacha/ubereat-php), now maintained as `pepprio/uber-eats-sdk-php`.",
+    "npm": [
+      "nervure"
+    ]
   },
   "contributions": {
-    "exclude_owners": ["BenMacha", "pepprio", "Pignelle"],
-    "exclude_repos": ["JetBrains/swot", "novalend/invoice-parser"],
-    "order": ["symfony/symfony", "symfony/ai", "symfony/symfony-docs", "api-platform/core", "api-platform/api-platform", "caddyserver/caddy", "ccmbenchmark/ting"],
+    "exclude_owners": [
+      "BenMacha",
+      "pepprio",
+      "Pignelle"
+    ],
+    "exclude_repos": [
+      "JetBrains/swot",
+      "novalend/invoice-parser"
+    ],
+    "order": [
+      "symfony/symfony",
+      "symfony/ai",
+      "symfony/symfony-docs",
+      "api-platform/core",
+      "api-platform/api-platform",
+      "caddyserver/caddy",
+      "ccmbenchmark/ting"
+    ],
     "overrides": {
       "symfony/symfony": {
         "name": "Symfony",
@@ -72,11 +271,26 @@
           "Taken over by a maintainer: [#67726](https://github.com/symfony/symfony/pull/67726), re-authentication kept for legacy tokens, rewritten by Nicolas Grekas from my [#67723](https://github.com/symfony/symfony/pull/67723)"
         ]
       },
-      "symfony/ai": { "name": "Symfony AI", "logo": "symfony" },
-      "symfony/symfony-docs": { "name": "Symfony documentation", "logo": "symfony" },
-      "api-platform/core": { "name": "API Platform", "logo": "apiplatform" },
-      "api-platform/api-platform": { "name": "API Platform installer", "logo": "apiplatform" },
-      "caddyserver/caddy": { "name": "Caddy", "logo": "caddy" },
+      "symfony/ai": {
+        "name": "Symfony AI",
+        "logo": "symfony"
+      },
+      "symfony/symfony-docs": {
+        "name": "Symfony documentation",
+        "logo": "symfony"
+      },
+      "api-platform/core": {
+        "name": "API Platform",
+        "logo": "apiplatform"
+      },
+      "api-platform/api-platform": {
+        "name": "API Platform installer",
+        "logo": "apiplatform"
+      },
+      "caddyserver/caddy": {
+        "name": "Caddy",
+        "logo": "caddy"
+      },
       "ccmbenchmark/ting": {
         "name": "Ting",
         "logo": "database",
@@ -85,7 +299,10 @@
           "[#120](https://github.com/ccmbenchmark/ting/issues/120) reported an SQL injection in the PostgreSQL driver, fixed upstream in 4.1.1"
         ]
       },
-      "ccmbenchmark/ting_api_platform": { "name": "Ting for API Platform", "logo": "database" }
+      "ccmbenchmark/ting_api_platform": {
+        "name": "Ting for API Platform",
+        "logo": "database"
+      }
     }
   }
 }

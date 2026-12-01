@@ -10,7 +10,7 @@ public APIs:
   open ones note an approval. Names, logos, notes and order come from the "contributions" overrides of
   profile.json; a repository found for the first time gets its own name and a
   neutral mark. Written to profile-contrib/stats.json.
-- Packages: every package of the vendor on Packagist, with its description,
+- Packages: every package of the vendor on Packagist, and the npm packages of the profile, with their description,
   repository and total downloads. Written to profile-contrib/packages.json.
 
 If an API cannot be read, the last good data is kept and the README is still
@@ -18,6 +18,7 @@ rebuilt from it. The README sections are written between the markers
 <!-- NAME:START --> and <!-- NAME:END --> (ORGS, STACK, PACKAGES, CONTRIBUTIONS).
 """
 
+import datetime as dt
 import json
 import os
 import re
@@ -204,9 +205,31 @@ def packages(profile, previous):
             print(f"{name}: not updated ({error})", file=sys.stderr)
         entry["what"] = config.get("overrides", {}).get(name, {}).get("what") or short(entry["description"]) or name.split("/")[1]
         out.append(entry)
+    for name in config.get("npm", []):
+        out.append(npm_package(name, last, config))
     order = {name: i for i, name in enumerate(config.get("overrides", {}))}
     out.sort(key=lambda p: (order.get(p["name"], len(order)), p["name"]))
     return out
+
+
+def npm_package(name, last, config):
+    """A package on npm: its description, repository and downloads since the first publication."""
+    entry = dict(last.get(name, {"name": name, "downloads": 0, "description": "", "repository": f"https://www.npmjs.com/package/{name}"}))
+    entry["registry"] = "npm"
+    try:
+        meta = get_json(f"https://registry.npmjs.org/{name}")
+        repository = (meta.get("repository") or {}).get("url", "").removeprefix("git+").removesuffix(".git")
+        entry.update({"description": (meta.get("description") or "").strip(), "repository": repository or entry["repository"]})
+        start = (meta.get("time") or {}).get("created", "")[:10] or "2026-01-01"
+        try:  # the counts of a new package appear a day after its first publication
+            days = get_json(f"https://api.npmjs.org/downloads/range/{start}:{dt.date.today().isoformat()}/{name}")["downloads"]
+            entry["downloads"] = sum(int(day["downloads"]) for day in days)
+        except Exception as error:
+            print(f"{name}: downloads not updated ({error})", file=sys.stderr)
+    except Exception as error:
+        print(f"{name}: not updated ({error})", file=sys.stderr)
+    entry["what"] = config.get("overrides", {}).get(name, {}).get("what") or short(entry["description"]) or name
+    return entry
 
 
 def short(text, size=30):
@@ -226,8 +249,9 @@ def previous_packages():
 def packages_section(profile, items):
     vendor = profile.get("packages", {}).get("vendor", "benmacha")
     alt = "; ".join(f"{p['name']}, {(p['description'] or p['what']).rstrip('.')}" for p in items)
-    links = " · ".join(f"[{p['name'].split('/')[1]}]({p['repository'].removesuffix('.git')})" for p in items)
-    out = [f"![Packages on Packagist: {alt}](profile-contrib/packages.svg)", "", f"{links} · [all on Packagist](https://packagist.org/packages/{vendor}/)"]
+    links = " · ".join(f"[{p['name'].split('/')[-1]}]({p['repository'].removesuffix('.git')})" for p in items)
+    npm = " · ".join(f"[{p['name']} on npm](https://www.npmjs.com/package/{p['name']})" for p in items if p.get("registry") == "npm")
+    out = [f"![Packages on Packagist and npm: {alt}](profile-contrib/packages.svg)", "", f"{links} · [all on Packagist](https://packagist.org/packages/{vendor}/)" + (f" · {npm}" if npm else "")]
     also = profile.get("packages", {}).get("also")
     if also:
         out += ["", also]

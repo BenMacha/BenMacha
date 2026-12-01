@@ -2,6 +2,14 @@
   "vendor": "benmacha",
   "packages": [
     {
+      "name": "nervure",
+      "downloads": 0,
+      "description": "Animated SVG charts, maps, diagrams and dashboards for React, Next.js, Vue, Svelte, Angular, Symfony, Laravel and plain HTML. 87 chart types, live data, SVG, PNG and CSV export, no dependency.",
+      "repository": "https://github.com/BenMacha/nervure",
+      "registry": "npm",
+      "what": "Animated SVG charts"
+    },
+    {
       "name": "benmacha/diagram-bundle",
       "downloads": 64,
       "description": "Interactive Doctrine entity diagram for Symfony: JSON API + React studio usable from Twig, plain JS, React and Vue.",

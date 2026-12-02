@@ -4,7 +4,7 @@
     {
       "name": "nervure",
       "downloads": 0,
-      "description": "Animated SVG charts, maps, diagrams and dashboards for React, Next.js, Vue, Svelte, Angular, Symfony, Laravel and plain HTML. 89 chart types, live data, SVG, PNG and CSV export, no dependency.",
+      "description": "Animated SVG charts, maps, diagrams and dashboards for React, Next.js, Vue, Svelte, Angular, Symfony, Laravel and plain HTML. 214 charts, live data, SVG, PNG and CSV export, no dependency.",
       "repository": "https://github.com/BenMacha/nervure",
       "registry": "npm",
       "what": "Animated SVG charts"

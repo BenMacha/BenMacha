@@ -1,11 +1,11 @@
 {
  "login": "BenMacha",
- "updated": "2026-12-01T23:06:29Z",
+ "updated": "2026-12-02T10:52:14Z",
  "year": 2026,
- "contributions_year": 10513,
- "contributions_calendar": 10629,
- "commits": 394,
- "pull_requests": 132,
+ "contributions_year": 10579,
+ "contributions_calendar": 10695,
+ "commits": 452,
+ "pull_requests": 140,
  "issues": 3,
  "reviews": 0,
  "public_repos": 78,
@@ -15,38 +15,38 @@
   {
    "name": "JavaScript",
    "color": "#f1e05a",
-   "bytes": 2925728,
-   "share": 21.9
+   "bytes": 2931912,
+   "share": 20.5
   },
   {
    "name": "HTML",
    "color": "#e34c26",
    "bytes": 2506930,
-   "share": 18.7
+   "share": 17.5
   },
   {
    "name": "Vue",
    "color": "#41b883",
    "bytes": 2343030,
-   "share": 17.5
+   "share": 16.4
   },
   {
    "name": "PHP",
    "color": "#4F5D95",
-   "bytes": 1927861,
-   "share": 14.4
+   "bytes": 1979387,
+   "share": 13.9
+  },
+  {
+   "name": "TypeScript",
+   "color": "#3178c6",
+   "bytes": 1943507,
+   "share": 13.6
   },
   {
    "name": "CSS",
    "color": "#663399",
    "bytes": 1479019,
-   "share": 11.0
-  },
-  {
-   "name": "TypeScript",
-   "color": "#3178c6",
-   "bytes": 1097564,
-   "share": 8.2
+   "share": 10.3
   }
  ],
  "days": [
@@ -1517,6 +1517,10 @@
   {
    "date": "2026-12-01",
    "count": 201
+  },
+  {
+   "date": "2026-12-02",
+   "count": 66
   }
  ]
 }

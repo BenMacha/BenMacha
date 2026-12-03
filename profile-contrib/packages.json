@@ -3,9 +3,9 @@
   "packages": [
     {
       "name": "nervure",
-      "downloads": 0,
-      "description": "Animated SVG charts, maps, diagrams and dashboards for React, Next.js, Vue, Svelte, Angular, Symfony, Laravel and plain HTML. 214 charts, live data, SVG, PNG and CSV export, no dependency.",
-      "repository": "https://github.com/BenMacha/nervure",
+      "downloads": 2143,
+      "description": "nervure, JavaScript charts for React, Vue, Svelte, Angular and HTML: 230 animated SVG charts, maps and diagrams, live data, dashboards, SVG, PNG and CSV export, no dependency.",
+      "repository": "https://github.com/nervurejs/nervure",
       "registry": "npm",
       "what": "Animated SVG charts"
     },
@@ -25,7 +25,7 @@
     },
     {
       "name": "benmacha/audit-bundle",
-      "downloads": 7,
+      "downloads": 10,
       "description": "A comprehensive Symfony bundle for auditing entity changes with rollback functionality, web interface, and REST API",
       "repository": "https://github.com/BenMacha/audit-bundle",
       "what": "Entity audit, rollback"
@@ -36,6 +36,20 @@
       "description": "Symfony Template Bundle",
       "repository": "https://github.com/BenMacha/Templatebundle",
       "what": "CRUD generator"
+    },
+    {
+      "name": "benmacha/laravel-nervure",
+      "downloads": 3,
+      "description": "Laravel integration for nervure: animated SVG charts, maps and dashboards in Blade and Livewire.",
+      "repository": "https://github.com/nervurejs/laravel-nervure",
+      "what": "Laravel integration for nervu…"
+    },
+    {
+      "name": "benmacha/ux-nervure",
+      "downloads": 3,
+      "description": "Symfony UX integration for nervure: animated SVG charts, maps and dashboards in Twig, with a Twig component, a Twig function and a Stimulus controller.",
+      "repository": "https://github.com/nervurejs/ux-nervure",
+      "what": "Symfony UX integration for ne…"
     }
   ]
 }

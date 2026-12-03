@@ -1,7 +1,7 @@
 {
-  "merged": 44,
-  "review": 11,
-  "approved": 1,
+  "merged": 132,
+  "review": 9,
+  "approved": 0,
   "closed": 4,
   "projects": [
     {
@@ -285,46 +285,50 @@
       "logo": "symfony",
       "suffix": "",
       "notes": [],
-      "merged": 0,
-      "review": 4,
-      "approved": 1,
+      "merged": 4,
+      "review": 0,
+      "approved": 0,
       "closed": 0,
       "prs": [
         {
           "number": 23533,
           "title": "[Lock] Fix the MongoDbStore options precedence and write concern",
           "url": "https://github.com/symfony/symfony-docs/pull/23533",
-          "state": "open",
+          "state": "merged",
           "created": "2026-11-30",
-          "approved": false,
-          "milestone": "7.4"
+          "merged": "2026-12-02",
+          "milestone": "7.4",
+          "release": null
         },
         {
           "number": 23532,
           "title": "[Clock] Assign the clock returned by withTimeZone()",
           "url": "https://github.com/symfony/symfony-docs/pull/23532",
-          "state": "open",
+          "state": "merged",
           "created": "2026-11-30",
-          "approved": false,
-          "milestone": "7.4"
+          "merged": "2026-12-02",
+          "milestone": "7.4",
+          "release": null
         },
         {
           "number": 23531,
           "title": "[Scheduler] Fix some code examples",
           "url": "https://github.com/symfony/symfony-docs/pull/23531",
-          "state": "open",
+          "state": "merged",
           "created": "2026-11-30",
-          "approved": true,
-          "milestone": "7.4"
+          "merged": "2026-12-03",
+          "milestone": "7.4",
+          "release": null
         },
         {
           "number": 23530,
           "title": "[Workflow] Fix configuration examples",
           "url": "https://github.com/symfony/symfony-docs/pull/23530",
-          "state": "open",
+          "state": "merged",
           "created": "2026-11-30",
-          "approved": false,
-          "milestone": "7.4"
+          "merged": "2026-12-02",
+          "milestone": "7.4",
+          "release": null
         }
       ]
     },
@@ -334,8 +338,8 @@
       "logo": "apiplatform",
       "suffix": "",
       "notes": [],
-      "merged": 12,
-      "review": 1,
+      "merged": 13,
+      "review": 0,
       "approved": 0,
       "closed": 0,
       "prs": [
@@ -370,9 +374,10 @@
           "number": 8901,
           "title": "fix(laravel): return the related item of a BelongsTo link",
           "url": "https://github.com/api-platform/core/pull/8901",
-          "state": "open",
+          "state": "merged",
           "created": "2026-11-30",
-          "approved": false
+          "merged": "2026-12-02",
+          "release": null
         },
         {
           "number": 8783,
@@ -637,6 +642,790 @@
           "state": "closed",
           "created": "2025-08-27",
           "closed": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "repo": "nervurejs/nervure",
+      "name": "nervure",
+      "logo": "repo",
+      "suffix": "",
+      "notes": [],
+      "merged": 83,
+      "review": 3,
+      "approved": 0,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 86,
+          "title": "feat(site) : sitemap enrichi par section, images, XSL et OG",
+          "url": "https://github.com/nervurejs/nervure/pull/86",
+          "state": "open",
+          "created": "2026-12-03",
+          "approved": false
+        },
+        {
+          "number": 85,
+          "title": "feat(dashboard) : icônes sur les cartes et dans les modèles",
+          "url": "https://github.com/nervurejs/nervure/pull/85",
+          "state": "open",
+          "created": "2026-12-03",
+          "approved": false
+        },
+        {
+          "number": 84,
+          "title": "release: @nervure/icons 0.2.0, 846 icons",
+          "url": "https://github.com/nervurejs/nervure/pull/84",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 83,
+          "title": "feat(icons): batch 3, 846 icons, servers and cloud, trades, six new families",
+          "url": "https://github.com/nervurejs/nervure/pull/83",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 82,
+          "title": "feat(icons): batch 2, 551 icons, seven new families",
+          "url": "https://github.com/nervurejs/nervure/pull/82",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 81,
+          "title": "feat(icons): 250 icons, colour colouring, one page per icon, icon sets compared",
+          "url": "https://github.com/nervurejs/nervure/pull/81",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 80,
+          "title": "feat: @nervure/chart for the charts, nervure for the whole family (0.15.0)",
+          "url": "https://github.com/nervurejs/nervure/pull/80",
+          "state": "open",
+          "created": "2026-12-03",
+          "approved": false
+        },
+        {
+          "number": 79,
+          "title": "ci: daily traffic history",
+          "url": "https://github.com/nervurejs/nervure/pull/79",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 78,
+          "title": "ci: daily traffic history of the nervurejs repositories",
+          "url": "https://github.com/nervurejs/nervure/pull/78",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 77,
+          "title": "chore(packages): PHP repositories copy themselves",
+          "url": "https://github.com/nervurejs/nervure/pull/77",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 76,
+          "title": "chore(packages): PHP repositories copy themselves, no PACKAGES_SPLIT_TOKEN",
+          "url": "https://github.com/nervurejs/nervure/pull/76",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 75,
+          "title": "docs: GA4 behind a consent banner",
+          "url": "https://github.com/nervurejs/nervure/pull/75",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 74,
+          "title": "docs: GA4 audience measure behind a consent banner",
+          "url": "https://github.com/nervurejs/nervure/pull/74",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 73,
+          "title": "docs: complete sitemap, robots.txt for AI crawlers, llms.txt",
+          "url": "https://github.com/nervurejs/nervure/pull/73",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 72,
+          "title": "docs: complete sitemap, robots.txt for AI crawlers, llms.txt, GA4 ready",
+          "url": "https://github.com/nervurejs/nervure/pull/72",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 71,
+          "title": "chore: generated docs files out of git",
+          "url": "https://github.com/nervurejs/nervure/pull/71",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 70,
+          "title": "chore: generated docs files out of git",
+          "url": "https://github.com/nervurejs/nervure/pull/70",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 69,
+          "title": "docs: the nervure family on the home page and the README; @nervure/icons 0.1.1",
+          "url": "https://github.com/nervurejs/nervure/pull/69",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 68,
+          "title": "docs: the nervure family (icons, Symfony, Laravel) on the home page and the README",
+          "url": "https://github.com/nervurejs/nervure/pull/68",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 67,
+          "title": "fix(icons): 0.1.1, links to nervurejs/nervure",
+          "url": "https://github.com/nervurejs/nervure/pull/67",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 66,
+          "title": "Bring 0.14.0 into dev",
+          "url": "https://github.com/nervurejs/nervure/pull/66",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "icons-v0.2.0"
+        },
+        {
+          "number": 65,
+          "title": "Release 0.14.0",
+          "url": "https://github.com/nervurejs/nervure/pull/65",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 64,
+          "title": "PHP packages: nervure/symfony and nervure/laravel",
+          "url": "https://github.com/nervurejs/nervure/pull/64",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 63,
+          "title": "Release 0.13.1",
+          "url": "https://github.com/nervurejs/nervure/pull/63",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 62,
+          "title": "Bring the move to nervurejs into dev",
+          "url": "https://github.com/nervurejs/nervure/pull/62",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 61,
+          "title": "feat(icons): @nervure/icons, 134 animated SVG icons",
+          "url": "https://github.com/nervurejs/nervure/pull/61",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 60,
+          "title": "Move to the nervurejs organisation and nervurejs.github.io",
+          "url": "https://github.com/nervurejs/nervure/pull/60",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 59,
+          "title": "Theme charts: weather, nature, electricity, nuclear, oil and gas (nervure/themes)",
+          "url": "https://github.com/nervurejs/nervure/pull/59",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 58,
+          "title": "feat(themes): charts of everyday life (transport, cars, real estate, financing, crypto, money, products)",
+          "url": "https://github.com/nervurejs/nervure/pull/58",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 57,
+          "title": "3D: ten more types (globe, building, treemap, flow, radar, progress, pictorial, candles, timeline, wall)",
+          "url": "https://github.com/nervurejs/nervure/pull/57",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 56,
+          "title": "Ten more 3D charts: bubbles, areas, lines, histograms, waterfalls, gauges, tanks, cones, polar areas, heatmaps",
+          "url": "https://github.com/nervurejs/nervure/pull/56",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 55,
+          "title": "0.13.0",
+          "url": "https://github.com/nervurejs/nervure/pull/55",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 54,
+          "title": "0.13.0: 3D charts",
+          "url": "https://github.com/nervurejs/nervure/pull/54",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 53,
+          "title": "3D charts in SVG: nervure/3d",
+          "url": "https://github.com/nervurejs/nervure/pull/53",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 52,
+          "title": "0.12.0",
+          "url": "https://github.com/nervurejs/nervure/pull/52",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 51,
+          "title": "0.12.0: events, tooltip, legend, plugins, stack groups, point shapes, axes, segments, easings",
+          "url": "https://github.com/nervurejs/nervure/pull/51",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 50,
+          "title": "Events on marks, tooltip control, legend options and plugins",
+          "url": "https://github.com/nervurejs/nervure/pull/50",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 49,
+          "title": "Stack groups, colours from values and point shapes on xy charts",
+          "url": "https://github.com/nervurejs/nervure/pull/49",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 48,
+          "title": "Axis options, gaps and segments in lines, easings, loop and line entrances",
+          "url": "https://github.com/nervurejs/nervure/pull/48",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 47,
+          "title": "Search titles, comparisons and Used by",
+          "url": "https://github.com/nervurejs/nervure/pull/47",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 46,
+          "title": "0.11.0",
+          "url": "https://github.com/nervurejs/nervure/pull/46",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 45,
+          "title": "0.11.0: Mermaid import",
+          "url": "https://github.com/nervurejs/nervure/pull/45",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 44,
+          "title": "Mermaid import: nervure/mermaid",
+          "url": "https://github.com/nervurejs/nervure/pull/44",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 43,
+          "title": "Handwritten notes in Caveat",
+          "url": "https://github.com/nervurejs/nervure/pull/43",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 42,
+          "title": "0.10.0",
+          "url": "https://github.com/nervurejs/nervure/pull/42",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 41,
+          "title": "0.10.0: Health, Places, Sport, more maps",
+          "url": "https://github.com/nervurejs/nervure/pull/41",
+          "state": "merged",
+          "created": "2026-12-02",
+          "merged": "2026-12-02",
+          "release": "v0.14.0"
+        },
+        {
+          "number": 40,
+          "title": "0.9.0",
+          "url": "https://github.com/nervurejs/nervure/pull/40",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 39,
+          "title": "0.9.0: 150 charts, reading, server rendering, Symfony and Laravel",
+          "url": "https://github.com/nervurejs/nervure/pull/39",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 38,
+          "title": "Leaf in the home hero",
+          "url": "https://github.com/nervurejs/nervure/pull/38",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 37,
+          "title": "Leaf in the home hero",
+          "url": "https://github.com/nervurejs/nervure/pull/37",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 36,
+          "title": "Version in the top bar",
+          "url": "https://github.com/nervurejs/nervure/pull/36",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 35,
+          "title": "Version in the top bar",
+          "url": "https://github.com/nervurejs/nervure/pull/35",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 34,
+          "title": "Edit links of generated pages",
+          "url": "https://github.com/nervurejs/nervure/pull/34",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 33,
+          "title": "Edit links of generated pages",
+          "url": "https://github.com/nervurejs/nervure/pull/33",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 32,
+          "title": "0.8.0",
+          "url": "https://github.com/nervurejs/nervure/pull/32",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 31,
+          "title": "0.8.0",
+          "url": "https://github.com/nervurejs/nervure/pull/31",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 30,
+          "title": "Sponsors and maintainer",
+          "url": "https://github.com/nervurejs/nervure/pull/30",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 29,
+          "title": "Zones, progress marks, gauge targets, shares without units",
+          "url": "https://github.com/nervurejs/nervure/pull/29",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 28,
+          "title": "Kagi chart, Kanban board, SVG export fix",
+          "url": "https://github.com/nervurejs/nervure/pull/28",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 27,
+          "title": "Thin long series",
+          "url": "https://github.com/nervurejs/nervure/pull/27",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 26,
+          "title": "0.7.0",
+          "url": "https://github.com/nervurejs/nervure/pull/26",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 25,
+          "title": "Domains, dashboards, true sizes and zoom",
+          "url": "https://github.com/nervurejs/nervure/pull/25",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 24,
+          "title": "0.6.0",
+          "url": "https://github.com/nervurejs/nervure/pull/24",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 23,
+          "title": "Figures that count and compare",
+          "url": "https://github.com/nervurejs/nervure/pull/23",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 22,
+          "title": "0.5.0",
+          "url": "https://github.com/nervurejs/nervure/pull/22",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 21,
+          "title": "Documentation site",
+          "url": "https://github.com/nervurejs/nervure/pull/21",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 20,
+          "title": "MCP server, skill and plugin",
+          "url": "https://github.com/nervurejs/nervure/pull/20",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 19,
+          "title": "Tunisia in full, and more about each country",
+          "url": "https://github.com/nervurejs/nervure/pull/19",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 18,
+          "title": "Small fixes of charts",
+          "url": "https://github.com/nervurejs/nervure/pull/18",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 17,
+          "title": "0.4.0: lazy loading",
+          "url": "https://github.com/nervurejs/nervure/pull/17",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 16,
+          "title": "Ship only what you draw",
+          "url": "https://github.com/nervurejs/nervure/pull/16",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 15,
+          "title": "0.4.0",
+          "url": "https://github.com/nervurejs/nervure/pull/15",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 14,
+          "title": "Project files for 0.4.0",
+          "url": "https://github.com/nervurejs/nervure/pull/14",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 13,
+          "title": "Dashboards and Stimulus",
+          "url": "https://github.com/nervurejs/nervure/pull/13",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 12,
+          "title": "Fix the map tests",
+          "url": "https://github.com/nervurejs/nervure/pull/12",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 11,
+          "title": "Map data",
+          "url": "https://github.com/nervurejs/nervure/pull/11",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 10,
+          "title": "Maps",
+          "url": "https://github.com/nervurejs/nervure/pull/10",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 9,
+          "title": "Grids: hexagons, triangles, calendar",
+          "url": "https://github.com/nervurejs/nervure/pull/9",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 8,
+          "title": "Diagrams",
+          "url": "https://github.com/nervurejs/nervure/pull/8",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 7,
+          "title": "Sample data and tests of every chart",
+          "url": "https://github.com/nervurejs/nervure/pull/7",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 6,
+          "title": "Flow charts",
+          "url": "https://github.com/nervurejs/nervure/pull/6",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 5,
+          "title": "Circular charts",
+          "url": "https://github.com/nervurejs/nervure/pull/5",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 4,
+          "title": "Comparison charts",
+          "url": "https://github.com/nervurejs/nervure/pull/4",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 3,
+          "title": "Distribution charts",
+          "url": "https://github.com/nervurejs/nervure/pull/3",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 2,
+          "title": "Price charts: candlestick, OHLC, Heikin-Ashi, Renko",
+          "url": "https://github.com/nervurejs/nervure/pull/2",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
+        },
+        {
+          "number": 1,
+          "title": "Engine: registry, animation options, exports, themes",
+          "url": "https://github.com/nervurejs/nervure/pull/1",
+          "state": "merged",
+          "created": "2026-12-01",
+          "merged": "2026-12-01",
+          "release": "v0.9.0"
         }
       ]
     },

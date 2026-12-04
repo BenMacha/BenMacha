@@ -35,7 +35,7 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 ![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
 
-140 merged, 6 under review (0 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
+152 merged, 6 under review (0 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 
 ### [Symfony](https://github.com/symfony/symfony)
 
@@ -146,8 +146,20 @@ Closed without merge (1):
 
 ### [nervure](https://github.com/nervurejs/nervure)
 
-Merged (91):
+Merged (103):
 
+- [#103](https://github.com/nervurejs/nervure/pull/103) preview image drawn again · merged 2026-12-04
+- [#102](https://github.com/nervurejs/nervure/pull/102) preview image drawn again · merged 2026-12-04
+- [#101](https://github.com/nervurejs/nervure/pull/101) **datetime**: the period block, orientation, pages per use (0.2.0) · merged 2026-12-04
+- [#100](https://github.com/nervurejs/nervure/pull/100) **datetime**: the period block, orientation, pages per use (0.2.0) · merged 2026-12-04
+- [#99](https://github.com/nervurejs/nervure/pull/99) **datetime**: @nervure/datetime 0.1.0, home page order · merged 2026-12-04
+- [#98](https://github.com/nervurejs/nervure/pull/98) **datetime**: @nervure/datetime, a date and time picker · merged 2026-12-04
+- [#97](https://github.com/nervurejs/nervure/pull/97) **release**: 0.15.1 · merged 2026-12-04, in [v0.15.1](https://github.com/nervurejs/nervure/releases/tag/v0.15.1)
+- [#96](https://github.com/nervurejs/nervure/pull/96) **release**: 0.15.1 · merged 2026-12-04, in [v0.15.1](https://github.com/nervurejs/nervure/releases/tag/v0.15.1)
+- [#95](https://github.com/nervurejs/nervure/pull/95) **icons**: 157 new icons, 1,003 in all (@nervure/icons 0.3.0) · merged 2026-12-04, in [v0.15.1](https://github.com/nervurejs/nervure/releases/tag/v0.15.1)
+- [#94](https://github.com/nervurejs/nervure/pull/94) **icons**: 157 new icons, 1,003 in all · merged 2026-12-04, in [v0.15.1](https://github.com/nervurejs/nervure/releases/tag/v0.15.1)
+- [#93](https://github.com/nervurejs/nervure/pull/93) STE review of the hand-written pages, Stimulus test on @nervure/chart · merged 2026-12-04, in [v0.15.1](https://github.com/nervurejs/nervure/releases/tag/v0.15.1)
+- [#92](https://github.com/nervurejs/nervure/pull/92) STE review of the hand-written pages · merged 2026-12-04, in [v0.15.1](https://github.com/nervurejs/nervure/releases/tag/v0.15.1)
 - [#91](https://github.com/nervurejs/nervure/pull/91) **release**: build the icons with the root dependencies · merged 2026-12-03, in [v0.15.0](https://github.com/nervurejs/nervure/releases/tag/v0.15.0)
 - [#90](https://github.com/nervurejs/nervure/pull/90) **release**: build the icons with the root dependencies · merged 2026-12-03, in [v0.15.0](https://github.com/nervurejs/nervure/releases/tag/v0.15.0)
 - [#89](https://github.com/nervurejs/nervure/pull/89) **home**: the whole family at the top, with the icons · merged 2026-12-03, in [v0.15.0](https://github.com/nervurejs/nervure/releases/tag/v0.15.0)

@@ -1,5 +1,5 @@
 {
-  "merged": 140,
+  "merged": 152,
   "review": 6,
   "approved": 0,
   "closed": 4,
@@ -651,11 +651,119 @@
       "logo": "repo",
       "suffix": "",
       "notes": [],
-      "merged": 91,
+      "merged": 103,
       "review": 0,
       "approved": 0,
       "closed": 0,
       "prs": [
+        {
+          "number": 103,
+          "title": "docs: preview image drawn again",
+          "url": "https://github.com/nervurejs/nervure/pull/103",
+          "state": "merged",
+          "created": "2026-12-04",
+          "merged": "2026-12-04",
+          "release": null
+        },
+        {
+          "number": 102,
+          "title": "docs: preview image drawn again",
+          "url": "https://github.com/nervurejs/nervure/pull/102",
+          "state": "merged",
+          "created": "2026-12-04",
+          "merged": "2026-12-04",
+          "release": null
+        },
+        {
+          "number": 101,
+          "title": "feat(datetime): the period block, orientation, pages per use (0.2.0)",
+          "url": "https://github.com/nervurejs/nervure/pull/101",
+          "state": "merged",
+          "created": "2026-12-04",
+          "merged": "2026-12-04",
+          "release": null
+        },
+        {
+          "number": 100,
+          "title": "feat(datetime): the period block, orientation, pages per use (0.2.0)",
+          "url": "https://github.com/nervurejs/nervure/pull/100",
+          "state": "merged",
+          "created": "2026-12-04",
+          "merged": "2026-12-04",
+          "release": null
+        },
+        {
+          "number": 99,
+          "title": "feat(datetime): @nervure/datetime 0.1.0, home page order",
+          "url": "https://github.com/nervurejs/nervure/pull/99",
+          "state": "merged",
+          "created": "2026-12-04",
+          "merged": "2026-12-04",
+          "release": null
+        },
+        {
+          "number": 98,
+          "title": "feat(datetime): @nervure/datetime, a date and time picker",
+          "url": "https://github.com/nervurejs/nervure/pull/98",
+          "state": "merged",
+          "created": "2026-12-04",
+          "merged": "2026-12-04",
+          "release": null
+        },
+        {
+          "number": 97,
+          "title": "chore(release): 0.15.1",
+          "url": "https://github.com/nervurejs/nervure/pull/97",
+          "state": "merged",
+          "created": "2026-12-04",
+          "merged": "2026-12-04",
+          "release": "v0.15.1"
+        },
+        {
+          "number": 96,
+          "title": "chore(release): 0.15.1",
+          "url": "https://github.com/nervurejs/nervure/pull/96",
+          "state": "merged",
+          "created": "2026-12-04",
+          "merged": "2026-12-04",
+          "release": "v0.15.1"
+        },
+        {
+          "number": 95,
+          "title": "feat(icons): 157 new icons, 1,003 in all (@nervure/icons 0.3.0)",
+          "url": "https://github.com/nervurejs/nervure/pull/95",
+          "state": "merged",
+          "created": "2026-12-04",
+          "merged": "2026-12-04",
+          "release": "v0.15.1"
+        },
+        {
+          "number": 94,
+          "title": "feat(icons): 157 new icons, 1,003 in all",
+          "url": "https://github.com/nervurejs/nervure/pull/94",
+          "state": "merged",
+          "created": "2026-12-04",
+          "merged": "2026-12-04",
+          "release": "v0.15.1"
+        },
+        {
+          "number": 93,
+          "title": "docs: STE review of the hand-written pages, Stimulus test on @nervure/chart",
+          "url": "https://github.com/nervurejs/nervure/pull/93",
+          "state": "merged",
+          "created": "2026-12-04",
+          "merged": "2026-12-04",
+          "release": "v0.15.1"
+        },
+        {
+          "number": 92,
+          "title": "docs: STE review of the hand-written pages",
+          "url": "https://github.com/nervurejs/nervure/pull/92",
+          "state": "merged",
+          "created": "2026-12-04",
+          "merged": "2026-12-04",
+          "release": "v0.15.1"
+        },
         {
           "number": 91,
           "title": "ci(release): build the icons with the root dependencies",

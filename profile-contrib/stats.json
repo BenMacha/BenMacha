@@ -1,6 +1,6 @@
 {
-  "merged": 132,
-  "review": 9,
+  "merged": 140,
+  "review": 6,
   "approved": 0,
   "closed": 4,
   "projects": [
@@ -350,7 +350,7 @@
           "state": "merged",
           "created": "2026-11-30",
           "merged": "2026-12-01",
-          "release": null
+          "release": "v5.0.10"
         },
         {
           "number": 8903,
@@ -359,7 +359,7 @@
           "state": "merged",
           "created": "2026-11-30",
           "merged": "2026-12-01",
-          "release": null
+          "release": "v5.0.10"
         },
         {
           "number": 8902,
@@ -368,7 +368,7 @@
           "state": "merged",
           "created": "2026-11-30",
           "merged": "2026-12-01",
-          "release": null
+          "release": "v5.0.10"
         },
         {
           "number": 8901,
@@ -377,7 +377,7 @@
           "state": "merged",
           "created": "2026-11-30",
           "merged": "2026-12-02",
-          "release": null
+          "release": "v5.0.10"
         },
         {
           "number": 8783,
@@ -651,26 +651,73 @@
       "logo": "repo",
       "suffix": "",
       "notes": [],
-      "merged": 83,
-      "review": 3,
+      "merged": 91,
+      "review": 0,
       "approved": 0,
       "closed": 0,
       "prs": [
         {
+          "number": 91,
+          "title": "ci(release): build the icons with the root dependencies",
+          "url": "https://github.com/nervurejs/nervure/pull/91",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "v0.15.0"
+        },
+        {
+          "number": 90,
+          "title": "ci(release): build the icons with the root dependencies",
+          "url": "https://github.com/nervurejs/nervure/pull/90",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "v0.15.0"
+        },
+        {
+          "number": 89,
+          "title": "docs(home): the whole family at the top, with the icons",
+          "url": "https://github.com/nervurejs/nervure/pull/89",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "v0.15.0"
+        },
+        {
+          "number": 88,
+          "title": "ci(release): skip a version already on npm",
+          "url": "https://github.com/nervurejs/nervure/pull/88",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "v0.15.0"
+        },
+        {
+          "number": 87,
+          "title": "release: @nervure/icons 0.2.1, @nervure/chart and nervure 0.15.0 prêts",
+          "url": "https://github.com/nervurejs/nervure/pull/87",
+          "state": "merged",
+          "created": "2026-12-03",
+          "merged": "2026-12-03",
+          "release": "v0.15.0"
+        },
+        {
           "number": 86,
           "title": "feat(site) : sitemap enrichi par section, images, XSL et OG",
           "url": "https://github.com/nervurejs/nervure/pull/86",
-          "state": "open",
+          "state": "merged",
           "created": "2026-12-03",
-          "approved": false
+          "merged": "2026-12-03",
+          "release": "v0.15.0"
         },
         {
           "number": 85,
           "title": "feat(dashboard) : icônes sur les cartes et dans les modèles",
           "url": "https://github.com/nervurejs/nervure/pull/85",
-          "state": "open",
+          "state": "merged",
           "created": "2026-12-03",
-          "approved": false
+          "merged": "2026-12-03",
+          "release": "v0.15.0"
         },
         {
           "number": 84,
@@ -712,9 +759,10 @@
           "number": 80,
           "title": "feat: @nervure/chart for the charts, nervure for the whole family (0.15.0)",
           "url": "https://github.com/nervurejs/nervure/pull/80",
-          "state": "open",
+          "state": "merged",
           "created": "2026-12-03",
-          "approved": false
+          "merged": "2026-12-03",
+          "release": "v0.15.0"
         },
         {
           "number": 79,

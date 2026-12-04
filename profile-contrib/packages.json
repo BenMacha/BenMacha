@@ -4,7 +4,7 @@
     {
       "name": "nervure",
       "downloads": 2143,
-      "description": "nervure, JavaScript charts for React, Vue, Svelte, Angular and HTML: 230 animated SVG charts, maps and diagrams, live data, dashboards, SVG, PNG and CSV export, no dependency.",
+      "description": "The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency.",
       "repository": "https://github.com/nervurejs/nervure",
       "registry": "npm",
       "what": "Animated SVG charts"

@@ -21,7 +21,7 @@ I'm a **Full Stack Developer** passionate about web and mobile development, spec
 ## <img src="profile-contrib/icons/packages.svg" width="22" height="22" alt="" align="top"> Packages
 
 <!-- PACKAGES:START -->
-![Packages on Packagist and npm: nervure, nervure, JavaScript charts for React, Vue, Svelte, Angular and HTML: 230 animated SVG charts, maps and diagrams, live data, dashboards, SVG, PNG and CSV export, no dependency; benmacha/diagram-bundle, Interactive Doctrine entity diagram for Symfony: JSON API + React studio usable from Twig, plain JS, React and Vue; benmacha/mousetracker, Self-hosted mouse, click and scroll tracker for Symfony: heatmaps, scroll maps and session replay. React dashboard usable from Twig, plain JS, React and Vue; benmacha/audit-bundle, A comprehensive Symfony bundle for auditing entity changes with rollback functionality, web interface, and REST API; benmacha/templatebundle, Symfony Template Bundle; benmacha/laravel-nervure, Laravel integration for nervure: animated SVG charts, maps and dashboards in Blade and Livewire; benmacha/ux-nervure, Symfony UX integration for nervure: animated SVG charts, maps and dashboards in Twig, with a Twig component, a Twig function and a Stimulus controller](profile-contrib/packages.svg)
+![Packages on Packagist and npm: nervure, The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency; benmacha/diagram-bundle, Interactive Doctrine entity diagram for Symfony: JSON API + React studio usable from Twig, plain JS, React and Vue; benmacha/mousetracker, Self-hosted mouse, click and scroll tracker for Symfony: heatmaps, scroll maps and session replay. React dashboard usable from Twig, plain JS, React and Vue; benmacha/audit-bundle, A comprehensive Symfony bundle for auditing entity changes with rollback functionality, web interface, and REST API; benmacha/templatebundle, Symfony Template Bundle; benmacha/laravel-nervure, Laravel integration for nervure: animated SVG charts, maps and dashboards in Blade and Livewire; benmacha/ux-nervure, Symfony UX integration for nervure: animated SVG charts, maps and dashboards in Twig, with a Twig component, a Twig function and a Stimulus controller](profile-contrib/packages.svg)
 
 [nervure](https://github.com/nervurejs/nervure) · [diagram-bundle](https://github.com/BenMacha/diagram-bundle) · [mousetracker](https://github.com/BenMacha/mouseTracker) · [audit-bundle](https://github.com/BenMacha/audit-bundle) · [templatebundle](https://github.com/BenMacha/Templatebundle) · [laravel-nervure](https://github.com/nervurejs/laravel-nervure) · [ux-nervure](https://github.com/nervurejs/ux-nervure) · [all on Packagist](https://packagist.org/packages/benmacha/) · [nervure on npm](https://www.npmjs.com/package/nervure)
 
@@ -35,7 +35,7 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 ![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
 
-132 merged, 9 under review (0 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
+140 merged, 6 under review (0 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 
 ### [Symfony](https://github.com/symfony/symfony)
 
@@ -88,10 +88,10 @@ Merged (4):
 
 Merged (13):
 
-- [#8904](https://github.com/api-platform/core/pull/8904) **laravel**: ignore a non-string JSON:API include parameter · merged 2026-12-01
-- [#8903](https://github.com/api-platform/core/pull/8903) **laravel**: alias the joins of nested OrderFilter properties · merged 2026-12-01
-- [#8902](https://github.com/api-platform/core/pull/8902) **laravel**: ignore non-string values in DateFilter · merged 2026-12-01
-- [#8901](https://github.com/api-platform/core/pull/8901) **laravel**: return the related item of a BelongsTo link · merged 2026-12-02
+- [#8904](https://github.com/api-platform/core/pull/8904) **laravel**: ignore a non-string JSON:API include parameter · merged 2026-12-01, in [v5.0.10](https://github.com/api-platform/core/releases/tag/v5.0.10)
+- [#8903](https://github.com/api-platform/core/pull/8903) **laravel**: alias the joins of nested OrderFilter properties · merged 2026-12-01, in [v5.0.10](https://github.com/api-platform/core/releases/tag/v5.0.10)
+- [#8902](https://github.com/api-platform/core/pull/8902) **laravel**: ignore non-string values in DateFilter · merged 2026-12-01, in [v5.0.10](https://github.com/api-platform/core/releases/tag/v5.0.10)
+- [#8901](https://github.com/api-platform/core/pull/8901) **laravel**: return the related item of a BelongsTo link · merged 2026-12-02, in [v5.0.10](https://github.com/api-platform/core/releases/tag/v5.0.10)
 - [#8783](https://github.com/api-platform/core/pull/8783) **laravel**: filter on every value given to EqualsFilter · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
 - [#8782](https://github.com/api-platform/core/pull/8782) **laravel**: purge the HTTP cache on GraphQL mutations · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
 - [#8781](https://github.com/api-platform/core/pull/8781) **laravel**: ignore non-string values in search filters · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
@@ -146,12 +146,20 @@ Closed without merge (1):
 
 ### [nervure](https://github.com/nervurejs/nervure)
 
-Merged (83):
+Merged (91):
 
+- [#91](https://github.com/nervurejs/nervure/pull/91) **release**: build the icons with the root dependencies · merged 2026-12-03, in [v0.15.0](https://github.com/nervurejs/nervure/releases/tag/v0.15.0)
+- [#90](https://github.com/nervurejs/nervure/pull/90) **release**: build the icons with the root dependencies · merged 2026-12-03, in [v0.15.0](https://github.com/nervurejs/nervure/releases/tag/v0.15.0)
+- [#89](https://github.com/nervurejs/nervure/pull/89) **home**: the whole family at the top, with the icons · merged 2026-12-03, in [v0.15.0](https://github.com/nervurejs/nervure/releases/tag/v0.15.0)
+- [#88](https://github.com/nervurejs/nervure/pull/88) **release**: skip a version already on npm · merged 2026-12-03, in [v0.15.0](https://github.com/nervurejs/nervure/releases/tag/v0.15.0)
+- [#87](https://github.com/nervurejs/nervure/pull/87) **release**: @nervure/icons 0.2.1, @nervure/chart and nervure 0.15.0 prêts · merged 2026-12-03, in [v0.15.0](https://github.com/nervurejs/nervure/releases/tag/v0.15.0)
+- [#86](https://github.com/nervurejs/nervure/pull/86) feat(site) : sitemap enrichi par section, images, XSL et OG · merged 2026-12-03, in [v0.15.0](https://github.com/nervurejs/nervure/releases/tag/v0.15.0)
+- [#85](https://github.com/nervurejs/nervure/pull/85) feat(dashboard) : icônes sur les cartes et dans les modèles · merged 2026-12-03, in [v0.15.0](https://github.com/nervurejs/nervure/releases/tag/v0.15.0)
 - [#84](https://github.com/nervurejs/nervure/pull/84) **release**: @nervure/icons 0.2.0, 846 icons · merged 2026-12-03, in [icons-v0.2.0](https://github.com/nervurejs/nervure/releases/tag/icons-v0.2.0)
 - [#83](https://github.com/nervurejs/nervure/pull/83) **icons**: batch 3, 846 icons, servers and cloud, trades, six new families · merged 2026-12-03, in [icons-v0.2.0](https://github.com/nervurejs/nervure/releases/tag/icons-v0.2.0)
 - [#82](https://github.com/nervurejs/nervure/pull/82) **icons**: batch 2, 551 icons, seven new families · merged 2026-12-03, in [icons-v0.2.0](https://github.com/nervurejs/nervure/releases/tag/icons-v0.2.0)
 - [#81](https://github.com/nervurejs/nervure/pull/81) **icons**: 250 icons, colour colouring, one page per icon, icon sets compared · merged 2026-12-03, in [icons-v0.2.0](https://github.com/nervurejs/nervure/releases/tag/icons-v0.2.0)
+- [#80](https://github.com/nervurejs/nervure/pull/80) @nervure/chart for the charts, nervure for the whole family (0.15.0) · merged 2026-12-03, in [v0.15.0](https://github.com/nervurejs/nervure/releases/tag/v0.15.0)
 - [#79](https://github.com/nervurejs/nervure/pull/79) daily traffic history · merged 2026-12-03, in [icons-v0.2.0](https://github.com/nervurejs/nervure/releases/tag/icons-v0.2.0)
 - [#78](https://github.com/nervurejs/nervure/pull/78) daily traffic history of the nervurejs repositories · merged 2026-12-03, in [icons-v0.2.0](https://github.com/nervurejs/nervure/releases/tag/icons-v0.2.0)
 - [#77](https://github.com/nervurejs/nervure/pull/77) **packages**: PHP repositories copy themselves · merged 2026-12-03, in [icons-v0.2.0](https://github.com/nervurejs/nervure/releases/tag/icons-v0.2.0)
@@ -231,12 +239,6 @@ Merged (83):
 - [#3](https://github.com/nervurejs/nervure/pull/3) Distribution charts · merged 2026-12-01, in [v0.9.0](https://github.com/nervurejs/nervure/releases/tag/v0.9.0)
 - [#2](https://github.com/nervurejs/nervure/pull/2) Price charts: candlestick, OHLC, Heikin-Ashi, Renko · merged 2026-12-01, in [v0.9.0](https://github.com/nervurejs/nervure/releases/tag/v0.9.0)
 - [#1](https://github.com/nervurejs/nervure/pull/1) **Engine**: registry, animation options, exports, themes · merged 2026-12-01, in [v0.9.0](https://github.com/nervurejs/nervure/releases/tag/v0.9.0)
-
-Under review (3):
-
-- [#86](https://github.com/nervurejs/nervure/pull/86) feat(site) : sitemap enrichi par section, images, XSL et OG · opened 2026-12-03
-- [#85](https://github.com/nervurejs/nervure/pull/85) feat(dashboard) : icônes sur les cartes et dans les modèles · opened 2026-12-03
-- [#80](https://github.com/nervurejs/nervure/pull/80) @nervure/chart for the charts, nervure for the whole family (0.15.0) · opened 2026-12-03
 
 ### [Ting for API Platform](https://github.com/ccmbenchmark/ting_api_platform)
 

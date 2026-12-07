@@ -35,7 +35,7 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 ![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
 
-152 merged, 6 under review (0 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
+153 merged, 11 under review (0 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 
 ### [Symfony](https://github.com/symfony/symfony)
 
@@ -70,9 +70,18 @@ Merged (23):
 
 ### [Symfony AI](https://github.com/symfony/ai)
 
-Under review (2):
+Merged (1):
 
-- [#3076](https://github.com/symfony/ai/pull/3076) **Platform**: [Anthropic] Throw ContentFilterException when a response is refused before any text · opened 2026-11-30
+- [#3076](https://github.com/symfony/ai/pull/3076) **Platform**: [Anthropic] Throw ContentFilterException when a response is refused before any text · merged 2026-12-07
+
+Under review (7):
+
+- [#3110](https://github.com/symfony/ai/pull/3110) **Platform**: [Ollama] Keep requests below a configured endpoint path prefix · opened 2026-12-07
+- [#3109](https://github.com/symfony/ai/pull/3109) **Platform**: [Ollama] Set the total token usage from the prompt and completion counts · opened 2026-12-07
+- [#3108](https://github.com/symfony/ai/pull/3108) **Platform**: [Generic] Complete the streamed reasoning before a tool call starts · opened 2026-12-07
+- [#3107](https://github.com/symfony/ai/pull/3107) **Platform**: [Codex] Carry the turn.failed reason in the process failure exception · opened 2026-12-07
+- [#3106](https://github.com/symfony/ai/pull/3106) **Platform**: Describe a string-keyed array as a JSON object in the JSON Schema factory · opened 2026-12-07
+- [#3105](https://github.com/symfony/ai/pull/3105) **Platform**: Fix mixed property producing a null-only type in the JSON Schema factory · opened 2026-12-07
 - [#3074](https://github.com/symfony/ai/pull/3074) **Platform**: [Anthropic] Add claude-fable-5-2 to the model catalog · opened 2026-11-30
 
 ### [Symfony documentation](https://github.com/symfony/symfony-docs)

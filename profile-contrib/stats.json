@@ -1,6 +1,6 @@
 {
-  "merged": 152,
-  "review": 6,
+  "merged": 153,
+  "review": 11,
   "approved": 0,
   "closed": 4,
   "projects": [
@@ -256,18 +256,67 @@
       "logo": "symfony",
       "suffix": "",
       "notes": [],
-      "merged": 0,
-      "review": 2,
+      "merged": 1,
+      "review": 7,
       "approved": 0,
       "closed": 0,
       "prs": [
         {
+          "number": 3110,
+          "title": "[Platform][Ollama] Keep requests below a configured endpoint path prefix",
+          "url": "https://github.com/symfony/ai/pull/3110",
+          "state": "open",
+          "created": "2026-12-07",
+          "approved": false
+        },
+        {
+          "number": 3109,
+          "title": "[Platform][Ollama] Set the total token usage from the prompt and completion counts",
+          "url": "https://github.com/symfony/ai/pull/3109",
+          "state": "open",
+          "created": "2026-12-07",
+          "approved": false
+        },
+        {
+          "number": 3108,
+          "title": "[Platform][Generic] Complete the streamed reasoning before a tool call starts",
+          "url": "https://github.com/symfony/ai/pull/3108",
+          "state": "open",
+          "created": "2026-12-07",
+          "approved": false
+        },
+        {
+          "number": 3107,
+          "title": "[Platform][Codex] Carry the turn.failed reason in the process failure exception",
+          "url": "https://github.com/symfony/ai/pull/3107",
+          "state": "open",
+          "created": "2026-12-07",
+          "approved": false
+        },
+        {
+          "number": 3106,
+          "title": "[Platform] Describe a string-keyed array as a JSON object in the JSON Schema factory",
+          "url": "https://github.com/symfony/ai/pull/3106",
+          "state": "open",
+          "created": "2026-12-07",
+          "approved": false
+        },
+        {
+          "number": 3105,
+          "title": "[Platform] Fix mixed property producing a null-only type in the JSON Schema factory",
+          "url": "https://github.com/symfony/ai/pull/3105",
+          "state": "open",
+          "created": "2026-12-07",
+          "approved": false
+        },
+        {
           "number": 3076,
           "title": "[Platform][Anthropic] Throw ContentFilterException when a response is refused before any text",
           "url": "https://github.com/symfony/ai/pull/3076",
-          "state": "open",
+          "state": "merged",
           "created": "2026-11-30",
-          "approved": false
+          "merged": "2026-12-07",
+          "release": null
         },
         {
           "number": 3074,

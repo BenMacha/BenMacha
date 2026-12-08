@@ -35,7 +35,7 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 ![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
 
-153 merged, 14 under review (0 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
+153 merged, 18 under review (0 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 
 ### [Symfony](https://github.com/symfony/symfony)
 
@@ -74,8 +74,10 @@ Merged (1):
 
 - [#3076](https://github.com/symfony/ai/pull/3076) **Platform**: [Anthropic] Throw ContentFilterException when a response is refused before any text · merged 2026-12-07
 
-Under review (10):
+Under review (12):
 
+- [#3116](https://github.com/symfony/ai/pull/3116) **Platform**: [Generic] Keep the error message of a string error and map 403/404/422 · opened 2026-12-08
+- [#3115](https://github.com/symfony/ai/pull/3115) **Platform**: [Ollama] Skip a model with an unsupported capability instead of breaking getModels() · opened 2026-12-08
 - [#3114](https://github.com/symfony/ai/pull/3114) **Platform**: [Codex][ClaudeCode] Refuse an image or audio message instead of dropping it · opened 2026-12-08
 - [#3113](https://github.com/symfony/ai/pull/3113) **MCP Bundle**: Keep an explicit null for nullable string options · opened 2026-12-08
 - [#3112](https://github.com/symfony/ai/pull/3112) **Platform**: [Generic] Read a streamed tool call name defensively and accept it from a later chunk · opened 2026-12-08
@@ -113,6 +115,10 @@ Merged (13):
 - [#8777](https://github.com/api-platform/core/pull/8777) **doctrine**: left join collection associations in IriFilter inside OR groups · merged 2026-11-04, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
 - [#8776](https://github.com/api-platform/core/pull/8776) **doctrine**: reject too large pages with ODM partial pagination · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
 - [#8775](https://github.com/api-platform/core/pull/8775) **doctrine**: ignore nested array values in range and search filters · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
+
+Under review (1):
+
+- [#8967](https://github.com/api-platform/core/pull/8967) **jsonapi**: honor serialization groups in the generated JSON Schema · opened 2026-12-08
 
 ### [API Platform installer](https://github.com/api-platform/api-platform)
 
@@ -269,6 +275,12 @@ Merged (103):
 Merged (1):
 
 - [#18](https://github.com/ccmbenchmark/ting_api_platform/pull/18) add enum filter · merged 2024-09-16
+
+### [website](https://github.com/api-platform/website)
+
+Under review (1):
+
+- [#720](https://github.com/api-platform/website/pull/720) **contributors**: don't fail the whole run when org teams are not readable · opened 2026-12-08
 <!-- CONTRIBUTIONS:END -->
 
 ## <img src="profile-contrib/icons/portfolio.svg" width="22" height="22" alt="" align="top"> [Personal Portfolio](https://github.com/BenMacha/benmacha.github.io)

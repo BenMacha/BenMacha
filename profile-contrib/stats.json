@@ -1,6 +1,6 @@
 {
   "merged": 153,
-  "review": 14,
+  "review": 18,
   "approved": 0,
   "closed": 4,
   "projects": [
@@ -257,10 +257,26 @@
       "suffix": "",
       "notes": [],
       "merged": 1,
-      "review": 10,
+      "review": 12,
       "approved": 0,
       "closed": 0,
       "prs": [
+        {
+          "number": 3116,
+          "title": "[Platform][Generic] Keep the error message of a string error and map 403/404/422",
+          "url": "https://github.com/symfony/ai/pull/3116",
+          "state": "open",
+          "created": "2026-12-08",
+          "approved": false
+        },
+        {
+          "number": 3115,
+          "title": "[Platform][Ollama] Skip a model with an unsupported capability instead of breaking getModels()",
+          "url": "https://github.com/symfony/ai/pull/3115",
+          "state": "open",
+          "created": "2026-12-08",
+          "approved": false
+        },
         {
           "number": 3114,
           "title": "[Platform][Codex][ClaudeCode] Refuse an image or audio message instead of dropping it",
@@ -412,10 +428,18 @@
       "suffix": "",
       "notes": [],
       "merged": 13,
-      "review": 0,
+      "review": 1,
       "approved": 0,
       "closed": 0,
       "prs": [
+        {
+          "number": 8967,
+          "title": "fix(jsonapi): honor serialization groups in the generated JSON Schema",
+          "url": "https://github.com/api-platform/core/pull/8967",
+          "state": "open",
+          "created": "2026-12-08",
+          "approved": false
+        },
         {
           "number": 8904,
           "title": "fix(laravel): ignore a non-string JSON:API include parameter",
@@ -1677,6 +1701,27 @@
           "created": "2024-09-16",
           "merged": "2024-09-16",
           "release": null
+        }
+      ]
+    },
+    {
+      "repo": "api-platform/website",
+      "name": "website",
+      "logo": "repo",
+      "suffix": "",
+      "notes": [],
+      "merged": 0,
+      "review": 1,
+      "approved": 0,
+      "closed": 0,
+      "prs": [
+        {
+          "number": 720,
+          "title": "fix(contributors): don't fail the whole run when org teams are not readable",
+          "url": "https://github.com/api-platform/website/pull/720",
+          "state": "open",
+          "created": "2026-12-08",
+          "approved": false
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "merged": 153,
-  "review": 11,
+  "review": 14,
   "approved": 0,
   "closed": 4,
   "projects": [
@@ -257,10 +257,34 @@
       "suffix": "",
       "notes": [],
       "merged": 1,
-      "review": 7,
+      "review": 10,
       "approved": 0,
       "closed": 0,
       "prs": [
+        {
+          "number": 3114,
+          "title": "[Platform][Codex][ClaudeCode] Refuse an image or audio message instead of dropping it",
+          "url": "https://github.com/symfony/ai/pull/3114",
+          "state": "open",
+          "created": "2026-12-08",
+          "approved": false
+        },
+        {
+          "number": 3113,
+          "title": "[MCP Bundle] Keep an explicit null for nullable string options",
+          "url": "https://github.com/symfony/ai/pull/3113",
+          "state": "open",
+          "created": "2026-12-08",
+          "approved": false
+        },
+        {
+          "number": 3112,
+          "title": "[Platform][Generic] Read a streamed tool call name defensively and accept it from a later chunk",
+          "url": "https://github.com/symfony/ai/pull/3112",
+          "state": "open",
+          "created": "2026-12-08",
+          "approved": false
+        },
         {
           "number": 3110,
           "title": "[Platform][Ollama] Keep requests below a configured endpoint path prefix",

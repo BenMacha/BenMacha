@@ -35,7 +35,7 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 ![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
 
-153 merged, 11 under review (0 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
+153 merged, 14 under review (0 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 
 ### [Symfony](https://github.com/symfony/symfony)
 
@@ -74,8 +74,11 @@ Merged (1):
 
 - [#3076](https://github.com/symfony/ai/pull/3076) **Platform**: [Anthropic] Throw ContentFilterException when a response is refused before any text · merged 2026-12-07
 
-Under review (7):
+Under review (10):
 
+- [#3114](https://github.com/symfony/ai/pull/3114) **Platform**: [Codex][ClaudeCode] Refuse an image or audio message instead of dropping it · opened 2026-12-08
+- [#3113](https://github.com/symfony/ai/pull/3113) **MCP Bundle**: Keep an explicit null for nullable string options · opened 2026-12-08
+- [#3112](https://github.com/symfony/ai/pull/3112) **Platform**: [Generic] Read a streamed tool call name defensively and accept it from a later chunk · opened 2026-12-08
 - [#3110](https://github.com/symfony/ai/pull/3110) **Platform**: [Ollama] Keep requests below a configured endpoint path prefix · opened 2026-12-07
 - [#3109](https://github.com/symfony/ai/pull/3109) **Platform**: [Ollama] Set the total token usage from the prompt and completion counts · opened 2026-12-07
 - [#3108](https://github.com/symfony/ai/pull/3108) **Platform**: [Generic] Complete the streamed reasoning before a tool call starts · opened 2026-12-07

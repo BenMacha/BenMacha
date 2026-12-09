@@ -11,7 +11,7 @@
     },
     {
       "name": "benmacha/diagram-bundle",
-      "downloads": 64,
+      "downloads": 65,
       "description": "Interactive Doctrine entity diagram for Symfony: JSON API + React studio usable from Twig, plain JS, React and Vue.",
       "repository": "https://github.com/BenMacha/diagram-bundle",
       "what": "Doctrine ERD studio"

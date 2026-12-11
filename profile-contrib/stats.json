@@ -1,8 +1,8 @@
 {
   "merged": 153,
-  "review": 18,
+  "review": 17,
   "approved": 0,
-  "closed": 4,
+  "closed": 5,
   "projects": [
     {
       "repo": "symfony/symfony",
@@ -26,7 +26,7 @@
           "created": "2026-11-30",
           "merged": "2026-11-30",
           "milestone": "7.4",
-          "release": null
+          "release": "v7.4.26"
         },
         {
           "number": 68578,
@@ -36,7 +36,7 @@
           "created": "2026-11-30",
           "merged": "2026-11-30",
           "milestone": "7.4",
-          "release": null
+          "release": "v7.4.26"
         },
         {
           "number": 68577,
@@ -46,7 +46,7 @@
           "created": "2026-11-30",
           "merged": "2026-11-30",
           "milestone": "7.4",
-          "release": null
+          "release": "v7.4.26"
         },
         {
           "number": 68576,
@@ -56,7 +56,7 @@
           "created": "2026-11-30",
           "merged": "2026-11-30",
           "milestone": "7.4",
-          "release": null
+          "release": "v7.4.26"
         },
         {
           "number": 68575,
@@ -66,7 +66,7 @@
           "created": "2026-11-30",
           "merged": "2026-11-30",
           "milestone": "7.4",
-          "release": null
+          "release": "v7.4.26"
         },
         {
           "number": 68574,
@@ -76,7 +76,7 @@
           "created": "2026-11-30",
           "merged": "2026-11-30",
           "milestone": "7.4",
-          "release": null
+          "release": "v7.4.26"
         },
         {
           "number": 68573,
@@ -86,7 +86,7 @@
           "created": "2026-11-30",
           "merged": "2026-11-30",
           "milestone": "7.4",
-          "release": null
+          "release": "v7.4.26"
         },
         {
           "number": 67723,
@@ -428,17 +428,17 @@
       "suffix": "",
       "notes": [],
       "merged": 13,
-      "review": 1,
+      "review": 0,
       "approved": 0,
-      "closed": 0,
+      "closed": 1,
       "prs": [
         {
           "number": 8967,
           "title": "fix(jsonapi): honor serialization groups in the generated JSON Schema",
           "url": "https://github.com/api-platform/core/pull/8967",
-          "state": "open",
+          "state": "closed",
           "created": "2026-12-08",
-          "approved": false
+          "closed": "2026-12-10"
         },
         {
           "number": 8904,

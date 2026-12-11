@@ -35,7 +35,7 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 ![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
 
-153 merged, 18 under review (0 approved) and 4 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
+153 merged, 17 under review (0 approved) and 5 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 
 ### [Symfony](https://github.com/symfony/symfony)
 
@@ -44,13 +44,13 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 Merged (23):
 
-- [#68579](https://github.com/symfony/symfony/pull/68579) **Workflow**: Fix linkStyle indexes in MermaidDumper when arcs are merged · merged 2026-11-30, for 7.4
-- [#68578](https://github.com/symfony/symfony/pull/68578) **Workflow**: Fix GuardListener without a role hierarchy · merged 2026-11-30, for 7.4
-- [#68577](https://github.com/symfony/symfony/pull/68577) **Workflow**: Pass the context to getMarking() in TraceableWorkflow · merged 2026-11-30, for 7.4
-- [#68576](https://github.com/symfony/symfony/pull/68576) **Lock**: Fix CombinedStore refusing a TTL of one second · merged 2026-11-30, for 7.4
-- [#68575](https://github.com/symfony/symfony/pull/68575) **Lock**: Keep the fractional part of the TTL in DoctrineDbalStore · merged 2026-11-30, for 7.4
-- [#68574](https://github.com/symfony/symfony/pull/68574) **Scheduler**: Accept extra whitespace in hashed cron expressions · merged 2026-11-30, for 7.4
-- [#68573](https://github.com/symfony/symfony/pull/68573) **Scheduler**: Fix multi-unit frequencies drifting across DST changes · merged 2026-11-30, for 7.4
+- [#68579](https://github.com/symfony/symfony/pull/68579) **Workflow**: Fix linkStyle indexes in MermaidDumper when arcs are merged · merged 2026-11-30, in [v7.4.26](https://github.com/symfony/symfony/releases/tag/v7.4.26)
+- [#68578](https://github.com/symfony/symfony/pull/68578) **Workflow**: Fix GuardListener without a role hierarchy · merged 2026-11-30, in [v7.4.26](https://github.com/symfony/symfony/releases/tag/v7.4.26)
+- [#68577](https://github.com/symfony/symfony/pull/68577) **Workflow**: Pass the context to getMarking() in TraceableWorkflow · merged 2026-11-30, in [v7.4.26](https://github.com/symfony/symfony/releases/tag/v7.4.26)
+- [#68576](https://github.com/symfony/symfony/pull/68576) **Lock**: Fix CombinedStore refusing a TTL of one second · merged 2026-11-30, in [v7.4.26](https://github.com/symfony/symfony/releases/tag/v7.4.26)
+- [#68575](https://github.com/symfony/symfony/pull/68575) **Lock**: Keep the fractional part of the TTL in DoctrineDbalStore · merged 2026-11-30, in [v7.4.26](https://github.com/symfony/symfony/releases/tag/v7.4.26)
+- [#68574](https://github.com/symfony/symfony/pull/68574) **Scheduler**: Accept extra whitespace in hashed cron expressions · merged 2026-11-30, in [v7.4.26](https://github.com/symfony/symfony/releases/tag/v7.4.26)
+- [#68573](https://github.com/symfony/symfony/pull/68573) **Scheduler**: Fix multi-unit frequencies drifting across DST changes · merged 2026-11-30, in [v7.4.26](https://github.com/symfony/symfony/releases/tag/v7.4.26)
 - [#67723](https://github.com/symfony/symfony/pull/67723) **Security**: Do not request a re-authentication that cannot prove a recent authentication · merged 2026-11-01, in [v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0)
 - [#67722](https://github.com/symfony/symfony/pull/67722) **Messenger**: Ignore ids that are not integers when finding a message of the Doctrine transport · merged 2026-11-01, in [v6.4.50](https://github.com/symfony/symfony/releases/tag/v6.4.50)
 - [#67712](https://github.com/symfony/symfony/pull/67712) **Messenger**: Stop keeping alive the messages that a listener prevents the worker from handling · merged 2026-11-01, in [v7.4.23](https://github.com/symfony/symfony/releases/tag/v7.4.23)
@@ -116,9 +116,9 @@ Merged (13):
 - [#8776](https://github.com/api-platform/core/pull/8776) **doctrine**: reject too large pages with ODM partial pagination · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
 - [#8775](https://github.com/api-platform/core/pull/8775) **doctrine**: ignore nested array values in range and search filters · merged 2026-11-03, in [v5.0.6](https://github.com/api-platform/core/releases/tag/v5.0.6)
 
-Under review (1):
+Closed without merge (1):
 
-- [#8967](https://github.com/api-platform/core/pull/8967) **jsonapi**: honor serialization groups in the generated JSON Schema · opened 2026-12-08
+- [#8967](https://github.com/api-platform/core/pull/8967) **jsonapi**: honor serialization groups in the generated JSON Schema · closed 2026-12-10
 
 ### [API Platform installer](https://github.com/api-platform/api-platform)
 

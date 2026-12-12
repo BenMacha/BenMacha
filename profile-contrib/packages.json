@@ -3,7 +3,7 @@
   "packages": [
     {
       "name": "nervure",
-      "downloads": 2979,
+      "downloads": 2995,
       "description": "The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency.",
       "repository": "https://github.com/nervurejs/nervure",
       "registry": "npm",

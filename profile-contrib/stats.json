@@ -1,8 +1,8 @@
 {
   "merged": 153,
-  "review": 17,
+  "review": 16,
   "approved": 0,
-  "closed": 5,
+  "closed": 6,
   "projects": [
     {
       "repo": "symfony/symfony",
@@ -257,9 +257,9 @@
       "suffix": "",
       "notes": [],
       "merged": 1,
-      "review": 12,
+      "review": 11,
       "approved": 0,
-      "closed": 0,
+      "closed": 1,
       "prs": [
         {
           "number": 3116,
@@ -273,9 +273,9 @@
           "number": 3115,
           "title": "[Platform][Ollama] Skip a model with an unsupported capability instead of breaking getModels()",
           "url": "https://github.com/symfony/ai/pull/3115",
-          "state": "open",
+          "state": "closed",
           "created": "2026-12-08",
-          "approved": false
+          "closed": "2026-12-13"
         },
         {
           "number": 3114,

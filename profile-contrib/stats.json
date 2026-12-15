@@ -1,6 +1,6 @@
 {
-  "merged": 153,
-  "review": 16,
+  "merged": 158,
+  "review": 17,
   "approved": 0,
   "closed": 6,
   "projects": [
@@ -748,11 +748,64 @@
       "logo": "repo",
       "suffix": "",
       "notes": [],
-      "merged": 103,
-      "review": 0,
+      "merged": 108,
+      "review": 1,
       "approved": 0,
       "closed": 0,
       "prs": [
+        {
+          "number": 109,
+          "title": "feat(avatars, emoji): animate",
+          "url": "https://github.com/nervurejs/nervure/pull/109",
+          "state": "open",
+          "created": "2026-12-14",
+          "approved": false
+        },
+        {
+          "number": 108,
+          "title": "Avatar maker : créer un avatar et copier son code",
+          "url": "https://github.com/nervurejs/nervure/pull/108",
+          "state": "merged",
+          "created": "2026-12-14",
+          "merged": "2026-12-14",
+          "release": null
+        },
+        {
+          "number": 107,
+          "title": "Avatar maker: build an avatar and copy its code",
+          "url": "https://github.com/nervurejs/nervure/pull/107",
+          "state": "merged",
+          "created": "2026-12-14",
+          "merged": "2026-12-14",
+          "release": null
+        },
+        {
+          "number": 106,
+          "title": "Avatars, emoji et emoji-color : nouveaux paquets, pages du site et README",
+          "url": "https://github.com/nervurejs/nervure/pull/106",
+          "state": "merged",
+          "created": "2026-12-14",
+          "merged": "2026-12-14",
+          "release": "emoji-v0.1.0"
+        },
+        {
+          "number": 105,
+          "title": "feat(emoji): @nervure/emoji-color, and install sections in the READMEs",
+          "url": "https://github.com/nervurejs/nervure/pull/105",
+          "state": "merged",
+          "created": "2026-12-14",
+          "merged": "2026-12-14",
+          "release": "emoji-v0.1.0"
+        },
+        {
+          "number": 104,
+          "title": "feat: @nervure/avatars and @nervure/emoji, with their pages on the site",
+          "url": "https://github.com/nervurejs/nervure/pull/104",
+          "state": "merged",
+          "created": "2026-12-14",
+          "merged": "2026-12-14",
+          "release": "emoji-v0.1.0"
+        },
         {
           "number": 103,
           "title": "docs: preview image drawn again",
@@ -760,7 +813,7 @@
           "state": "merged",
           "created": "2026-12-04",
           "merged": "2026-12-04",
-          "release": null
+          "release": "emoji-v0.1.0"
         },
         {
           "number": 102,
@@ -769,7 +822,7 @@
           "state": "merged",
           "created": "2026-12-04",
           "merged": "2026-12-04",
-          "release": null
+          "release": "emoji-v0.1.0"
         },
         {
           "number": 101,
@@ -778,7 +831,7 @@
           "state": "merged",
           "created": "2026-12-04",
           "merged": "2026-12-04",
-          "release": null
+          "release": "emoji-v0.1.0"
         },
         {
           "number": 100,
@@ -787,7 +840,7 @@
           "state": "merged",
           "created": "2026-12-04",
           "merged": "2026-12-04",
-          "release": null
+          "release": "emoji-v0.1.0"
         },
         {
           "number": 99,
@@ -796,7 +849,7 @@
           "state": "merged",
           "created": "2026-12-04",
           "merged": "2026-12-04",
-          "release": null
+          "release": "emoji-v0.1.0"
         },
         {
           "number": 98,
@@ -805,7 +858,7 @@
           "state": "merged",
           "created": "2026-12-04",
           "merged": "2026-12-04",
-          "release": null
+          "release": "emoji-v0.1.0"
         },
         {
           "number": 97,

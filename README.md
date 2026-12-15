@@ -35,7 +35,7 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 ![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
 
-153 merged, 16 under review (0 approved) and 6 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
+158 merged, 17 under review (0 approved) and 6 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 
 ### [Symfony](https://github.com/symfony/symfony)
 
@@ -167,14 +167,19 @@ Closed without merge (1):
 
 ### [nervure](https://github.com/nervurejs/nervure)
 
-Merged (103):
+Merged (108):
 
-- [#103](https://github.com/nervurejs/nervure/pull/103) preview image drawn again · merged 2026-12-04
-- [#102](https://github.com/nervurejs/nervure/pull/102) preview image drawn again · merged 2026-12-04
-- [#101](https://github.com/nervurejs/nervure/pull/101) **datetime**: the period block, orientation, pages per use (0.2.0) · merged 2026-12-04
-- [#100](https://github.com/nervurejs/nervure/pull/100) **datetime**: the period block, orientation, pages per use (0.2.0) · merged 2026-12-04
-- [#99](https://github.com/nervurejs/nervure/pull/99) **datetime**: @nervure/datetime 0.1.0, home page order · merged 2026-12-04
-- [#98](https://github.com/nervurejs/nervure/pull/98) **datetime**: @nervure/datetime, a date and time picker · merged 2026-12-04
+- [#108](https://github.com/nervurejs/nervure/pull/108) Avatar maker : créer un avatar et copier son code · merged 2026-12-14
+- [#107](https://github.com/nervurejs/nervure/pull/107) Avatar maker: build an avatar and copy its code · merged 2026-12-14
+- [#106](https://github.com/nervurejs/nervure/pull/106) Avatars, emoji et emoji-color : nouveaux paquets, pages du site et README · merged 2026-12-14, in [emoji-v0.1.0](https://github.com/nervurejs/nervure/releases/tag/emoji-v0.1.0)
+- [#105](https://github.com/nervurejs/nervure/pull/105) **emoji**: @nervure/emoji-color, and install sections in the READMEs · merged 2026-12-14, in [emoji-v0.1.0](https://github.com/nervurejs/nervure/releases/tag/emoji-v0.1.0)
+- [#104](https://github.com/nervurejs/nervure/pull/104) @nervure/avatars and @nervure/emoji, with their pages on the site · merged 2026-12-14, in [emoji-v0.1.0](https://github.com/nervurejs/nervure/releases/tag/emoji-v0.1.0)
+- [#103](https://github.com/nervurejs/nervure/pull/103) preview image drawn again · merged 2026-12-04, in [emoji-v0.1.0](https://github.com/nervurejs/nervure/releases/tag/emoji-v0.1.0)
+- [#102](https://github.com/nervurejs/nervure/pull/102) preview image drawn again · merged 2026-12-04, in [emoji-v0.1.0](https://github.com/nervurejs/nervure/releases/tag/emoji-v0.1.0)
+- [#101](https://github.com/nervurejs/nervure/pull/101) **datetime**: the period block, orientation, pages per use (0.2.0) · merged 2026-12-04, in [emoji-v0.1.0](https://github.com/nervurejs/nervure/releases/tag/emoji-v0.1.0)
+- [#100](https://github.com/nervurejs/nervure/pull/100) **datetime**: the period block, orientation, pages per use (0.2.0) · merged 2026-12-04, in [emoji-v0.1.0](https://github.com/nervurejs/nervure/releases/tag/emoji-v0.1.0)
+- [#99](https://github.com/nervurejs/nervure/pull/99) **datetime**: @nervure/datetime 0.1.0, home page order · merged 2026-12-04, in [emoji-v0.1.0](https://github.com/nervurejs/nervure/releases/tag/emoji-v0.1.0)
+- [#98](https://github.com/nervurejs/nervure/pull/98) **datetime**: @nervure/datetime, a date and time picker · merged 2026-12-04, in [emoji-v0.1.0](https://github.com/nervurejs/nervure/releases/tag/emoji-v0.1.0)
 - [#97](https://github.com/nervurejs/nervure/pull/97) **release**: 0.15.1 · merged 2026-12-04, in [v0.15.1](https://github.com/nervurejs/nervure/releases/tag/v0.15.1)
 - [#96](https://github.com/nervurejs/nervure/pull/96) **release**: 0.15.1 · merged 2026-12-04, in [v0.15.1](https://github.com/nervurejs/nervure/releases/tag/v0.15.1)
 - [#95](https://github.com/nervurejs/nervure/pull/95) **icons**: 157 new icons, 1,003 in all (@nervure/icons 0.3.0) · merged 2026-12-04, in [v0.15.1](https://github.com/nervurejs/nervure/releases/tag/v0.15.1)
@@ -272,6 +277,10 @@ Merged (103):
 - [#3](https://github.com/nervurejs/nervure/pull/3) Distribution charts · merged 2026-12-01, in [v0.9.0](https://github.com/nervurejs/nervure/releases/tag/v0.9.0)
 - [#2](https://github.com/nervurejs/nervure/pull/2) Price charts: candlestick, OHLC, Heikin-Ashi, Renko · merged 2026-12-01, in [v0.9.0](https://github.com/nervurejs/nervure/releases/tag/v0.9.0)
 - [#1](https://github.com/nervurejs/nervure/pull/1) **Engine**: registry, animation options, exports, themes · merged 2026-12-01, in [v0.9.0](https://github.com/nervurejs/nervure/releases/tag/v0.9.0)
+
+Under review (1):
+
+- [#109](https://github.com/nervurejs/nervure/pull/109) **avatars, emoji**: animate · opened 2026-12-14
 
 ### [Ting for API Platform](https://github.com/ccmbenchmark/ting_api_platform)
 

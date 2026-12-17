@@ -1,8 +1,8 @@
 {
   "merged": 158,
-  "review": 17,
+  "review": 15,
   "approved": 0,
-  "closed": 6,
+  "closed": 8,
   "projects": [
     {
       "repo": "symfony/symfony",
@@ -257,17 +257,17 @@
       "suffix": "",
       "notes": [],
       "merged": 1,
-      "review": 11,
+      "review": 9,
       "approved": 0,
-      "closed": 1,
+      "closed": 3,
       "prs": [
         {
           "number": 3116,
           "title": "[Platform][Generic] Keep the error message of a string error and map 403/404/422",
           "url": "https://github.com/symfony/ai/pull/3116",
-          "state": "open",
+          "state": "closed",
           "created": "2026-12-08",
-          "approved": false
+          "closed": "2026-12-17"
         },
         {
           "number": 3115,
@@ -321,9 +321,9 @@
           "number": 3108,
           "title": "[Platform][Generic] Complete the streamed reasoning before a tool call starts",
           "url": "https://github.com/symfony/ai/pull/3108",
-          "state": "open",
+          "state": "closed",
           "created": "2026-12-07",
-          "approved": false
+          "closed": "2026-12-17"
         },
         {
           "number": 3107,

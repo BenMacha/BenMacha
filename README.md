@@ -76,14 +76,14 @@ Merged (1):
 
 Under review (9):
 
-- [#3114](https://github.com/symfony/ai/pull/3114) **Platform**: [Codex][ClaudeCode] Refuse an image or audio message instead of dropping it · opened 2026-12-08
-- [#3113](https://github.com/symfony/ai/pull/3113) **MCP Bundle**: Keep an explicit null for nullable string options · opened 2026-12-08
-- [#3112](https://github.com/symfony/ai/pull/3112) **Platform**: [Generic] Read a streamed tool call name defensively and accept it from a later chunk · opened 2026-12-08
-- [#3110](https://github.com/symfony/ai/pull/3110) **Platform**: [Ollama] Keep requests below a configured endpoint path prefix · opened 2026-12-07
-- [#3109](https://github.com/symfony/ai/pull/3109) **Platform**: [Ollama] Set the total token usage from the prompt and completion counts · opened 2026-12-07
-- [#3107](https://github.com/symfony/ai/pull/3107) **Platform**: [Codex] Carry the turn.failed reason in the process failure exception · opened 2026-12-07
+- [#3114](https://github.com/symfony/ai/pull/3114) **Platform**: [Codex][ClaudeCode] Refuse an image or audio message instead of dropping it · opened 2026-12-08, for v1.0
+- [#3113](https://github.com/symfony/ai/pull/3113) **MCP Bundle**: Keep an explicit null for nullable string options · opened 2026-12-08, for v1.0
+- [#3112](https://github.com/symfony/ai/pull/3112) **Platform**: [Generic] Read a streamed tool call name defensively and accept it from a later chunk · opened 2026-12-08, for v1.0
+- [#3110](https://github.com/symfony/ai/pull/3110) **Platform**: [Ollama] Keep requests below a configured endpoint path prefix · opened 2026-12-07, for v1.0
+- [#3109](https://github.com/symfony/ai/pull/3109) **Platform**: [Ollama] Set the total token usage from the prompt and completion counts · opened 2026-12-07, for v1.0
+- [#3107](https://github.com/symfony/ai/pull/3107) **Platform**: [Codex] Carry the turn.failed reason in the process failure exception · opened 2026-12-07, for v1.0
 - [#3106](https://github.com/symfony/ai/pull/3106) **Platform**: Describe a string-keyed array as a JSON object in the JSON Schema factory · opened 2026-12-07
-- [#3105](https://github.com/symfony/ai/pull/3105) **Platform**: Fix mixed property producing a null-only type in the JSON Schema factory · opened 2026-12-07
+- [#3105](https://github.com/symfony/ai/pull/3105) **Platform**: Fix mixed property producing a null-only type in the JSON Schema factory · opened 2026-12-07, for v1.0
 - [#3074](https://github.com/symfony/ai/pull/3074) **Platform**: [Anthropic] Add claude-fable-5-2 to the model catalog · opened 2026-11-30
 
 Closed without merge (3):

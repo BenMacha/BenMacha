@@ -283,7 +283,8 @@
           "url": "https://github.com/symfony/ai/pull/3114",
           "state": "open",
           "created": "2026-12-08",
-          "approved": false
+          "approved": false,
+          "milestone": "v1.0"
         },
         {
           "number": 3113,
@@ -291,7 +292,8 @@
           "url": "https://github.com/symfony/ai/pull/3113",
           "state": "open",
           "created": "2026-12-08",
-          "approved": false
+          "approved": false,
+          "milestone": "v1.0"
         },
         {
           "number": 3112,
@@ -299,7 +301,8 @@
           "url": "https://github.com/symfony/ai/pull/3112",
           "state": "open",
           "created": "2026-12-08",
-          "approved": false
+          "approved": false,
+          "milestone": "v1.0"
         },
         {
           "number": 3110,
@@ -307,7 +310,8 @@
           "url": "https://github.com/symfony/ai/pull/3110",
           "state": "open",
           "created": "2026-12-07",
-          "approved": false
+          "approved": false,
+          "milestone": "v1.0"
         },
         {
           "number": 3109,
@@ -315,7 +319,8 @@
           "url": "https://github.com/symfony/ai/pull/3109",
           "state": "open",
           "created": "2026-12-07",
-          "approved": false
+          "approved": false,
+          "milestone": "v1.0"
         },
         {
           "number": 3108,
@@ -331,7 +336,8 @@
           "url": "https://github.com/symfony/ai/pull/3107",
           "state": "open",
           "created": "2026-12-07",
-          "approved": false
+          "approved": false,
+          "milestone": "v1.0"
         },
         {
           "number": 3106,
@@ -347,7 +353,8 @@
           "url": "https://github.com/symfony/ai/pull/3105",
           "state": "open",
           "created": "2026-12-07",
-          "approved": false
+          "approved": false,
+          "milestone": "v1.0"
         },
         {
           "number": 3076,

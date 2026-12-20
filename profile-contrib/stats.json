@@ -1,8 +1,8 @@
 {
   "merged": 158,
-  "review": 15,
+  "review": 13,
   "approved": 0,
-  "closed": 8,
+  "closed": 10,
   "projects": [
     {
       "repo": "symfony/symfony",
@@ -257,9 +257,9 @@
       "suffix": "",
       "notes": [],
       "merged": 1,
-      "review": 9,
+      "review": 7,
       "approved": 0,
-      "closed": 3,
+      "closed": 5,
       "prs": [
         {
           "number": 3116,
@@ -343,17 +343,17 @@
           "number": 3106,
           "title": "[Platform] Describe a string-keyed array as a JSON object in the JSON Schema factory",
           "url": "https://github.com/symfony/ai/pull/3106",
-          "state": "open",
+          "state": "closed",
           "created": "2026-12-07",
-          "approved": false
+          "closed": "2026-12-20"
         },
         {
           "number": 3105,
           "title": "[Platform] Fix mixed property producing a null-only type in the JSON Schema factory",
           "url": "https://github.com/symfony/ai/pull/3105",
-          "state": "open",
+          "state": "closed",
           "created": "2026-12-07",
-          "approved": false,
+          "closed": "2026-12-20",
           "milestone": "v1.0"
         },
         {

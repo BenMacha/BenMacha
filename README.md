@@ -35,7 +35,7 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 ![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
 
-158 merged, 15 under review (0 approved) and 8 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
+158 merged, 13 under review (0 approved) and 10 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 
 ### [Symfony](https://github.com/symfony/symfony)
 
@@ -74,7 +74,7 @@ Merged (1):
 
 - [#3076](https://github.com/symfony/ai/pull/3076) **Platform**: [Anthropic] Throw ContentFilterException when a response is refused before any text · merged 2026-12-07
 
-Under review (9):
+Under review (7):
 
 - [#3114](https://github.com/symfony/ai/pull/3114) **Platform**: [Codex][ClaudeCode] Refuse an image or audio message instead of dropping it · opened 2026-12-08, for v1.0
 - [#3113](https://github.com/symfony/ai/pull/3113) **MCP Bundle**: Keep an explicit null for nullable string options · opened 2026-12-08, for v1.0
@@ -82,15 +82,15 @@ Under review (9):
 - [#3110](https://github.com/symfony/ai/pull/3110) **Platform**: [Ollama] Keep requests below a configured endpoint path prefix · opened 2026-12-07, for v1.0
 - [#3109](https://github.com/symfony/ai/pull/3109) **Platform**: [Ollama] Set the total token usage from the prompt and completion counts · opened 2026-12-07, for v1.0
 - [#3107](https://github.com/symfony/ai/pull/3107) **Platform**: [Codex] Carry the turn.failed reason in the process failure exception · opened 2026-12-07, for v1.0
-- [#3106](https://github.com/symfony/ai/pull/3106) **Platform**: Describe a string-keyed array as a JSON object in the JSON Schema factory · opened 2026-12-07
-- [#3105](https://github.com/symfony/ai/pull/3105) **Platform**: Fix mixed property producing a null-only type in the JSON Schema factory · opened 2026-12-07, for v1.0
 - [#3074](https://github.com/symfony/ai/pull/3074) **Platform**: [Anthropic] Add claude-fable-5-2 to the model catalog · opened 2026-11-30
 
-Closed without merge (3):
+Closed without merge (5):
 
 - [#3116](https://github.com/symfony/ai/pull/3116) **Platform**: [Generic] Keep the error message of a string error and map 403/404/422 · closed 2026-12-17
 - [#3115](https://github.com/symfony/ai/pull/3115) **Platform**: [Ollama] Skip a model with an unsupported capability instead of breaking getModels() · closed 2026-12-13
 - [#3108](https://github.com/symfony/ai/pull/3108) **Platform**: [Generic] Complete the streamed reasoning before a tool call starts · closed 2026-12-17
+- [#3106](https://github.com/symfony/ai/pull/3106) **Platform**: Describe a string-keyed array as a JSON object in the JSON Schema factory · closed 2026-12-20
+- [#3105](https://github.com/symfony/ai/pull/3105) **Platform**: Fix mixed property producing a null-only type in the JSON Schema factory · closed 2026-12-20
 
 ### [Symfony documentation](https://github.com/symfony/symfony-docs)
 

@@ -3,7 +3,7 @@
   "packages": [
     {
       "name": "nervure",
-      "downloads": 3227,
+      "downloads": 3233,
       "description": "The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency.",
       "repository": "https://github.com/nervurejs/nervure",
       "registry": "npm",
@@ -39,16 +39,16 @@
     },
     {
       "name": "benmacha/laravel-nervure",
-      "downloads": 3,
+      "downloads": 4,
       "description": "Laravel integration for nervure: animated SVG charts, maps and dashboards in Blade and Livewire.",
-      "repository": "https://github.com/nervurejs/laravel-nervure",
+      "repository": "https://github.com/nervurejs/laravel",
       "what": "Laravel integration for nervu…"
     },
     {
       "name": "benmacha/ux-nervure",
-      "downloads": 3,
+      "downloads": 4,
       "description": "Symfony UX integration for nervure: animated SVG charts, maps and dashboards in Twig, with a Twig component, a Twig function and a Stimulus controller.",
-      "repository": "https://github.com/nervurejs/ux-nervure",
+      "repository": "https://github.com/nervurejs/symfony",
       "what": "Symfony UX integration for ne…"
     }
   ]

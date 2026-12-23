@@ -39,7 +39,7 @@
     },
     {
       "name": "benmacha/laravel-nervure",
-      "downloads": 4,
+      "downloads": 3,
       "description": "Laravel integration for nervure: animated SVG charts, maps and dashboards in Blade and Livewire.",
       "repository": "https://github.com/nervurejs/laravel",
       "what": "Laravel integration for nervu…"

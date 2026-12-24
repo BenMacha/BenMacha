@@ -1,6 +1,6 @@
 {
  "login": "BenMacha",
- "updated": "2026-12-23T21:58:49Z",
+ "updated": "2026-12-24T02:38:23Z",
  "year": 2026,
  "contributions_year": 11382,
  "contributions_calendar": 11396,
@@ -13,40 +13,40 @@
  "followers": 15,
  "languages": [
   {
+   "name": "HTML",
+   "color": "#e34c26",
+   "bytes": 5200213,
+   "share": 33.6
+  },
+  {
    "name": "JavaScript",
    "color": "#f1e05a",
    "bytes": 2886334,
-   "share": 22.5
-  },
-  {
-   "name": "HTML",
-   "color": "#e34c26",
-   "bytes": 2506930,
-   "share": 19.6
+   "share": 18.6
   },
   {
    "name": "Vue",
    "color": "#41b883",
    "bytes": 2347749,
-   "share": 18.3
+   "share": 15.2
   },
   {
    "name": "PHP",
    "color": "#4F5D95",
    "bytes": 1927861,
-   "share": 15.1
+   "share": 12.4
   },
   {
    "name": "CSS",
    "color": "#663399",
    "bytes": 1479101,
-   "share": 11.6
+   "share": 9.5
   },
   {
    "name": "Twig",
    "color": "#c1d026",
    "bytes": 937662,
-   "share": 7.3
+   "share": 6.1
   }
  ],
  "days": [
@@ -1521,6 +1521,10 @@
   {
    "date": "2026-12-23",
    "count": 7
+  },
+  {
+   "date": "2026-12-24",
+   "count": 0
   }
  ]
 }

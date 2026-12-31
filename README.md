@@ -35,7 +35,7 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 ![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
 
-158 merged, 11 under review (0 approved) and 12 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
+159 merged, 8 under review (0 approved) and 14 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 
 ### [Symfony](https://github.com/symfony/symfony)
 
@@ -74,23 +74,23 @@ Merged (1):
 
 - [#3076](https://github.com/symfony/ai/pull/3076) **Platform**: [Anthropic] Throw ContentFilterException when a response is refused before any text · merged 2026-12-07
 
-Under review (5):
+Under review (3):
 
 - [#3114](https://github.com/symfony/ai/pull/3114) **Platform**: [Codex][ClaudeCode] Refuse an image or audio message instead of dropping it · opened 2026-12-08, for v1.0
 - [#3113](https://github.com/symfony/ai/pull/3113) **MCP Bundle**: Keep an explicit null for nullable string options · opened 2026-12-08, for v1.0
 - [#3112](https://github.com/symfony/ai/pull/3112) **Platform**: [Generic] Read a streamed tool call name defensively and accept it from a later chunk · opened 2026-12-08, for v1.0
-- [#3107](https://github.com/symfony/ai/pull/3107) **Platform**: [Codex] Carry the turn.failed reason in the process failure exception · opened 2026-12-07, for v1.0
-- [#3074](https://github.com/symfony/ai/pull/3074) **Platform**: [Anthropic] Add claude-fable-5-2 to the model catalog · opened 2026-11-30
 
-Closed without merge (7):
+Closed without merge (9):
 
 - [#3116](https://github.com/symfony/ai/pull/3116) **Platform**: [Generic] Keep the error message of a string error and map 403/404/422 · closed 2026-12-17
 - [#3115](https://github.com/symfony/ai/pull/3115) **Platform**: [Ollama] Skip a model with an unsupported capability instead of breaking getModels() · closed 2026-12-13
 - [#3110](https://github.com/symfony/ai/pull/3110) **Platform**: [Ollama] Keep requests below a configured endpoint path prefix · closed 2026-12-28
 - [#3109](https://github.com/symfony/ai/pull/3109) **Platform**: [Ollama] Set the total token usage from the prompt and completion counts · closed 2026-12-28
 - [#3108](https://github.com/symfony/ai/pull/3108) **Platform**: [Generic] Complete the streamed reasoning before a tool call starts · closed 2026-12-17
+- [#3107](https://github.com/symfony/ai/pull/3107) **Platform**: [Codex] Carry the turn.failed reason in the process failure exception · closed 2026-12-31
 - [#3106](https://github.com/symfony/ai/pull/3106) **Platform**: Describe a string-keyed array as a JSON object in the JSON Schema factory · closed 2026-12-20
 - [#3105](https://github.com/symfony/ai/pull/3105) **Platform**: Fix mixed property producing a null-only type in the JSON Schema factory · closed 2026-12-20
+- [#3074](https://github.com/symfony/ai/pull/3074) **Platform**: [Anthropic] Add claude-fable-5-2 to the model catalog · closed 2026-12-31
 
 ### [Symfony documentation](https://github.com/symfony/symfony-docs)
 
@@ -132,18 +132,15 @@ Merged (2):
 
 ### [Caddy](https://github.com/caddyserver/caddy)
 
-Merged (6):
+Merged (7):
 
 - [#8343](https://github.com/caddyserver/caddy/pull/8343) **caddyhttp**: lower-case path patterns with placeholders at request time · merged 2026-11-04, for v2.11.9
+- [#8342](https://github.com/caddyserver/caddy/pull/8342) **fastcgi**: fail the request when a param name cannot fit in a record · merged 2026-12-31, for v2.12.0-beta1
 - [#8322](https://github.com/caddyserver/caddy/pull/8322) **fileserver**: handle empty files in size try policies · merged 2026-11-03, for v2.11.8
 - [#8320](https://github.com/caddyserver/caddy/pull/8320) **reverseproxy**: skip unavailable upstream with a single weighted_round_robin weight · merged 2026-11-03, for v2.11.8
 - [#8318](https://github.com/caddyserver/caddy/pull/8318) **reverseproxy**: close upstream body when handle_response status is invalid · merged 2026-11-03, for v2.11.8
 - [#8317](https://github.com/caddyserver/caddy/pull/8317) **admin**: authorize remote requests matching any permission entry · merged 2026-11-03, for v2.11.8
 - [#8316](https://github.com/caddyserver/caddy/pull/8316) **caddyfile**: reject negative import argument indices · merged 2026-11-03, for v2.11.8
-
-Under review (1):
-
-- [#8342](https://github.com/caddyserver/caddy/pull/8342) **fastcgi**: fail the request when a param name cannot fit in a record · opened 2026-11-03
 
 Closed without merge (3):
 

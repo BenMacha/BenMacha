@@ -1,5 +1,5 @@
 {
-  "merged": 159,
+  "merged": 161,
   "review": 7,
   "approved": 0,
   "closed": 15,
@@ -756,11 +756,29 @@
       "logo": "repo",
       "suffix": "",
       "notes": [],
-      "merged": 108,
+      "merged": 110,
       "review": 1,
       "approved": 0,
       "closed": 0,
       "prs": [
+        {
+          "number": 111,
+          "title": "Release 0.16.0: a colour for each mark of a gauge",
+          "url": "https://github.com/nervurejs/nervure/pull/111",
+          "state": "merged",
+          "created": "2027-01-02",
+          "merged": "2027-01-02",
+          "release": "v0.16.0"
+        },
+        {
+          "number": 110,
+          "title": "feat(gauge): a colour for each mark of the arc; 0.16.0",
+          "url": "https://github.com/nervurejs/nervure/pull/110",
+          "state": "merged",
+          "created": "2027-01-02",
+          "merged": "2027-01-02",
+          "release": "v0.16.0"
+        },
         {
           "number": 109,
           "title": "feat(avatars, emoji): animate",
@@ -776,7 +794,7 @@
           "state": "merged",
           "created": "2026-12-14",
           "merged": "2026-12-14",
-          "release": null
+          "release": "v0.16.0"
         },
         {
           "number": 107,
@@ -785,7 +803,7 @@
           "state": "merged",
           "created": "2026-12-14",
           "merged": "2026-12-14",
-          "release": null
+          "release": "v0.16.0"
         },
         {
           "number": 106,

@@ -35,7 +35,7 @@ Also: [authx-bundle](https://github.com/BenMacha/authx-bundle) (JWT, OpenID Conn
 
 ![Open source card index: one drawer per contributed project, one card per pull request, green tab merged, red tab under review](profile-contrib/pr-cabinet.svg)
 
-159 merged, 7 under review (0 approved) and 15 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
+161 merged, 7 under review (0 approved) and 15 closed without merge, updated hourly. Rejected pull requests stay listed: the reviews they got are part of the work.
 
 ### [Symfony](https://github.com/symfony/symfony)
 
@@ -164,10 +164,12 @@ Closed without merge (1):
 
 ### [nervure](https://github.com/nervurejs/nervure)
 
-Merged (108):
+Merged (110):
 
-- [#108](https://github.com/nervurejs/nervure/pull/108) Avatar maker : créer un avatar et copier son code · merged 2026-12-14
-- [#107](https://github.com/nervurejs/nervure/pull/107) Avatar maker: build an avatar and copy its code · merged 2026-12-14
+- [#111](https://github.com/nervurejs/nervure/pull/111) Release 0.16.0: a colour for each mark of a gauge · merged 2027-01-02, in [v0.16.0](https://github.com/nervurejs/nervure/releases/tag/v0.16.0)
+- [#110](https://github.com/nervurejs/nervure/pull/110) **gauge**: a colour for each mark of the arc; 0.16.0 · merged 2027-01-02, in [v0.16.0](https://github.com/nervurejs/nervure/releases/tag/v0.16.0)
+- [#108](https://github.com/nervurejs/nervure/pull/108) Avatar maker : créer un avatar et copier son code · merged 2026-12-14, in [v0.16.0](https://github.com/nervurejs/nervure/releases/tag/v0.16.0)
+- [#107](https://github.com/nervurejs/nervure/pull/107) Avatar maker: build an avatar and copy its code · merged 2026-12-14, in [v0.16.0](https://github.com/nervurejs/nervure/releases/tag/v0.16.0)
 - [#106](https://github.com/nervurejs/nervure/pull/106) Avatars, emoji et emoji-color : nouveaux paquets, pages du site et README · merged 2026-12-14, in [emoji-v0.1.0](https://github.com/nervurejs/nervure/releases/tag/emoji-v0.1.0)
 - [#105](https://github.com/nervurejs/nervure/pull/105) **emoji**: @nervure/emoji-color, and install sections in the READMEs · merged 2026-12-14, in [emoji-v0.1.0](https://github.com/nervurejs/nervure/releases/tag/emoji-v0.1.0)
 - [#104](https://github.com/nervurejs/nervure/pull/104) @nervure/avatars and @nervure/emoji, with their pages on the site · merged 2026-12-14, in [emoji-v0.1.0](https://github.com/nervurejs/nervure/releases/tag/emoji-v0.1.0)
